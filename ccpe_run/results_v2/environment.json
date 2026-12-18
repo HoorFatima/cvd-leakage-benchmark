@@ -1,0 +1,15 @@
+{
+  "python": "3.11.18",
+  "tensorflow": "2.22.0",
+  "shap": "0.51.0",
+  "cpu_count": 224,
+  "gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "seed": 42,
+  "N_ITER": 6,
+  "INNER_CV": 3,
+  "outer_big": 5,
+  "repeats_small": 2,
+  "class_weight": false
+}

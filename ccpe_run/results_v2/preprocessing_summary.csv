@@ -1,0 +1,9 @@
+raw_rows,implausible_removed,duplicates_removed,dataset,columns_dropped_for_missingness,final_rows,n_features,missing_pct_overall,prevalence,capped_to,zero_coded_missing
+70000,1390.0,0.0,Kaggle Cardio,[],68586,17,0.0,0.4948,,
+253680,,,BRFSS 2015,[],40000,21,0.0,0.0942,40000.0,
+319795,,,BRFSS 2020,[],40000,17,0.0,0.0856,40000.0,
+4240,,0.0,Framingham,[],4240,15,1.01,0.1519,,
+303,,0.0,UCI Cleveland,[],303,13,0.15,0.4587,,0.0
+294,,1.0,UCI Hungarian,[],293,13,20.43,0.3618,,0.0
+200,,1.0,UCI VA Long Beach,[],199,13,28.8,0.7437,,49.0
+270,,0.0,UCI Statlog,[],270,13,0.0,0.4444,,

@@ -1,0 +1,73 @@
+dataset,model,tune_s,fit_s,predict_s
+BRFSS 2015,CNN,126.644,14.036,0.341
+BRFSS 2015,CatBoost,2.347,0.293,0.003
+BRFSS 2015,Clinical LR,,,
+BRFSS 2015,Decision Tree,0.109,0.06,0.001
+BRFSS 2015,Hybrid Ensemble,130.959,14.411,0.345
+BRFSS 2015,Logistic Regression,0.117,0.169,0.001
+BRFSS 2015,MLP,2.455,2.229,0.002
+BRFSS 2015,Random Forest,5.723,0.533,0.059
+BRFSS 2015,XGBoost,1.968,0.082,0.002
+BRFSS 2020,CNN,149.858,9.507,0.327
+BRFSS 2020,CatBoost,2.346,0.203,0.003
+BRFSS 2020,Clinical LR,,,
+BRFSS 2020,Decision Tree,0.108,0.049,0.001
+BRFSS 2020,Hybrid Ensemble,154.159,9.79,0.332
+BRFSS 2020,Logistic Regression,0.126,0.198,0.001
+BRFSS 2020,MLP,2.502,1.282,0.002
+BRFSS 2020,Random Forest,5.805,0.48,0.053
+BRFSS 2020,XGBoost,1.955,0.081,0.002
+Framingham,CNN,128.656,10.492,0.188
+Framingham,CatBoost,2.101,0.074,0.001
+Framingham,Clinical LR,,,
+Framingham,Decision Tree,0.123,0.006,0.0
+Framingham,Hybrid Ensemble,133.1,10.607,0.191
+Framingham,Logistic Regression,0.106,0.004,0.0
+Framingham,MLP,2.097,0.131,0.001
+Framingham,Random Forest,5.695,0.266,0.046
+Framingham,XGBoost,2.343,0.041,0.001
+Kaggle Cardio,CNN,187.313,14.972,0.378
+Kaggle Cardio,CatBoost,2.425,0.252,0.003
+Kaggle Cardio,Clinical LR,,,
+Kaggle Cardio,Decision Tree,0.134,0.1,0.001
+Kaggle Cardio,Hybrid Ensemble,192.029,15.322,0.383
+Kaggle Cardio,Logistic Regression,0.13,0.307,0.001
+Kaggle Cardio,MLP,2.896,6.033,0.004
+Kaggle Cardio,Random Forest,5.851,0.574,0.053
+Kaggle Cardio,XGBoost,2.291,0.099,0.002
+UCI Cleveland,CNN,144.134,10.367,0.173
+UCI Cleveland,CatBoost,1.177,0.037,0.001
+UCI Cleveland,Clinical LR,,,
+UCI Cleveland,Decision Tree,0.046,0.001,0.0
+UCI Cleveland,Hybrid Ensemble,146.167,10.444,0.175
+UCI Cleveland,Logistic Regression,0.07,0.002,0.0
+UCI Cleveland,MLP,0.438,0.033,0.0
+UCI Cleveland,Random Forest,4.608,0.215,0.029
+UCI Cleveland,XGBoost,0.856,0.04,0.001
+UCI Hungarian,CNN,167.874,10.469,0.181
+UCI Hungarian,CatBoost,0.941,0.018,0.001
+UCI Hungarian,Clinical LR,,,
+UCI Hungarian,Decision Tree,0.046,0.001,0.0
+UCI Hungarian,Hybrid Ensemble,169.623,10.522,0.183
+UCI Hungarian,Logistic Regression,0.07,0.002,0.0
+UCI Hungarian,MLP,0.386,0.025,0.0
+UCI Hungarian,Random Forest,4.466,0.222,0.03
+UCI Hungarian,XGBoost,0.808,0.036,0.001
+UCI Statlog,CNN,144.346,10.389,0.179
+UCI Statlog,CatBoost,1.162,0.037,0.001
+UCI Statlog,Clinical LR,,,
+UCI Statlog,Decision Tree,0.047,0.001,0.0
+UCI Statlog,Hybrid Ensemble,146.275,10.475,0.181
+UCI Statlog,Logistic Regression,0.072,0.002,0.0
+UCI Statlog,MLP,0.424,0.03,0.0
+UCI Statlog,Random Forest,4.59,0.198,0.029
+UCI Statlog,XGBoost,0.767,0.05,0.001
+UCI VA Long Beach,CNN,89.765,3.782,0.198
+UCI VA Long Beach,CatBoost,1.099,0.036,0.001
+UCI VA Long Beach,Clinical LR,,,
+UCI VA Long Beach,Decision Tree,0.045,0.001,0.0
+UCI VA Long Beach,Hybrid Ensemble,91.593,3.858,0.2
+UCI VA Long Beach,Logistic Regression,0.069,0.002,0.0
+UCI VA Long Beach,MLP,0.245,0.01,0.0
+UCI VA Long Beach,Random Forest,4.359,0.215,0.029
+UCI VA Long Beach,XGBoost,0.729,0.04,0.001

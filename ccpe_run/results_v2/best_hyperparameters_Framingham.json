@@ -1,0 +1,429 @@
+[
+ {
+  "Logistic Regression": {
+   "C": 0.0745934328572655
+  },
+  "Decision Tree": {
+   "min_samples_leaf": 50,
+   "max_depth": 8
+  },
+  "Random Forest": {
+   "n_estimators": 200,
+   "min_samples_leaf": 5,
+   "max_features": "sqrt",
+   "max_depth": 6
+  },
+  "MLP": {
+   "alpha": 1.2087541473056957e-05,
+   "hidden_layer_sizes": [
+    64
+   ],
+   "learning_rate_init": 0.003
+  },
+  "XGBoost": {
+   "subsample": 0.7,
+   "n_estimators": 100,
+   "min_child_weight": 1,
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "colsample_bytree": 1.0
+  },
+  "CatBoost": {
+   "learning_rate": 0.03,
+   "l2_leaf_reg": 1,
+   "iterations": 100,
+   "depth": 3
+  },
+  "CNN": {
+   "lr": 0.003,
+   "filters": 16,
+   "dropout": 0.5,
+   "dense": 64
+  }
+ },
+ {
+  "Logistic Regression": {
+   "C": 0.0060252157362038605
+  },
+  "Decision Tree": {
+   "min_samples_leaf": 10,
+   "max_depth": 4
+  },
+  "Random Forest": {
+   "n_estimators": 200,
+   "min_samples_leaf": 2,
+   "max_features": "sqrt",
+   "max_depth": 4
+  },
+  "MLP": {
+   "alpha": 1.7073967431528103e-05,
+   "hidden_layer_sizes": [
+    128,
+    64
+   ],
+   "learning_rate_init": 0.001
+  },
+  "XGBoost": {
+   "subsample": 0.7,
+   "n_estimators": 100,
+   "min_child_weight": 1,
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "colsample_bytree": 1.0
+  },
+  "CatBoost": {
+   "learning_rate": 0.03,
+   "l2_leaf_reg": 3,
+   "iterations": 100,
+   "depth": 4
+  },
+  "CNN": {
+   "lr": 0.003,
+   "filters": 16,
+   "dropout": 0.5,
+   "dense": 64
+  }
+ },
+ {
+  "Logistic Regression": {
+   "C": 0.0060252157362038605
+  },
+  "Decision Tree": {
+   "min_samples_leaf": 10,
+   "max_depth": 4
+  },
+  "Random Forest": {
+   "n_estimators": 200,
+   "min_samples_leaf": 5,
+   "max_features": "sqrt",
+   "max_depth": 6
+  },
+  "MLP": {
+   "alpha": 1.7073967431528103e-05,
+   "hidden_layer_sizes": [
+    128,
+    64
+   ],
+   "learning_rate_init": 0.001
+  },
+  "XGBoost": {
+   "subsample": 0.7,
+   "n_estimators": 100,
+   "min_child_weight": 1,
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "colsample_bytree": 1.0
+  },
+  "CatBoost": {
+   "learning_rate": 0.03,
+   "l2_leaf_reg": 3,
+   "iterations": 100,
+   "depth": 4
+  },
+  "CNN": {
+   "lr": 0.003,
+   "filters": 16,
+   "dropout": 0.5,
+   "dense": 64
+  }
+ },
+ {
+  "Logistic Regression": {
+   "C": 0.0060252157362038605
+  },
+  "Decision Tree": {
+   "min_samples_leaf": 10,
+   "max_depth": 4
+  },
+  "Random Forest": {
+   "n_estimators": 200,
+   "min_samples_leaf": 20,
+   "max_features": 0.5,
+   "max_depth": 6
+  },
+  "MLP": {
+   "alpha": 1.2087541473056957e-05,
+   "hidden_layer_sizes": [
+    64
+   ],
+   "learning_rate_init": 0.003
+  },
+  "XGBoost": {
+   "subsample": 0.7,
+   "n_estimators": 100,
+   "min_child_weight": 1,
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "colsample_bytree": 1.0
+  },
+  "CatBoost": {
+   "learning_rate": 0.03,
+   "l2_leaf_reg": 1,
+   "iterations": 100,
+   "depth": 3
+  },
+  "CNN": {
+   "lr": 0.003,
+   "filters": 16,
+   "dropout": 0.5,
+   "dense": 64
+  }
+ },
+ {
+  "Logistic Regression": {
+   "C": 0.006026889128682512
+  },
+  "Decision Tree": {
+   "min_samples_leaf": 10,
+   "max_depth": 4
+  },
+  "Random Forest": {
+   "n_estimators": 400,
+   "min_samples_leaf": 20,
+   "max_features": 0.5,
+   "max_depth": 6
+  },
+  "MLP": {
+   "alpha": 1.7073967431528103e-05,
+   "hidden_layer_sizes": [
+    128,
+    64
+   ],
+   "learning_rate_init": 0.001
+  },
+  "XGBoost": {
+   "subsample": 0.7,
+   "n_estimators": 100,
+   "min_child_weight": 1,
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "colsample_bytree": 1.0
+  },
+  "CatBoost": {
+   "learning_rate": 0.05,
+   "l2_leaf_reg": 3,
+   "iterations": 100,
+   "depth": 4
+  },
+  "CNN": {
+   "lr": 0.003,
+   "filters": 16,
+   "dropout": 0.5,
+   "dense": 64
+  }
+ },
+ {
+  "Logistic Regression": {
+   "C": 0.0745934328572655
+  },
+  "Decision Tree": {
+   "min_samples_leaf": 5,
+   "max_depth": 3
+  },
+  "Random Forest": {
+   "n_estimators": 200,
+   "min_samples_leaf": 5,
+   "max_features": "sqrt",
+   "max_depth": 6
+  },
+  "MLP": {
+   "alpha": 0.002537815508265664,
+   "hidden_layer_sizes": [
+    128,
+    64
+   ],
+   "learning_rate_init": 0.001
+  },
+  "XGBoost": {
+   "subsample": 0.7,
+   "n_estimators": 100,
+   "min_child_weight": 1,
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "colsample_bytree": 1.0
+  },
+  "CatBoost": {
+   "learning_rate": 0.03,
+   "l2_leaf_reg": 3,
+   "iterations": 100,
+   "depth": 4
+  },
+  "CNN": {
+   "lr": 0.001,
+   "filters": 16,
+   "dropout": 0.5,
+   "dense": 64
+  }
+ },
+ {
+  "Logistic Regression": {
+   "C": 0.006026889128682512
+  },
+  "Decision Tree": {
+   "min_samples_leaf": 50,
+   "max_depth": 8
+  },
+  "Random Forest": {
+   "n_estimators": 200,
+   "min_samples_leaf": 5,
+   "max_features": "sqrt",
+   "max_depth": 6
+  },
+  "MLP": {
+   "alpha": 4.207988669606632e-05,
+   "hidden_layer_sizes": [
+    64,
+    32
+   ],
+   "learning_rate_init": 0.001
+  },
+  "XGBoost": {
+   "subsample": 0.7,
+   "n_estimators": 100,
+   "min_child_weight": 1,
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "colsample_bytree": 1.0
+  },
+  "CatBoost": {
+   "learning_rate": 0.03,
+   "l2_leaf_reg": 1,
+   "iterations": 100,
+   "depth": 3
+  },
+  "CNN": {
+   "lr": 0.003,
+   "filters": 16,
+   "dropout": 0.5,
+   "dense": 64
+  }
+ },
+ {
+  "Logistic Regression": {
+   "C": 0.0060252157362038605
+  },
+  "Decision Tree": {
+   "min_samples_leaf": 10,
+   "max_depth": 3
+  },
+  "Random Forest": {
+   "n_estimators": 200,
+   "min_samples_leaf": 5,
+   "max_features": "sqrt",
+   "max_depth": 6
+  },
+  "MLP": {
+   "alpha": 0.002537815508265664,
+   "hidden_layer_sizes": [
+    128,
+    64
+   ],
+   "learning_rate_init": 0.001
+  },
+  "XGBoost": {
+   "subsample": 0.7,
+   "n_estimators": 100,
+   "min_child_weight": 1,
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "colsample_bytree": 1.0
+  },
+  "CatBoost": {
+   "learning_rate": 0.03,
+   "l2_leaf_reg": 1,
+   "iterations": 100,
+   "depth": 3
+  },
+  "CNN": {
+   "lr": 0.003,
+   "filters": 16,
+   "dropout": 0.5,
+   "dense": 64
+  }
+ },
+ {
+  "Logistic Regression": {
+   "C": 0.0745934328572655
+  },
+  "Decision Tree": {
+   "min_samples_leaf": 10,
+   "max_depth": 4
+  },
+  "Random Forest": {
+   "n_estimators": 200,
+   "min_samples_leaf": 5,
+   "max_features": "sqrt",
+   "max_depth": 6
+  },
+  "MLP": {
+   "alpha": 1.2087541473056957e-05,
+   "hidden_layer_sizes": [
+    64
+   ],
+   "learning_rate_init": 0.003
+  },
+  "XGBoost": {
+   "subsample": 0.7,
+   "n_estimators": 100,
+   "min_child_weight": 1,
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "colsample_bytree": 1.0
+  },
+  "CatBoost": {
+   "learning_rate": 0.03,
+   "l2_leaf_reg": 3,
+   "iterations": 100,
+   "depth": 4
+  },
+  "CNN": {
+   "lr": 0.003,
+   "filters": 16,
+   "dropout": 0.5,
+   "dense": 64
+  }
+ },
+ {
+  "Logistic Regression": {
+   "C": 0.0745934328572655
+  },
+  "Decision Tree": {
+   "min_samples_leaf": 5,
+   "max_depth": 6
+  },
+  "Random Forest": {
+   "n_estimators": 200,
+   "min_samples_leaf": 20,
+   "max_features": 0.5,
+   "max_depth": 6
+  },
+  "MLP": {
+   "alpha": 4.207988669606632e-05,
+   "hidden_layer_sizes": [
+    64,
+    32
+   ],
+   "learning_rate_init": 0.001
+  },
+  "XGBoost": {
+   "subsample": 0.7,
+   "n_estimators": 100,
+   "min_child_weight": 1,
+   "max_depth": 3,
+   "learning_rate": 0.05,
+   "colsample_bytree": 1.0
+  },
+  "CatBoost": {
+   "learning_rate": 0.03,
+   "l2_leaf_reg": 3,
+   "iterations": 100,
+   "depth": 4
+  },
+  "CNN": {
+   "lr": 0.003,
+   "filters": 16,
+   "dropout": 0.5,
+   "dense": 64
+  }
+ }
+]

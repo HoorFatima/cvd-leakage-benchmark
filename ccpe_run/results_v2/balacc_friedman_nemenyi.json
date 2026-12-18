@@ -1,0 +1,16 @@
+{
+  "metric": "balanced_accuracy",
+  "n_datasets": 7,
+  "datasets": [
+    "BRFSS 2015",
+    "BRFSS 2020",
+    "Framingham",
+    "Kaggle Cardio",
+    "UCI Cleveland",
+    "UCI Hungarian",
+    "UCI VA Long Beach"
+  ],
+  "nemenyi_CD_0_05": 4.540863039429524,
+  "friedman_chi2": 37.104761904761915,
+  "friedman_p": 1.1009334292086953e-05
+}
