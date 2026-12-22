@@ -1,0 +1,10 @@
+model,All 7 datasets,"4 sources, ranks averaged within source",One dataset per source,Leaving out Kaggle,Leaving out BRFSS,Leaving out Framingham,Leaving out UCI
+CNN,7.71,7.5,7.5,8.0,7.6,7.67,7.5
+CatBoost,2.57,2.92,2.75,2.33,2.4,2.5,3.25
+Clinical LR,7.71,7.08,7.25,7.5,7.2,8.67,7.25
+Decision Tree,7.71,7.92,7.75,7.67,8.0,7.5,7.75
+Hybrid Ensemble,4.0,3.88,4.0,4.17,3.8,4.0,4.0
+Logistic Regression,3.0,3.25,3.5,2.33,3.4,3.33,3.0
+MLP,4.43,4.08,4.5,4.83,4.6,4.33,3.75
+Random Forest,4.29,4.83,4.5,4.17,3.6,4.0,5.75
+XGBoost,3.57,3.54,3.25,4.0,4.4,3.0,2.75

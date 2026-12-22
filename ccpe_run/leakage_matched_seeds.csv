@@ -1,0 +1,1051 @@
+dataset,model,seed,protocol,auc
+Kaggle Cardio,Logistic Regression,42,clean,0.7898400870108995
+Kaggle Cardio,Logistic Regression,42,leak_prep_select,0.790062512412278
+Kaggle Cardio,Logistic Regression,42,leak_tune_on_test,0.7901024279705819
+Kaggle Cardio,Logistic Regression,42,leak_oversample_before_split,0.7907626827176839
+Kaggle Cardio,Logistic Regression,42,leak_all_combined,0.7908105448096067
+Kaggle Cardio,Random Forest,42,clean,0.7946019415869255
+Kaggle Cardio,Random Forest,42,leak_prep_select,0.7945758498236846
+Kaggle Cardio,Random Forest,42,leak_tune_on_test,0.7946019415869255
+Kaggle Cardio,Random Forest,42,leak_oversample_before_split,0.7954216542338788
+Kaggle Cardio,Random Forest,42,leak_all_combined,0.7956228589734727
+Kaggle Cardio,XGBoost,42,clean,0.7964714822677583
+Kaggle Cardio,XGBoost,42,leak_prep_select,0.7964714822677583
+Kaggle Cardio,XGBoost,42,leak_tune_on_test,0.7966086973629156
+Kaggle Cardio,XGBoost,42,leak_oversample_before_split,0.796207368334142
+Kaggle Cardio,XGBoost,42,leak_all_combined,0.7968310868200179
+Kaggle Cardio,Logistic Regression,43,clean,0.7895905161811602
+Kaggle Cardio,Logistic Regression,43,leak_prep_select,0.789613540911627
+Kaggle Cardio,Logistic Regression,43,leak_tune_on_test,0.7896554123104831
+Kaggle Cardio,Logistic Regression,43,leak_oversample_before_split,0.7897698854356443
+Kaggle Cardio,Logistic Regression,43,leak_all_combined,0.7897931263040883
+Kaggle Cardio,Random Forest,43,clean,0.7946620981545858
+Kaggle Cardio,Random Forest,43,leak_prep_select,0.7946279167878075
+Kaggle Cardio,Random Forest,43,leak_tune_on_test,0.7946620981545858
+Kaggle Cardio,Random Forest,43,leak_oversample_before_split,0.7940824290230069
+Kaggle Cardio,Random Forest,43,leak_all_combined,0.7940951398521199
+Kaggle Cardio,XGBoost,43,clean,0.7956233173174645
+Kaggle Cardio,XGBoost,43,leak_prep_select,0.7956233173174645
+Kaggle Cardio,XGBoost,43,leak_tune_on_test,0.7960939486426286
+Kaggle Cardio,XGBoost,43,leak_oversample_before_split,0.7952459670783113
+Kaggle Cardio,XGBoost,43,leak_all_combined,0.7955941353136922
+Kaggle Cardio,Logistic Regression,44,clean,0.7896712641888006
+Kaggle Cardio,Logistic Regression,44,leak_prep_select,0.7896745534629592
+Kaggle Cardio,Logistic Regression,44,leak_tune_on_test,0.7897239810309074
+Kaggle Cardio,Logistic Regression,44,leak_oversample_before_split,0.7903071142617357
+Kaggle Cardio,Logistic Regression,44,leak_all_combined,0.790403283667664
+Kaggle Cardio,Random Forest,44,clean,0.7947786656511704
+Kaggle Cardio,Random Forest,44,leak_prep_select,0.794759552339668
+Kaggle Cardio,Random Forest,44,leak_tune_on_test,0.7947786656511704
+Kaggle Cardio,Random Forest,44,leak_oversample_before_split,0.7946477163180218
+Kaggle Cardio,Random Forest,44,leak_all_combined,0.7949053517647349
+Kaggle Cardio,XGBoost,44,clean,0.7957824226400069
+Kaggle Cardio,XGBoost,44,leak_prep_select,0.7957824226400069
+Kaggle Cardio,XGBoost,44,leak_tune_on_test,0.7961419295595834
+Kaggle Cardio,XGBoost,44,leak_oversample_before_split,0.7960563410595765
+Kaggle Cardio,XGBoost,44,leak_all_combined,0.7968477182859367
+Kaggle Cardio,Logistic Regression,45,clean,0.7898252109569632
+Kaggle Cardio,Logistic Regression,45,leak_prep_select,0.7898396126016742
+Kaggle Cardio,Logistic Regression,45,leak_tune_on_test,0.7898653043843217
+Kaggle Cardio,Logistic Regression,45,leak_oversample_before_split,0.7900872814497216
+Kaggle Cardio,Logistic Regression,45,leak_all_combined,0.7900899846043112
+Kaggle Cardio,Random Forest,45,clean,0.7943971336128747
+Kaggle Cardio,Random Forest,45,leak_prep_select,0.7944150022513545
+Kaggle Cardio,Random Forest,45,leak_tune_on_test,0.7943971336128747
+Kaggle Cardio,Random Forest,45,leak_oversample_before_split,0.7946697389575215
+Kaggle Cardio,Random Forest,45,leak_all_combined,0.7946743921917273
+Kaggle Cardio,XGBoost,45,clean,0.7963581949800661
+Kaggle Cardio,XGBoost,45,leak_prep_select,0.7963581949800661
+Kaggle Cardio,XGBoost,45,leak_tune_on_test,0.7969147000649794
+Kaggle Cardio,XGBoost,45,leak_oversample_before_split,0.795662793889368
+Kaggle Cardio,XGBoost,45,leak_all_combined,0.7964160118036295
+Kaggle Cardio,Logistic Regression,46,clean,0.7897540640554253
+Kaggle Cardio,Logistic Regression,46,leak_prep_select,0.7897770888949129
+Kaggle Cardio,Logistic Regression,46,leak_tune_on_test,0.7899135488679194
+Kaggle Cardio,Logistic Regression,46,leak_oversample_before_split,0.7901303722670079
+Kaggle Cardio,Logistic Regression,46,leak_all_combined,0.7901785933626744
+Kaggle Cardio,Random Forest,46,clean,0.7945792202281934
+Kaggle Cardio,Random Forest,46,leak_prep_select,0.7945904214793754
+Kaggle Cardio,Random Forest,46,leak_tune_on_test,0.7946108238239803
+Kaggle Cardio,Random Forest,46,leak_oversample_before_split,0.7945148524214304
+Kaggle Cardio,Random Forest,46,leak_all_combined,0.7945121538620888
+Kaggle Cardio,XGBoost,46,clean,0.7955219019772549
+Kaggle Cardio,XGBoost,46,leak_prep_select,0.7955219019772549
+Kaggle Cardio,XGBoost,46,leak_tune_on_test,0.7960495175637395
+Kaggle Cardio,XGBoost,46,leak_oversample_before_split,0.7957202022642027
+Kaggle Cardio,XGBoost,46,leak_all_combined,0.7959542442146346
+Kaggle Cardio,Logistic Regression,47,clean,0.7894918780949207
+Kaggle Cardio,Logistic Regression,47,leak_prep_select,0.7894844994641457
+Kaggle Cardio,Logistic Regression,47,leak_tune_on_test,0.7897158146850394
+Kaggle Cardio,Logistic Regression,47,leak_oversample_before_split,0.7902188253326276
+Kaggle Cardio,Logistic Regression,47,leak_all_combined,0.7902564214109328
+Kaggle Cardio,Random Forest,47,clean,0.7939144077698053
+Kaggle Cardio,Random Forest,47,leak_prep_select,0.7938943611020617
+Kaggle Cardio,Random Forest,47,leak_tune_on_test,0.7939144077698053
+Kaggle Cardio,Random Forest,47,leak_oversample_before_split,0.7947323711814726
+Kaggle Cardio,Random Forest,47,leak_all_combined,0.7947193089020544
+Kaggle Cardio,XGBoost,47,clean,0.7952943875150285
+Kaggle Cardio,XGBoost,47,leak_prep_select,0.7952943875150285
+Kaggle Cardio,XGBoost,47,leak_tune_on_test,0.7957943090174385
+Kaggle Cardio,XGBoost,47,leak_oversample_before_split,0.7963798971758134
+Kaggle Cardio,XGBoost,47,leak_all_combined,0.7968650938086548
+Kaggle Cardio,Logistic Regression,48,clean,0.7896717102119479
+Kaggle Cardio,Logistic Regression,48,leak_prep_select,0.7896909121223403
+Kaggle Cardio,Logistic Regression,48,leak_tune_on_test,0.7898466631754576
+Kaggle Cardio,Logistic Regression,48,leak_oversample_before_split,0.7900703463527965
+Kaggle Cardio,Logistic Regression,48,leak_all_combined,0.7901805862929774
+Kaggle Cardio,Random Forest,48,clean,0.7944307660556744
+Kaggle Cardio,Random Forest,48,leak_prep_select,0.7944152088464115
+Kaggle Cardio,Random Forest,48,leak_tune_on_test,0.7945462458613767
+Kaggle Cardio,Random Forest,48,leak_oversample_before_split,0.7946335643617202
+Kaggle Cardio,Random Forest,48,leak_all_combined,0.7949077354921531
+Kaggle Cardio,XGBoost,48,clean,0.7953337196701216
+Kaggle Cardio,XGBoost,48,leak_prep_select,0.7953337196701216
+Kaggle Cardio,XGBoost,48,leak_tune_on_test,0.7958119493532284
+Kaggle Cardio,XGBoost,48,leak_oversample_before_split,0.796725083210175
+Kaggle Cardio,XGBoost,48,leak_all_combined,0.7971419976468657
+Kaggle Cardio,Logistic Regression,49,clean,0.7898615072976889
+Kaggle Cardio,Logistic Regression,49,leak_prep_select,0.7898495059505745
+Kaggle Cardio,Logistic Regression,49,leak_tune_on_test,0.7899087126367623
+Kaggle Cardio,Logistic Regression,49,leak_oversample_before_split,0.7896759948706006
+Kaggle Cardio,Logistic Regression,49,leak_all_combined,0.7896860941341591
+Kaggle Cardio,Random Forest,49,clean,0.7944532259669327
+Kaggle Cardio,Random Forest,49,leak_prep_select,0.7944219335703314
+Kaggle Cardio,Random Forest,49,leak_tune_on_test,0.7944532259669327
+Kaggle Cardio,Random Forest,49,leak_oversample_before_split,0.795036245132857
+Kaggle Cardio,Random Forest,49,leak_all_combined,0.7951371274824937
+Kaggle Cardio,XGBoost,49,clean,0.795668031495725
+Kaggle Cardio,XGBoost,49,leak_prep_select,0.795668031495725
+Kaggle Cardio,XGBoost,49,leak_tune_on_test,0.7966008477129736
+Kaggle Cardio,XGBoost,49,leak_oversample_before_split,0.7963582465503533
+Kaggle Cardio,XGBoost,49,leak_all_combined,0.7966644415327423
+Kaggle Cardio,Logistic Regression,50,clean,0.7895624002449523
+Kaggle Cardio,Logistic Regression,50,leak_prep_select,0.7895569774265557
+Kaggle Cardio,Logistic Regression,50,leak_tune_on_test,0.7897239296573577
+Kaggle Cardio,Logistic Regression,50,leak_oversample_before_split,0.7897774758948802
+Kaggle Cardio,Logistic Regression,50,leak_all_combined,0.7900367214015838
+Kaggle Cardio,Random Forest,50,clean,0.7942491016810362
+Kaggle Cardio,Random Forest,50,leak_prep_select,0.7942446567492295
+Kaggle Cardio,Random Forest,50,leak_tune_on_test,0.7942491016810362
+Kaggle Cardio,Random Forest,50,leak_oversample_before_split,0.7944836130931755
+Kaggle Cardio,Random Forest,50,leak_all_combined,0.794502759595722
+Kaggle Cardio,XGBoost,50,clean,0.7956847714447512
+Kaggle Cardio,XGBoost,50,leak_prep_select,0.7956847714447512
+Kaggle Cardio,XGBoost,50,leak_tune_on_test,0.7957618913303917
+Kaggle Cardio,XGBoost,50,leak_oversample_before_split,0.7956141446314764
+Kaggle Cardio,XGBoost,50,leak_all_combined,0.7960581011256911
+Kaggle Cardio,Logistic Regression,51,clean,0.7898606146756665
+Kaggle Cardio,Logistic Regression,51,leak_prep_select,0.7899816952312925
+Kaggle Cardio,Logistic Regression,51,leak_tune_on_test,0.7899336895770201
+Kaggle Cardio,Logistic Regression,51,leak_oversample_before_split,0.7895389676219521
+Kaggle Cardio,Logistic Regression,51,leak_all_combined,0.7899181847125614
+Kaggle Cardio,Random Forest,51,clean,0.7947124046054814
+Kaggle Cardio,Random Forest,51,leak_prep_select,0.7945953246030144
+Kaggle Cardio,Random Forest,51,leak_tune_on_test,0.7947124046054814
+Kaggle Cardio,Random Forest,51,leak_oversample_before_split,0.7946366039171778
+Kaggle Cardio,Random Forest,51,leak_all_combined,0.7946534516182314
+Kaggle Cardio,XGBoost,51,clean,0.7959059588619644
+Kaggle Cardio,XGBoost,51,leak_prep_select,0.7959059588619644
+Kaggle Cardio,XGBoost,51,leak_tune_on_test,0.7962911137951479
+Kaggle Cardio,XGBoost,51,leak_oversample_before_split,0.7959313109693185
+Kaggle Cardio,XGBoost,51,leak_all_combined,0.7965513028240119
+BRFSS 2015,Logistic Regression,42,clean,0.8463110537382728
+BRFSS 2015,Logistic Regression,42,leak_prep_select,0.845506415327797
+BRFSS 2015,Logistic Regression,42,leak_tune_on_test,0.8463803986767008
+BRFSS 2015,Logistic Regression,42,leak_oversample_before_split,0.8491421369512058
+BRFSS 2015,Logistic Regression,42,leak_all_combined,0.8480603481085325
+BRFSS 2015,Random Forest,42,clean,0.8401898600106303
+BRFSS 2015,Random Forest,42,leak_prep_select,0.8396702040785728
+BRFSS 2015,Random Forest,42,leak_tune_on_test,0.8402120394396014
+BRFSS 2015,Random Forest,42,leak_oversample_before_split,0.9484908020044189
+BRFSS 2015,Random Forest,42,leak_all_combined,0.9476372202047638
+BRFSS 2015,XGBoost,42,clean,0.8443143941094732
+BRFSS 2015,XGBoost,42,leak_prep_select,0.8435041926158844
+BRFSS 2015,XGBoost,42,leak_tune_on_test,0.8443143941094732
+BRFSS 2015,XGBoost,42,leak_oversample_before_split,0.9291323299844516
+BRFSS 2015,XGBoost,42,leak_all_combined,0.9279321359644598
+BRFSS 2015,Logistic Regression,43,clean,0.8485601752981683
+BRFSS 2015,Logistic Regression,43,leak_prep_select,0.844835219390581
+BRFSS 2015,Logistic Regression,43,leak_tune_on_test,0.8486989162212735
+BRFSS 2015,Logistic Regression,43,leak_oversample_before_split,0.8526812726506943
+BRFSS 2015,Logistic Regression,43,leak_all_combined,0.8526879619118397
+BRFSS 2015,Random Forest,43,clean,0.8415195019106875
+BRFSS 2015,Random Forest,43,leak_prep_select,0.8391114953432138
+BRFSS 2015,Random Forest,43,leak_tune_on_test,0.8421675326383292
+BRFSS 2015,Random Forest,43,leak_oversample_before_split,0.9493471804025406
+BRFSS 2015,Random Forest,43,leak_all_combined,0.9493723172536956
+BRFSS 2015,XGBoost,43,clean,0.8475154997072405
+BRFSS 2015,XGBoost,43,leak_prep_select,0.8439982336741227
+BRFSS 2015,XGBoost,43,leak_tune_on_test,0.848049891854056
+BRFSS 2015,XGBoost,43,leak_oversample_before_split,0.9316264617021645
+BRFSS 2015,XGBoost,43,leak_all_combined,0.9316264617021645
+BRFSS 2015,Logistic Regression,44,clean,0.8464707215471898
+BRFSS 2015,Logistic Regression,44,leak_prep_select,0.8451150140259204
+BRFSS 2015,Logistic Regression,44,leak_tune_on_test,0.8465857077049013
+BRFSS 2015,Logistic Regression,44,leak_oversample_before_split,0.8568660954264077
+BRFSS 2015,Logistic Regression,44,leak_all_combined,0.856866935057845
+BRFSS 2015,Random Forest,44,clean,0.8415574334808493
+BRFSS 2015,Random Forest,44,leak_prep_select,0.8406409747224766
+BRFSS 2015,Random Forest,44,leak_tune_on_test,0.8420545136242588
+BRFSS 2015,Random Forest,44,leak_oversample_before_split,0.9502657510151027
+BRFSS 2015,Random Forest,44,leak_all_combined,0.9502664838211471
+BRFSS 2015,XGBoost,44,clean,0.8459386293528585
+BRFSS 2015,XGBoost,44,leak_prep_select,0.8445599262259688
+BRFSS 2015,XGBoost,44,leak_tune_on_test,0.8459386293528585
+BRFSS 2015,XGBoost,44,leak_oversample_before_split,0.9338472945832557
+BRFSS 2015,XGBoost,44,leak_all_combined,0.9338472945832557
+BRFSS 2015,Logistic Regression,45,clean,0.8481559746500503
+BRFSS 2015,Logistic Regression,45,leak_prep_select,0.8447009245202022
+BRFSS 2015,Logistic Regression,45,leak_tune_on_test,0.8481929100040769
+BRFSS 2015,Logistic Regression,45,leak_oversample_before_split,0.851065009436278
+BRFSS 2015,Logistic Regression,45,leak_all_combined,0.8533001797263916
+BRFSS 2015,Random Forest,45,clean,0.8405040964229323
+BRFSS 2015,Random Forest,45,leak_prep_select,0.837382678761467
+BRFSS 2015,Random Forest,45,leak_tune_on_test,0.8419218376260972
+BRFSS 2015,Random Forest,45,leak_oversample_before_split,0.949476198085031
+BRFSS 2015,Random Forest,45,leak_all_combined,0.9506401938318547
+BRFSS 2015,XGBoost,45,clean,0.8469330664804243
+BRFSS 2015,XGBoost,45,leak_prep_select,0.8440843622740857
+BRFSS 2015,XGBoost,45,leak_tune_on_test,0.8469330664804243
+BRFSS 2015,XGBoost,45,leak_oversample_before_split,0.9316316895177799
+BRFSS 2015,XGBoost,45,leak_all_combined,0.9332220495082792
+BRFSS 2015,Logistic Regression,46,clean,0.8456265589329911
+BRFSS 2015,Logistic Regression,46,leak_prep_select,0.8445008034864333
+BRFSS 2015,Logistic Regression,46,leak_tune_on_test,0.8461501218055076
+BRFSS 2015,Logistic Regression,46,leak_oversample_before_split,0.8505384838077233
+BRFSS 2015,Logistic Regression,46,leak_all_combined,0.8524705180130472
+BRFSS 2015,Random Forest,46,clean,0.8398262487622195
+BRFSS 2015,Random Forest,46,leak_prep_select,0.8392010721106462
+BRFSS 2015,Random Forest,46,leak_tune_on_test,0.8406124668924976
+BRFSS 2015,Random Forest,46,leak_oversample_before_split,0.9499852932225213
+BRFSS 2015,Random Forest,46,leak_all_combined,0.9508363489211137
+BRFSS 2015,XGBoost,46,clean,0.8449702498735088
+BRFSS 2015,XGBoost,46,leak_prep_select,0.8440435411442074
+BRFSS 2015,XGBoost,46,leak_tune_on_test,0.8451234535602813
+BRFSS 2015,XGBoost,46,leak_oversample_before_split,0.9301457958648338
+BRFSS 2015,XGBoost,46,leak_all_combined,0.9310884746569377
+BRFSS 2015,Logistic Regression,47,clean,0.8461531336393848
+BRFSS 2015,Logistic Regression,47,leak_prep_select,0.8448929680251048
+BRFSS 2015,Logistic Regression,47,leak_tune_on_test,0.8462068803535114
+BRFSS 2015,Logistic Regression,47,leak_oversample_before_split,0.854932223643915
+BRFSS 2015,Logistic Regression,47,leak_all_combined,0.8549620209409605
+BRFSS 2015,Random Forest,47,clean,0.8402509795803184
+BRFSS 2015,Random Forest,47,leak_prep_select,0.8397599922796417
+BRFSS 2015,Random Forest,47,leak_tune_on_test,0.8412142867998401
+BRFSS 2015,Random Forest,47,leak_oversample_before_split,0.950466511373247
+BRFSS 2015,Random Forest,47,leak_all_combined,0.9506614684122899
+BRFSS 2015,XGBoost,47,clean,0.8441267005289784
+BRFSS 2015,XGBoost,47,leak_prep_select,0.8429947668480804
+BRFSS 2015,XGBoost,47,leak_tune_on_test,0.844581939023065
+BRFSS 2015,XGBoost,47,leak_oversample_before_split,0.9362001483936775
+BRFSS 2015,XGBoost,47,leak_all_combined,0.9362001483936775
+BRFSS 2015,Logistic Regression,48,clean,0.8460014891635232
+BRFSS 2015,Logistic Regression,48,leak_prep_select,0.844819468700476
+BRFSS 2015,Logistic Regression,48,leak_tune_on_test,0.8465065416571989
+BRFSS 2015,Logistic Regression,48,leak_oversample_before_split,0.8490634968010806
+BRFSS 2015,Logistic Regression,48,leak_all_combined,0.8467054494295418
+BRFSS 2015,Random Forest,48,clean,0.8420368782702774
+BRFSS 2015,Random Forest,48,leak_prep_select,0.8395041516619841
+BRFSS 2015,Random Forest,48,leak_tune_on_test,0.8430015358777381
+BRFSS 2015,Random Forest,48,leak_oversample_before_split,0.9484484120001259
+BRFSS 2015,Random Forest,48,leak_all_combined,0.9475728630043413
+BRFSS 2015,XGBoost,48,clean,0.8456241142684761
+BRFSS 2015,XGBoost,48,leak_prep_select,0.8443223760809874
+BRFSS 2015,XGBoost,48,leak_tune_on_test,0.8460531626238772
+BRFSS 2015,XGBoost,48,leak_oversample_before_split,0.9282549892436484
+BRFSS 2015,XGBoost,48,leak_all_combined,0.9270260260350411
+BRFSS 2015,Logistic Regression,49,clean,0.8480926492694373
+BRFSS 2015,Logistic Regression,49,leak_prep_select,0.8455736321140057
+BRFSS 2015,Logistic Regression,49,leak_tune_on_test,0.8482439679317679
+BRFSS 2015,Logistic Regression,49,leak_oversample_before_split,0.8484052109023356
+BRFSS 2015,Logistic Regression,49,leak_all_combined,0.8532353999690931
+BRFSS 2015,Random Forest,49,clean,0.8430179987471907
+BRFSS 2015,Random Forest,49,leak_prep_select,0.8402985385320104
+BRFSS 2015,Random Forest,49,leak_tune_on_test,0.8436809770036039
+BRFSS 2015,Random Forest,49,leak_oversample_before_split,0.9491871006879078
+BRFSS 2015,Random Forest,49,leak_all_combined,0.950807941983913
+BRFSS 2015,XGBoost,49,clean,0.8471981957298352
+BRFSS 2015,XGBoost,49,leak_prep_select,0.8440220153916685
+BRFSS 2015,XGBoost,49,leak_tune_on_test,0.847877037823538
+BRFSS 2015,XGBoost,49,leak_oversample_before_split,0.9341880973991218
+BRFSS 2015,XGBoost,49,leak_all_combined,0.9349504737031384
+BRFSS 2015,Logistic Regression,50,clean,0.8452656830326768
+BRFSS 2015,Logistic Regression,50,leak_prep_select,0.8452092947470355
+BRFSS 2015,Logistic Regression,50,leak_tune_on_test,0.8454870608512939
+BRFSS 2015,Logistic Regression,50,leak_oversample_before_split,0.8526283448601942
+BRFSS 2015,Logistic Regression,50,leak_all_combined,0.8540795998538216
+BRFSS 2015,Random Forest,50,clean,0.8399426976122643
+BRFSS 2015,Random Forest,50,leak_prep_select,0.84007669282785
+BRFSS 2015,Random Forest,50,leak_tune_on_test,0.841749798824238
+BRFSS 2015,Random Forest,50,leak_oversample_before_split,0.9494867120082177
+BRFSS 2015,Random Forest,50,leak_all_combined,0.9500092220556159
+BRFSS 2015,XGBoost,50,clean,0.8447731118933552
+BRFSS 2015,XGBoost,50,leak_prep_select,0.8447731118933552
+BRFSS 2015,XGBoost,50,leak_tune_on_test,0.844984839908691
+BRFSS 2015,XGBoost,50,leak_oversample_before_split,0.932393026953078
+BRFSS 2015,XGBoost,50,leak_all_combined,0.9325736126924262
+BRFSS 2015,Logistic Regression,51,clean,0.8462141575702757
+BRFSS 2015,Logistic Regression,51,leak_prep_select,0.8452262068252419
+BRFSS 2015,Logistic Regression,51,leak_tune_on_test,0.8465343425975401
+BRFSS 2015,Logistic Regression,51,leak_oversample_before_split,0.8535224341469453
+BRFSS 2015,Logistic Regression,51,leak_all_combined,0.8570665116297593
+BRFSS 2015,Random Forest,51,clean,0.8392784441793525
+BRFSS 2015,Random Forest,51,leak_prep_select,0.8384905309110378
+BRFSS 2015,Random Forest,51,leak_tune_on_test,0.8406914319300485
+BRFSS 2015,Random Forest,51,leak_oversample_before_split,0.9488345167068445
+BRFSS 2015,Random Forest,51,leak_all_combined,0.9495580378784423
+BRFSS 2015,XGBoost,51,clean,0.8450131058721088
+BRFSS 2015,XGBoost,51,leak_prep_select,0.8438008043779981
+BRFSS 2015,XGBoost,51,leak_tune_on_test,0.8454765427181357
+BRFSS 2015,XGBoost,51,leak_oversample_before_split,0.9321468727556971
+BRFSS 2015,XGBoost,51,leak_all_combined,0.9341988686970446
+BRFSS 2020,Logistic Regression,42,clean,0.8333295442329586
+BRFSS 2020,Logistic Regression,42,leak_prep_select,0.8333275803769429
+BRFSS 2020,Logistic Regression,42,leak_tune_on_test,0.833523883981395
+BRFSS 2020,Logistic Regression,42,leak_oversample_before_split,0.8354130227347616
+BRFSS 2020,Logistic Regression,42,leak_all_combined,0.8354504750624496
+BRFSS 2020,Random Forest,42,clean,0.8276814792164371
+BRFSS 2020,Random Forest,42,leak_prep_select,0.8276882912136354
+BRFSS 2020,Random Forest,42,leak_tune_on_test,0.8290862460180598
+BRFSS 2020,Random Forest,42,leak_oversample_before_split,0.9015722576579301
+BRFSS 2020,Random Forest,42,leak_all_combined,0.9014829184032245
+BRFSS 2020,XGBoost,42,clean,0.8314301885949582
+BRFSS 2020,XGBoost,42,leak_prep_select,0.8314301885949582
+BRFSS 2020,XGBoost,42,leak_tune_on_test,0.8317342106209363
+BRFSS 2020,XGBoost,42,leak_oversample_before_split,0.8901240398016002
+BRFSS 2020,XGBoost,42,leak_all_combined,0.8901240398016002
+BRFSS 2020,Logistic Regression,43,clean,0.8333255637421356
+BRFSS 2020,Logistic Regression,43,leak_prep_select,0.8333326483981869
+BRFSS 2020,Logistic Regression,43,leak_tune_on_test,0.8334453180522153
+BRFSS 2020,Logistic Regression,43,leak_oversample_before_split,0.8344413959802713
+BRFSS 2020,Logistic Regression,43,leak_all_combined,0.834475204016824
+BRFSS 2020,Random Forest,43,clean,0.8272935331481192
+BRFSS 2020,Random Forest,43,leak_prep_select,0.8272949476686801
+BRFSS 2020,Random Forest,43,leak_tune_on_test,0.8281190843674633
+BRFSS 2020,Random Forest,43,leak_oversample_before_split,0.9037513210647393
+BRFSS 2020,Random Forest,43,leak_all_combined,0.9037915494278093
+BRFSS 2020,XGBoost,43,clean,0.831964759530039
+BRFSS 2020,XGBoost,43,leak_prep_select,0.831964759530039
+BRFSS 2020,XGBoost,43,leak_tune_on_test,0.83199979742629
+BRFSS 2020,XGBoost,43,leak_oversample_before_split,0.8933687416357294
+BRFSS 2020,XGBoost,43,leak_all_combined,0.8933687416357294
+BRFSS 2020,Logistic Regression,44,clean,0.8339768713014022
+BRFSS 2020,Logistic Regression,44,leak_prep_select,0.8339357487569771
+BRFSS 2020,Logistic Regression,44,leak_tune_on_test,0.8341018422894282
+BRFSS 2020,Logistic Regression,44,leak_oversample_before_split,0.837756794165981
+BRFSS 2020,Logistic Regression,44,leak_all_combined,0.8378542135561666
+BRFSS 2020,Random Forest,44,clean,0.8279737569736367
+BRFSS 2020,Random Forest,44,leak_prep_select,0.8279675254494455
+BRFSS 2020,Random Forest,44,leak_tune_on_test,0.8289091411350891
+BRFSS 2020,Random Forest,44,leak_oversample_before_split,0.904242142298121
+BRFSS 2020,Random Forest,44,leak_all_combined,0.9043128416042701
+BRFSS 2020,XGBoost,44,clean,0.8318668773804223
+BRFSS 2020,XGBoost,44,leak_prep_select,0.8318668773804223
+BRFSS 2020,XGBoost,44,leak_tune_on_test,0.8320860415492793
+BRFSS 2020,XGBoost,44,leak_oversample_before_split,0.8932141819256104
+BRFSS 2020,XGBoost,44,leak_all_combined,0.8932141819256104
+BRFSS 2020,Logistic Regression,45,clean,0.8331324032976506
+BRFSS 2020,Logistic Regression,45,leak_prep_select,0.8331791969820033
+BRFSS 2020,Logistic Regression,45,leak_tune_on_test,0.8335035642345217
+BRFSS 2020,Logistic Regression,45,leak_oversample_before_split,0.8345800710467983
+BRFSS 2020,Logistic Regression,45,leak_all_combined,0.8345933862423365
+BRFSS 2020,Random Forest,45,clean,0.8261859404437271
+BRFSS 2020,Random Forest,45,leak_prep_select,0.8261723244848277
+BRFSS 2020,Random Forest,45,leak_tune_on_test,0.8268115847797951
+BRFSS 2020,Random Forest,45,leak_oversample_before_split,0.9012242243574541
+BRFSS 2020,Random Forest,45,leak_all_combined,0.9011578697980582
+BRFSS 2020,XGBoost,45,clean,0.830676840021022
+BRFSS 2020,XGBoost,45,leak_prep_select,0.830676840021022
+BRFSS 2020,XGBoost,45,leak_tune_on_test,0.830676840021022
+BRFSS 2020,XGBoost,45,leak_oversample_before_split,0.891449369485265
+BRFSS 2020,XGBoost,45,leak_all_combined,0.891449369485265
+BRFSS 2020,Logistic Regression,46,clean,0.8329988344322177
+BRFSS 2020,Logistic Regression,46,leak_prep_select,0.8330096103011859
+BRFSS 2020,Logistic Regression,46,leak_tune_on_test,0.8331330849528606
+BRFSS 2020,Logistic Regression,46,leak_oversample_before_split,0.8315004772517947
+BRFSS 2020,Logistic Regression,46,leak_all_combined,0.8315376918723111
+BRFSS 2020,Random Forest,46,clean,0.8261892499378038
+BRFSS 2020,Random Forest,46,leak_prep_select,0.8261883978103809
+BRFSS 2020,Random Forest,46,leak_tune_on_test,0.8278046813649527
+BRFSS 2020,Random Forest,46,leak_oversample_before_split,0.9019496218544605
+BRFSS 2020,Random Forest,46,leak_all_combined,0.9019896442695516
+BRFSS 2020,XGBoost,46,clean,0.83192464650293
+BRFSS 2020,XGBoost,46,leak_prep_select,0.83192464650293
+BRFSS 2020,XGBoost,46,leak_tune_on_test,0.83192464650293
+BRFSS 2020,XGBoost,46,leak_oversample_before_split,0.8889229491369092
+BRFSS 2020,XGBoost,46,leak_all_combined,0.8889229491369092
+BRFSS 2020,Logistic Regression,47,clean,0.8328674782687786
+BRFSS 2020,Logistic Regression,47,leak_prep_select,0.8328279665665421
+BRFSS 2020,Logistic Regression,47,leak_tune_on_test,0.83312508482583
+BRFSS 2020,Logistic Regression,47,leak_oversample_before_split,0.837515076714322
+BRFSS 2020,Logistic Regression,47,leak_all_combined,0.8375538599541817
+BRFSS 2020,Random Forest,47,clean,0.8270187038287267
+BRFSS 2020,Random Forest,47,leak_prep_select,0.8270428260110526
+BRFSS 2020,Random Forest,47,leak_tune_on_test,0.8277973343940953
+BRFSS 2020,Random Forest,47,leak_oversample_before_split,0.9032007242636692
+BRFSS 2020,Random Forest,47,leak_all_combined,0.9032700410737805
+BRFSS 2020,XGBoost,47,clean,0.8309511359202606
+BRFSS 2020,XGBoost,47,leak_prep_select,0.8309511359202606
+BRFSS 2020,XGBoost,47,leak_tune_on_test,0.8314432268599147
+BRFSS 2020,XGBoost,47,leak_oversample_before_split,0.893307420799478
+BRFSS 2020,XGBoost,47,leak_all_combined,0.893307420799478
+BRFSS 2020,Logistic Regression,48,clean,0.8333732213779583
+BRFSS 2020,Logistic Regression,48,leak_prep_select,0.8334372956623819
+BRFSS 2020,Logistic Regression,48,leak_tune_on_test,0.8337502690440504
+BRFSS 2020,Logistic Regression,48,leak_oversample_before_split,0.8341338360250573
+BRFSS 2020,Logistic Regression,48,leak_all_combined,0.8341484279915041
+BRFSS 2020,Random Forest,48,clean,0.8272755346923084
+BRFSS 2020,Random Forest,48,leak_prep_select,0.8272826183439225
+BRFSS 2020,Random Forest,48,leak_tune_on_test,0.8304871440974345
+BRFSS 2020,Random Forest,48,leak_oversample_before_split,0.9018911424222156
+BRFSS 2020,Random Forest,48,leak_all_combined,0.9018648829118687
+BRFSS 2020,XGBoost,48,clean,0.8317356358245975
+BRFSS 2020,XGBoost,48,leak_prep_select,0.8317356358245975
+BRFSS 2020,XGBoost,48,leak_tune_on_test,0.8322758152129521
+BRFSS 2020,XGBoost,48,leak_oversample_before_split,0.889940260931408
+BRFSS 2020,XGBoost,48,leak_all_combined,0.889940260931408
+BRFSS 2020,Logistic Regression,49,clean,0.8328601160732465
+BRFSS 2020,Logistic Regression,49,leak_prep_select,0.8328416971728375
+BRFSS 2020,Logistic Regression,49,leak_tune_on_test,0.8331125577267062
+BRFSS 2020,Logistic Regression,49,leak_oversample_before_split,0.8322147972419851
+BRFSS 2020,Logistic Regression,49,leak_all_combined,0.8322362265457011
+BRFSS 2020,Random Forest,49,clean,0.826767421256994
+BRFSS 2020,Random Forest,49,leak_prep_select,0.8268104037440274
+BRFSS 2020,Random Forest,49,leak_tune_on_test,0.8277731649186102
+BRFSS 2020,Random Forest,49,leak_oversample_before_split,0.9006298344575772
+BRFSS 2020,Random Forest,49,leak_all_combined,0.9006640559400246
+BRFSS 2020,XGBoost,49,clean,0.83140429686937
+BRFSS 2020,XGBoost,49,leak_prep_select,0.83140429686937
+BRFSS 2020,XGBoost,49,leak_tune_on_test,0.8314394588136121
+BRFSS 2020,XGBoost,49,leak_oversample_before_split,0.8917825886454047
+BRFSS 2020,XGBoost,49,leak_all_combined,0.8917825886454047
+BRFSS 2020,Logistic Regression,50,clean,0.8329600366852979
+BRFSS 2020,Logistic Regression,50,leak_prep_select,0.8329663093914134
+BRFSS 2020,Logistic Regression,50,leak_tune_on_test,0.8332645730737791
+BRFSS 2020,Logistic Regression,50,leak_oversample_before_split,0.8341371037636597
+BRFSS 2020,Logistic Regression,50,leak_all_combined,0.8341596148173671
+BRFSS 2020,Random Forest,50,clean,0.8256437015425678
+BRFSS 2020,Random Forest,50,leak_prep_select,0.8256587330264654
+BRFSS 2020,Random Forest,50,leak_tune_on_test,0.8267219708189544
+BRFSS 2020,Random Forest,50,leak_oversample_before_split,0.9009299926463165
+BRFSS 2020,Random Forest,50,leak_all_combined,0.9009401928157125
+BRFSS 2020,XGBoost,50,clean,0.8303158896312814
+BRFSS 2020,XGBoost,50,leak_prep_select,0.8303158896312814
+BRFSS 2020,XGBoost,50,leak_tune_on_test,0.8303218685853629
+BRFSS 2020,XGBoost,50,leak_oversample_before_split,0.8898346809106943
+BRFSS 2020,XGBoost,50,leak_all_combined,0.8898346809106943
+BRFSS 2020,Logistic Regression,51,clean,0.8335746520931954
+BRFSS 2020,Logistic Regression,51,leak_prep_select,0.8335917438590773
+BRFSS 2020,Logistic Regression,51,leak_tune_on_test,0.8338301938941347
+BRFSS 2020,Logistic Regression,51,leak_oversample_before_split,0.8358625140982191
+BRFSS 2020,Logistic Regression,51,leak_all_combined,0.8358990319393762
+BRFSS 2020,Random Forest,51,clean,0.8273342435574726
+BRFSS 2020,Random Forest,51,leak_prep_select,0.8273262766408829
+BRFSS 2020,Random Forest,51,leak_tune_on_test,0.8283660883239881
+BRFSS 2020,Random Forest,51,leak_oversample_before_split,0.9028587986188304
+BRFSS 2020,Random Forest,51,leak_all_combined,0.902816428774581
+BRFSS 2020,XGBoost,51,clean,0.8317019769828248
+BRFSS 2020,XGBoost,51,leak_prep_select,0.8317019769828248
+BRFSS 2020,XGBoost,51,leak_tune_on_test,0.8319839412627197
+BRFSS 2020,XGBoost,51,leak_oversample_before_split,0.8916253071138203
+BRFSS 2020,XGBoost,51,leak_all_combined,0.8916253071138203
+Framingham,Logistic Regression,42,clean,0.7132248702123533
+Framingham,Logistic Regression,42,leak_prep_select,0.7196438628731465
+Framingham,Logistic Regression,42,leak_tune_on_test,0.7148049353728142
+Framingham,Logistic Regression,42,leak_oversample_before_split,0.7239914761461697
+Framingham,Logistic Regression,42,leak_all_combined,0.7247605063266109
+Framingham,Random Forest,42,clean,0.7056763266123066
+Framingham,Random Forest,42,leak_prep_select,0.7126425038567457
+Framingham,Random Forest,42,leak_tune_on_test,0.7097278602407626
+Framingham,Random Forest,42,leak_oversample_before_split,0.9522986684574745
+Framingham,Random Forest,42,leak_all_combined,0.9524602017044483
+Framingham,XGBoost,42,clean,0.7060995783452733
+Framingham,XGBoost,42,leak_prep_select,0.7120690351384353
+Framingham,XGBoost,42,leak_tune_on_test,0.7060995783452733
+Framingham,XGBoost,42,leak_oversample_before_split,0.9348257202509795
+Framingham,XGBoost,42,leak_all_combined,0.9332517206864305
+Framingham,Logistic Regression,43,clean,0.7178391312595536
+Framingham,Logistic Regression,43,leak_prep_select,0.7195246848332497
+Framingham,Logistic Regression,43,leak_tune_on_test,0.7193253181129597
+Framingham,Logistic Regression,43,leak_oversample_before_split,0.7241262020840171
+Framingham,Logistic Regression,43,leak_all_combined,0.7256595645835309
+Framingham,Random Forest,43,clean,0.7086207098770424
+Framingham,Random Forest,43,leak_prep_select,0.7151361958633046
+Framingham,Random Forest,43,leak_tune_on_test,0.71341500944949
+Framingham,Random Forest,43,leak_oversample_before_split,0.9568031367721914
+Framingham,Random Forest,43,leak_all_combined,0.9557843601569772
+Framingham,XGBoost,43,clean,0.7104724602423611
+Framingham,XGBoost,43,leak_prep_select,0.7122671889688932
+Framingham,XGBoost,43,leak_tune_on_test,0.7104768005201388
+Framingham,XGBoost,43,leak_oversample_before_split,0.933624276191907
+Framingham,XGBoost,43,leak_all_combined,0.931286482979911
+Framingham,Logistic Regression,44,clean,0.7157378313821339
+Framingham,Logistic Regression,44,leak_prep_select,0.7194718123733916
+Framingham,Logistic Regression,44,leak_tune_on_test,0.7174323665198579
+Framingham,Logistic Regression,44,leak_oversample_before_split,0.7248821257524477
+Framingham,Logistic Regression,44,leak_all_combined,0.7250785353677013
+Framingham,Random Forest,44,clean,0.7061868736099094
+Framingham,Random Forest,44,leak_prep_select,0.7116948449436453
+Framingham,Random Forest,44,leak_tune_on_test,0.7102300393315241
+Framingham,Random Forest,44,leak_oversample_before_split,0.9648652874953602
+Framingham,Random Forest,44,leak_all_combined,0.9630387769419098
+Framingham,XGBoost,44,clean,0.7076831588822529
+Framingham,XGBoost,44,leak_prep_select,0.7131937142678493
+Framingham,XGBoost,44,leak_tune_on_test,0.7076831588822529
+Framingham,XGBoost,44,leak_oversample_before_split,0.9444341599806906
+Framingham,XGBoost,44,leak_all_combined,0.9428706055410585
+Framingham,Logistic Regression,45,clean,0.7127197827690762
+Framingham,Logistic Regression,45,leak_prep_select,0.7186806026546659
+Framingham,Logistic Regression,45,leak_tune_on_test,0.7151252886171713
+Framingham,Logistic Regression,45,leak_oversample_before_split,0.7266807011446597
+Framingham,Logistic Regression,45,leak_all_combined,0.7281910831872337
+Framingham,Random Forest,45,clean,0.7074222005173235
+Framingham,Random Forest,45,leak_prep_select,0.7135399698937245
+Framingham,Random Forest,45,leak_tune_on_test,0.7093788736737001
+Framingham,Random Forest,45,leak_oversample_before_split,0.9481875018940823
+Framingham,Random Forest,45,leak_all_combined,0.9527502337915454
+Framingham,XGBoost,45,clean,0.7052174865295141
+Framingham,XGBoost,45,leak_prep_select,0.7110474189701571
+Framingham,XGBoost,45,leak_tune_on_test,0.7052174865295141
+Framingham,XGBoost,45,leak_oversample_before_split,0.931062226056597
+Framingham,XGBoost,45,leak_all_combined,0.9332630180140388
+Framingham,Logistic Regression,46,clean,0.7143488949963778
+Framingham,Logistic Regression,46,leak_prep_select,0.7189746687226868
+Framingham,Logistic Regression,46,leak_tune_on_test,0.7160770642803043
+Framingham,Logistic Regression,46,leak_oversample_before_split,0.7233771438593369
+Framingham,Logistic Regression,46,leak_all_combined,0.7239364945647093
+Framingham,Random Forest,46,clean,0.7047230073711769
+Framingham,Random Forest,46,leak_prep_select,0.7106411421496354
+Framingham,Random Forest,46,leak_tune_on_test,0.7094607819863653
+Framingham,Random Forest,46,leak_oversample_before_split,0.9636758113496204
+Framingham,Random Forest,46,leak_all_combined,0.9675882889510901
+Framingham,XGBoost,46,clean,0.7078429271366609
+Framingham,XGBoost,46,leak_prep_select,0.7112210622878877
+Framingham,XGBoost,46,leak_tune_on_test,0.7081221694089813
+Framingham,XGBoost,46,leak_oversample_before_split,0.9388532688582355
+Framingham,XGBoost,46,leak_all_combined,0.9393706343418555
+Framingham,Logistic Regression,47,clean,0.7117618888776955
+Framingham,Logistic Regression,47,leak_prep_select,0.7199779388632863
+Framingham,Logistic Regression,47,leak_tune_on_test,0.7122400604077794
+Framingham,Logistic Regression,47,leak_oversample_before_split,0.7187049055280121
+Framingham,Logistic Regression,47,leak_all_combined,0.719840333431557
+Framingham,Random Forest,47,clean,0.7048505298619497
+Framingham,Random Forest,47,leak_prep_select,0.7153328247167559
+Framingham,Random Forest,47,leak_tune_on_test,0.7084715964568441
+Framingham,Random Forest,47,leak_oversample_before_split,0.9607949826002347
+Framingham,Random Forest,47,leak_all_combined,0.9659485789708185
+Framingham,XGBoost,47,clean,0.702375849997387
+Framingham,XGBoost,47,leak_prep_select,0.7113455005707486
+Framingham,XGBoost,47,leak_tune_on_test,0.7033979216442448
+Framingham,XGBoost,47,leak_oversample_before_split,0.937865173151897
+Framingham,XGBoost,47,leak_all_combined,0.9397171047074473
+Framingham,Logistic Regression,48,clean,0.7160227588189
+Framingham,Logistic Regression,48,leak_prep_select,0.7190363384914836
+Framingham,Logistic Regression,48,leak_tune_on_test,0.7186096837717533
+Framingham,Logistic Regression,48,leak_oversample_before_split,0.7222766664753779
+Framingham,Logistic Regression,48,leak_all_combined,0.7234691946458889
+Framingham,Random Forest,48,clean,0.7040663034578879
+Framingham,Random Forest,48,leak_prep_select,0.7123883146728202
+Framingham,Random Forest,48,leak_tune_on_test,0.7109146433726493
+Framingham,Random Forest,48,leak_oversample_before_split,0.9497950457900435
+Framingham,Random Forest,48,leak_all_combined,0.946956866937523
+Framingham,XGBoost,48,clean,0.7092937412713393
+Framingham,XGBoost,48,leak_prep_select,0.711040753896203
+Framingham,XGBoost,48,leak_tune_on_test,0.7096657049159361
+Framingham,XGBoost,48,leak_oversample_before_split,0.9279189081316901
+Framingham,XGBoost,48,leak_all_combined,0.9283942733483656
+Framingham,Logistic Regression,49,clean,0.7138460378702866
+Framingham,Logistic Regression,49,leak_prep_select,0.7192679258231268
+Framingham,Logistic Regression,49,leak_tune_on_test,0.7149609848798799
+Framingham,Logistic Regression,49,leak_oversample_before_split,0.7260437360523005
+Framingham,Logistic Regression,49,leak_all_combined,0.7270219588883666
+Framingham,Random Forest,49,clean,0.7060235177626867
+Framingham,Random Forest,49,leak_prep_select,0.7124091676459912
+Framingham,Random Forest,49,leak_tune_on_test,0.7103130807018478
+Framingham,Random Forest,49,leak_oversample_before_split,0.9495292622546854
+Framingham,Random Forest,49,leak_all_combined,0.9505720321906939
+Framingham,XGBoost,49,clean,0.7076293435627828
+Framingham,XGBoost,49,leak_prep_select,0.7120629067439862
+Framingham,XGBoost,49,leak_tune_on_test,0.7076293435627828
+Framingham,XGBoost,49,leak_oversample_before_split,0.9275162066276652
+Framingham,XGBoost,49,leak_all_combined,0.9303800888483099
+Framingham,Logistic Regression,50,clean,0.7151010062999845
+Framingham,Logistic Regression,50,leak_prep_select,0.7189596850871592
+Framingham,Logistic Regression,50,leak_tune_on_test,0.716521868301772
+Framingham,Logistic Regression,50,leak_oversample_before_split,0.7207841871372631
+Framingham,Logistic Regression,50,leak_all_combined,0.7205783748140038
+Framingham,Random Forest,50,clean,0.7065002711954139
+Framingham,Random Forest,50,leak_prep_select,0.7113239442578824
+Framingham,Random Forest,50,leak_tune_on_test,0.7098376943365915
+Framingham,Random Forest,50,leak_oversample_before_split,0.9583881778960761
+Framingham,Random Forest,50,leak_all_combined,0.9527526265144868
+Framingham,XGBoost,50,clean,0.7054308578064334
+Framingham,XGBoost,50,leak_prep_select,0.7090636795016397
+Framingham,XGBoost,50,leak_tune_on_test,0.7054308578064334
+Framingham,XGBoost,50,leak_oversample_before_split,0.9379783855390768
+Framingham,XGBoost,50,leak_all_combined,0.9347832707775721
+Framingham,Logistic Regression,51,clean,0.7137553770197447
+Framingham,Logistic Regression,51,leak_prep_select,0.7178940716581447
+Framingham,Logistic Regression,51,leak_tune_on_test,0.7155696731687679
+Framingham,Logistic Regression,51,leak_oversample_before_split,0.721484395233769
+Framingham,Logistic Regression,51,leak_all_combined,0.7216236680437318
+Framingham,Random Forest,51,clean,0.7028665078806615
+Framingham,Random Forest,51,leak_prep_select,0.7097254926155145
+Framingham,Random Forest,51,leak_tune_on_test,0.7078395232841904
+Framingham,Random Forest,51,leak_oversample_before_split,0.9543618742785023
+Framingham,Random Forest,51,leak_all_combined,0.954268308226131
+Framingham,XGBoost,51,clean,0.7055457392048372
+Framingham,XGBoost,51,leak_prep_select,0.709467173239709
+Framingham,XGBoost,51,leak_tune_on_test,0.7056834070498754
+Framingham,XGBoost,51,leak_oversample_before_split,0.9333847056805704
+Framingham,XGBoost,51,leak_all_combined,0.9329243227890176
+UCI Cleveland,Logistic Regression,42,clean,0.9135049235743681
+UCI Cleveland,Logistic Regression,42,leak_prep_select,0.9163450811020254
+UCI Cleveland,Logistic Regression,42,leak_tune_on_test,0.9177670387739832
+UCI Cleveland,Logistic Regression,42,leak_oversample_before_split,0.9144417661463117
+UCI Cleveland,Logistic Regression,42,leak_all_combined,0.9178298132843588
+UCI Cleveland,Random Forest,42,clean,0.9141978648923096
+UCI Cleveland,Random Forest,42,leak_prep_select,0.915139740660574
+UCI Cleveland,Random Forest,42,leak_tune_on_test,0.9161789856234301
+UCI Cleveland,Random Forest,42,leak_oversample_before_split,0.9139826293235384
+UCI Cleveland,Random Forest,42,leak_all_combined,0.9137377563513926
+UCI Cleveland,XGBoost,42,clean,0.8926039077948802
+UCI Cleveland,XGBoost,42,leak_prep_select,0.8931653255437978
+UCI Cleveland,XGBoost,42,leak_tune_on_test,0.9008063021083854
+UCI Cleveland,XGBoost,42,leak_oversample_before_split,0.9070123584328128
+UCI Cleveland,XGBoost,42,leak_all_combined,0.9071013161922252
+UCI Cleveland,Logistic Regression,43,clean,0.9112480626369515
+UCI Cleveland,Logistic Regression,43,leak_prep_select,0.9150737701084922
+UCI Cleveland,Logistic Regression,43,leak_tune_on_test,0.9184786856661857
+UCI Cleveland,Logistic Regression,43,leak_oversample_before_split,0.9142064585246403
+UCI Cleveland,Logistic Regression,43,leak_all_combined,0.9207969850015305
+UCI Cleveland,Random Forest,43,clean,0.9044864985837209
+UCI Cleveland,Random Forest,43,leak_prep_select,0.9040633684730905
+UCI Cleveland,Random Forest,43,leak_tune_on_test,0.9061219837261505
+UCI Cleveland,Random Forest,43,leak_oversample_before_split,0.9149659473523112
+UCI Cleveland,Random Forest,43,leak_all_combined,0.9218032598714418
+UCI Cleveland,XGBoost,43,clean,0.8859655583613917
+UCI Cleveland,XGBoost,43,leak_prep_select,0.8920107991288546
+UCI Cleveland,XGBoost,43,leak_tune_on_test,0.8919500060125062
+UCI Cleveland,XGBoost,43,leak_oversample_before_split,0.9020230716253442
+UCI Cleveland,XGBoost,43,leak_all_combined,0.9096514386287112
+UCI Cleveland,Logistic Regression,44,clean,0.9123906893004115
+UCI Cleveland,Logistic Regression,44,leak_prep_select,0.9158629115226338
+UCI Cleveland,Logistic Regression,44,leak_tune_on_test,0.9155917642028751
+UCI Cleveland,Logistic Regression,44,leak_oversample_before_split,0.9141509794918885
+UCI Cleveland,Logistic Regression,44,leak_all_combined,0.9234848484848485
+UCI Cleveland,Random Forest,44,clean,0.9064618573299127
+UCI Cleveland,Random Forest,44,leak_prep_select,0.909588360456416
+UCI Cleveland,Random Forest,44,leak_tune_on_test,0.9103633891828335
+UCI Cleveland,Random Forest,44,leak_oversample_before_split,0.9173467630853994
+UCI Cleveland,Random Forest,44,leak_all_combined,0.9219333486378941
+UCI Cleveland,XGBoost,44,clean,0.8962606387953609
+UCI Cleveland,XGBoost,44,leak_prep_select,0.8930991462241463
+UCI Cleveland,XGBoost,44,leak_tune_on_test,0.8982955380524823
+UCI Cleveland,XGBoost,44,leak_oversample_before_split,0.9068334863789409
+UCI Cleveland,XGBoost,44,leak_all_combined,0.9153141261095806
+UCI Cleveland,Logistic Regression,45,clean,0.9108593374218376
+UCI Cleveland,Logistic Regression,45,leak_prep_select,0.9148480506119395
+UCI Cleveland,Logistic Regression,45,leak_tune_on_test,0.9180714218908662
+UCI Cleveland,Logistic Regression,45,leak_oversample_before_split,0.9005528772574227
+UCI Cleveland,Logistic Regression,45,leak_all_combined,0.908495944291399
+UCI Cleveland,Random Forest,45,clean,0.9084324561755116
+UCI Cleveland,Random Forest,45,leak_prep_select,0.9088870684356796
+UCI Cleveland,Random Forest,45,leak_tune_on_test,0.9113126970765859
+UCI Cleveland,Random Forest,45,leak_oversample_before_split,0.9081592439546985
+UCI Cleveland,Random Forest,45,leak_all_combined,0.9119222528313439
+UCI Cleveland,XGBoost,45,clean,0.8985510695580142
+UCI Cleveland,XGBoost,45,leak_prep_select,0.9002936942173054
+UCI Cleveland,XGBoost,45,leak_tune_on_test,0.9004015852974186
+UCI Cleveland,XGBoost,45,leak_oversample_before_split,0.8951226277930824
+UCI Cleveland,XGBoost,45,leak_all_combined,0.9034664830119375
+UCI Cleveland,Logistic Regression,46,clean,0.9061252405002407
+UCI Cleveland,Logistic Regression,46,leak_prep_select,0.9098112407140184
+UCI Cleveland,Logistic Regression,46,leak_tune_on_test,0.9133944437763883
+UCI Cleveland,Logistic Regression,46,leak_oversample_before_split,0.9172138047138048
+UCI Cleveland,Logistic Regression,46,leak_all_combined,0.9257231404958677
+UCI Cleveland,Random Forest,46,clean,0.8979802155149378
+UCI Cleveland,Random Forest,46,leak_prep_select,0.9004150299289188
+UCI Cleveland,Random Forest,46,leak_tune_on_test,0.9023308481641815
+UCI Cleveland,Random Forest,46,leak_oversample_before_split,0.9121346036118765
+UCI Cleveland,Random Forest,46,leak_all_combined,0.918558692990511
+UCI Cleveland,XGBoost,46,clean,0.8832951706215597
+UCI Cleveland,XGBoost,46,leak_prep_select,0.8846074000587889
+UCI Cleveland,XGBoost,46,leak_tune_on_test,0.8852939948426061
+UCI Cleveland,XGBoost,46,leak_oversample_before_split,0.903820400979492
+UCI Cleveland,XGBoost,46,leak_all_combined,0.9113368533823079
+UCI Cleveland,Logistic Regression,47,clean,0.9156525573192238
+UCI Cleveland,Logistic Regression,47,leak_prep_select,0.9154507208326652
+UCI Cleveland,Logistic Regression,47,leak_tune_on_test,0.9200411021591577
+UCI Cleveland,Logistic Regression,47,leak_oversample_before_split,0.9074705387205388
+UCI Cleveland,Logistic Regression,47,leak_all_combined,0.9116065962656871
+UCI Cleveland,Random Forest,47,clean,0.9056411502592059
+UCI Cleveland,Random Forest,47,leak_prep_select,0.9082104944952168
+UCI Cleveland,Random Forest,47,leak_tune_on_test,0.9112828015605794
+UCI Cleveland,Random Forest,47,leak_oversample_before_split,0.9125153045607592
+UCI Cleveland,Random Forest,47,leak_all_combined,0.9167680593816956
+UCI Cleveland,XGBoost,47,clean,0.8861529481321145
+UCI Cleveland,XGBoost,47,leak_prep_select,0.8887059249906472
+UCI Cleveland,XGBoost,47,leak_tune_on_test,0.8930793550585215
+UCI Cleveland,XGBoost,47,leak_oversample_before_split,0.8967774334251607
+UCI Cleveland,XGBoost,47,leak_all_combined,0.911739554637282
+UCI Cleveland,Logistic Regression,48,clean,0.9180425284591949
+UCI Cleveland,Logistic Regression,48,leak_prep_select,0.9180519647533535
+UCI Cleveland,Logistic Regression,48,leak_tune_on_test,0.9206248997915664
+UCI Cleveland,Logistic Regression,48,leak_oversample_before_split,0.9222815273951638
+UCI Cleveland,Logistic Regression,48,leak_all_combined,0.9290021426385063
+UCI Cleveland,Random Forest,48,clean,0.9070919178558068
+UCI Cleveland,Random Forest,48,leak_prep_select,0.9086421423226978
+UCI Cleveland,Random Forest,48,leak_tune_on_test,0.9116669338891561
+UCI Cleveland,Random Forest,48,leak_oversample_before_split,0.9196166207529844
+UCI Cleveland,Random Forest,48,leak_all_combined,0.9240664217936947
+UCI Cleveland,XGBoost,48,clean,0.8930204826038161
+UCI Cleveland,XGBoost,48,leak_prep_select,0.893834425605259
+UCI Cleveland,XGBoost,48,leak_tune_on_test,0.8954870296884185
+UCI Cleveland,XGBoost,48,leak_oversample_before_split,0.9033689164370983
+UCI Cleveland,XGBoost,48,leak_all_combined,0.9097815273951638
+UCI Cleveland,Logistic Regression,49,clean,0.9161881713965049
+UCI Cleveland,Logistic Regression,49,leak_prep_select,0.9170029494682272
+UCI Cleveland,Logistic Regression,49,leak_tune_on_test,0.9205115807546363
+UCI Cleveland,Logistic Regression,49,leak_oversample_before_split,0.9135387970615242
+UCI Cleveland,Logistic Regression,49,leak_all_combined,0.9204411539638813
+UCI Cleveland,Random Forest,49,clean,0.9128173267062156
+UCI Cleveland,Random Forest,49,leak_prep_select,0.9151365673935119
+UCI Cleveland,Random Forest,49,leak_tune_on_test,0.9162148936454492
+UCI Cleveland,Random Forest,49,leak_oversample_before_split,0.9135904499540863
+UCI Cleveland,Random Forest,49,leak_all_combined,0.917404155188246
+UCI Cleveland,XGBoost,49,clean,0.9020493042194431
+UCI Cleveland,XGBoost,49,leak_prep_select,0.8974733696087863
+UCI Cleveland,XGBoost,49,leak_tune_on_test,0.9039639533563144
+UCI Cleveland,XGBoost,49,leak_oversample_before_split,0.9027940388735842
+UCI Cleveland,XGBoost,49,leak_all_combined,0.9090870829507193
+UCI Cleveland,Logistic Regression,50,clean,0.9080215180909625
+UCI Cleveland,Logistic Regression,50,leak_prep_select,0.9105906953129174
+UCI Cleveland,Logistic Regression,50,leak_tune_on_test,0.9147986144513921
+UCI Cleveland,Logistic Regression,50,leak_oversample_before_split,0.9118132078359353
+UCI Cleveland,Logistic Regression,50,leak_all_combined,0.9214302112029386
+UCI Cleveland,Random Forest,50,clean,0.9042774804927582
+UCI Cleveland,Random Forest,50,leak_prep_select,0.9052965167548501
+UCI Cleveland,Random Forest,50,leak_tune_on_test,0.9083292414889638
+UCI Cleveland,Random Forest,50,leak_oversample_before_split,0.9103554484236304
+UCI Cleveland,Random Forest,50,leak_all_combined,0.9147535965717783
+UCI Cleveland,XGBoost,50,clean,0.8882706863609638
+UCI Cleveland,XGBoost,50,leak_prep_select,0.8904666706750038
+UCI Cleveland,XGBoost,50,leak_tune_on_test,0.8913718033509698
+UCI Cleveland,XGBoost,50,leak_oversample_before_split,0.9030494337312519
+UCI Cleveland,XGBoost,50,leak_all_combined,0.908674816345271
+UCI Cleveland,Logistic Regression,51,clean,0.9082199307893752
+UCI Cleveland,Logistic Regression,51,leak_prep_select,0.9124458874458873
+UCI Cleveland,Logistic Regression,51,leak_tune_on_test,0.9143384072203518
+UCI Cleveland,Logistic Regression,51,leak_oversample_before_split,0.9116333792470156
+UCI Cleveland,Logistic Regression,51,leak_all_combined,0.9181454698500153
+UCI Cleveland,Random Forest,51,clean,0.9039467926620706
+UCI Cleveland,Random Forest,51,leak_prep_select,0.9057017763614985
+UCI Cleveland,Random Forest,51,leak_tune_on_test,0.9072092452300785
+UCI Cleveland,Random Forest,51,leak_oversample_before_split,0.9098083103764921
+UCI Cleveland,Random Forest,51,leak_all_combined,0.914657943067034
+UCI Cleveland,XGBoost,51,clean,0.8827754228795895
+UCI Cleveland,XGBoost,51,leak_prep_select,0.8887222923681257
+UCI Cleveland,XGBoost,51,leak_tune_on_test,0.8882998303137193
+UCI Cleveland,XGBoost,51,leak_oversample_before_split,0.8997704315886134
+UCI Cleveland,XGBoost,51,leak_all_combined,0.9118409473523109
+UCI Hungarian,Logistic Regression,42,clean,0.9022874549190338
+UCI Hungarian,Logistic Regression,42,leak_prep_select,0.905963105963106
+UCI Hungarian,Logistic Regression,42,leak_tune_on_test,0.9093905936011197
+UCI Hungarian,Logistic Regression,42,leak_oversample_before_split,0.8940473902067076
+UCI Hungarian,Logistic Regression,42,leak_all_combined,0.9118398626222242
+UCI Hungarian,Random Forest,42,clean,0.894543791912213
+UCI Hungarian,Random Forest,42,leak_prep_select,0.8963454910823333
+UCI Hungarian,Random Forest,42,leak_tune_on_test,0.8969429101008048
+UCI Hungarian,Random Forest,42,leak_oversample_before_split,0.9023361910986375
+UCI Hungarian,Random Forest,42,leak_all_combined,0.9076063972934527
+UCI Hungarian,XGBoost,42,clean,0.8882661198450672
+UCI Hungarian,XGBoost,42,leak_prep_select,0.8985059906112538
+UCI Hungarian,XGBoost,42,leak_tune_on_test,0.8942266600161339
+UCI Hungarian,XGBoost,42,leak_oversample_before_split,0.9128798072610305
+UCI Hungarian,XGBoost,42,leak_all_combined,0.9267040867325362
+UCI Hungarian,Logistic Regression,43,clean,0.8978470952155163
+UCI Hungarian,Logistic Regression,43,leak_prep_select,0.9002828529144319
+UCI Hungarian,Logistic Regression,43,leak_tune_on_test,0.9028019475387897
+UCI Hungarian,Logistic Regression,43,leak_oversample_before_split,0.8902451526918099
+UCI Hungarian,Logistic Regression,43,leak_all_combined,0.8939704996604002
+UCI Hungarian,Random Forest,43,clean,0.8893406735511997
+UCI Hungarian,Random Forest,43,leak_prep_select,0.8928604270709533
+UCI Hungarian,Random Forest,43,leak_tune_on_test,0.8948618474934265
+UCI Hungarian,Random Forest,43,leak_oversample_before_split,0.9004504504504506
+UCI Hungarian,Random Forest,43,leak_all_combined,0.9080017428523829
+UCI Hungarian,XGBoost,43,clean,0.8847995295363718
+UCI Hungarian,XGBoost,43,leak_prep_select,0.8879364668838352
+UCI Hungarian,XGBoost,43,leak_tune_on_test,0.8911873253978516
+UCI Hungarian,XGBoost,43,leak_oversample_before_split,0.9253213384081093
+UCI Hungarian,XGBoost,43,leak_all_combined,0.9312515217920623
+UCI Hungarian,Logistic Regression,44,clean,0.8954016901385322
+UCI Hungarian,Logistic Regression,44,leak_prep_select,0.9008456850562114
+UCI Hungarian,Logistic Regression,44,leak_tune_on_test,0.9039975039975041
+UCI Hungarian,Logistic Regression,44,leak_oversample_before_split,0.9035952737944204
+UCI Hungarian,Logistic Regression,44,leak_all_combined,0.90859892609537
+UCI Hungarian,Random Forest,44,clean,0.8905337668495562
+UCI Hungarian,Random Forest,44,leak_prep_select,0.8909240751346014
+UCI Hungarian,Random Forest,44,leak_tune_on_test,0.8927990533253692
+UCI Hungarian,Random Forest,44,leak_oversample_before_split,0.8997167864877681
+UCI Hungarian,Random Forest,44,leak_all_combined,0.9083932438839977
+UCI Hungarian,XGBoost,44,clean,0.8778963173700016
+UCI Hungarian,XGBoost,44,leak_prep_select,0.8908654724444197
+UCI Hungarian,XGBoost,44,leak_tune_on_test,0.8894131315183949
+UCI Hungarian,XGBoost,44,leak_oversample_before_split,0.908070303589507
+UCI Hungarian,XGBoost,44,leak_all_combined,0.9234182973870028
+UCI Hungarian,Logistic Regression,45,clean,0.9015965384386437
+UCI Hungarian,Logistic Regression,45,leak_prep_select,0.904608983556352
+UCI Hungarian,Logistic Regression,45,leak_tune_on_test,0.9078129393918867
+UCI Hungarian,Logistic Regression,45,leak_oversample_before_split,0.9049543142004024
+UCI Hungarian,Logistic Regression,45,leak_all_combined,0.9184550126228646
+UCI Hungarian,Random Forest,45,clean,0.894341915394547
+UCI Hungarian,Random Forest,45,leak_prep_select,0.8972160130054866
+UCI Hungarian,Random Forest,45,leak_tune_on_test,0.8963076199918306
+UCI Hungarian,Random Forest,45,leak_oversample_before_split,0.9075269437289353
+UCI Hungarian,Random Forest,45,leak_all_combined,0.9145246241974548
+UCI Hungarian,XGBoost,45,clean,0.8916923759029023
+UCI Hungarian,XGBoost,45,leak_prep_select,0.8994821205347521
+UCI Hungarian,XGBoost,45,leak_tune_on_test,0.8960380065643224
+UCI Hungarian,XGBoost,45,leak_oversample_before_split,0.9129080004613431
+UCI Hungarian,XGBoost,45,leak_all_combined,0.9228384145169352
+UCI Hungarian,Logistic Regression,46,clean,0.8973343473343472
+UCI Hungarian,Logistic Regression,46,leak_prep_select,0.8993084677295203
+UCI Hungarian,Logistic Regression,46,leak_tune_on_test,0.9047991600623181
+UCI Hungarian,Logistic Regression,46,leak_oversample_before_split,0.8975471915727962
+UCI Hungarian,Logistic Regression,46,leak_all_combined,0.912972716671152
+UCI Hungarian,Random Forest,46,clean,0.8949572949572951
+UCI Hungarian,Random Forest,46,leak_prep_select,0.8946585341322183
+UCI Hungarian,Random Forest,46,leak_tune_on_test,0.8982215982215982
+UCI Hungarian,Random Forest,46,leak_oversample_before_split,0.8984923045378237
+UCI Hungarian,Random Forest,46,leak_all_combined,0.9083605654018173
+UCI Hungarian,XGBoost,46,clean,0.8810649679070731
+UCI Hungarian,XGBoost,46,leak_prep_select,0.8823781402728771
+UCI Hungarian,XGBoost,46,leak_tune_on_test,0.8943244680086786
+UCI Hungarian,XGBoost,46,leak_oversample_before_split,0.919749336819038
+UCI Hungarian,XGBoost,46,leak_all_combined,0.9223367037022799
+UCI Hungarian,Logistic Regression,47,clean,0.8998042813832288
+UCI Hungarian,Logistic Regression,47,leak_prep_select,0.902814776498987
+UCI Hungarian,Logistic Regression,47,leak_tune_on_test,0.9084678321520427
+UCI Hungarian,Logistic Regression,47,leak_oversample_before_split,0.91284712877885
+UCI Hungarian,Logistic Regression,47,leak_all_combined,0.9168659413325131
+UCI Hungarian,Random Forest,47,clean,0.8938981360033993
+UCI Hungarian,Random Forest,47,leak_prep_select,0.8956276851013693
+UCI Hungarian,Random Forest,47,leak_tune_on_test,0.8965517807623071
+UCI Hungarian,Random Forest,47,leak_oversample_before_split,0.9105750131354686
+UCI Hungarian,Random Forest,47,leak_all_combined,0.9123870670101112
+UCI Hungarian,XGBoost,47,clean,0.8880979065189591
+UCI Hungarian,XGBoost,47,leak_prep_select,0.8915099994047362
+UCI Hungarian,XGBoost,47,leak_tune_on_test,0.892636484741748
+UCI Hungarian,XGBoost,47,leak_oversample_before_split,0.9092710776210067
+UCI Hungarian,XGBoost,47,leak_all_combined,0.9283187882049903
+UCI Hungarian,Logistic Regression,48,clean,0.8999747526063315
+UCI Hungarian,Logistic Regression,48,leak_prep_select,0.9014600383021435
+UCI Hungarian,Logistic Regression,48,leak_tune_on_test,0.9050106839580523
+UCI Hungarian,Logistic Regression,48,leak_oversample_before_split,0.899507900503633
+UCI Hungarian,Logistic Regression,48,leak_all_combined,0.9081247677264748
+UCI Hungarian,Random Forest,48,clean,0.892570389938811
+UCI Hungarian,Random Forest,48,leak_prep_select,0.891435694067273
+UCI Hungarian,Random Forest,48,leak_tune_on_test,0.8939792150318466
+UCI Hungarian,Random Forest,48,leak_oversample_before_split,0.9038188971332642
+UCI Hungarian,Random Forest,48,leak_all_combined,0.9080068688888036
+UCI Hungarian,XGBoost,48,clean,0.8837412942676101
+UCI Hungarian,XGBoost,48,leak_prep_select,0.8863998653472336
+UCI Hungarian,XGBoost,48,leak_tune_on_test,0.8958899090478037
+UCI Hungarian,XGBoost,48,leak_oversample_before_split,0.9233452513680109
+UCI Hungarian,XGBoost,48,leak_all_combined,0.9422750631143233
+UCI Hungarian,Logistic Regression,49,clean,0.9026851526851527
+UCI Hungarian,Logistic Regression,49,leak_prep_select,0.9045677256203571
+UCI Hungarian,Logistic Regression,49,leak_tune_on_test,0.9104818762713498
+UCI Hungarian,Logistic Regression,49,leak_oversample_before_split,0.9174163494931631
+UCI Hungarian,Logistic Regression,49,leak_all_combined,0.9257083541578564
+UCI Hungarian,Random Forest,49,clean,0.8955153034100403
+UCI Hungarian,Random Forest,49,leak_prep_select,0.8942658653184968
+UCI Hungarian,Random Forest,49,leak_tune_on_test,0.8984228589491748
+UCI Hungarian,Random Forest,49,leak_oversample_before_split,0.9150577319851858
+UCI Hungarian,Random Forest,49,leak_all_combined,0.9209712557507722
+UCI Hungarian,XGBoost,49,clean,0.9002865476549687
+UCI Hungarian,XGBoost,49,leak_prep_select,0.8990763148657888
+UCI Hungarian,XGBoost,49,leak_tune_on_test,0.9031438136701294
+UCI Hungarian,XGBoost,49,leak_oversample_before_split,0.9188843181730806
+UCI Hungarian,XGBoost,49,leak_all_combined,0.9385477938820753
+UCI Hungarian,Logistic Regression,50,clean,0.8946783420467631
+UCI Hungarian,Logistic Regression,50,leak_prep_select,0.8972484446168657
+UCI Hungarian,Logistic Regression,50,leak_tune_on_test,0.9021203705414232
+UCI Hungarian,Logistic Regression,50,leak_oversample_before_split,0.9068496661668781
+UCI Hungarian,Logistic Regression,50,leak_all_combined,0.9134045852395779
+UCI Hungarian,Random Forest,50,clean,0.8904760878445088
+UCI Hungarian,Random Forest,50,leak_prep_select,0.8921748474380053
+UCI Hungarian,Random Forest,50,leak_tune_on_test,0.8928811586706324
+UCI Hungarian,Random Forest,50,leak_oversample_before_split,0.9117866799943612
+UCI Hungarian,Random Forest,50,leak_all_combined,0.9161931490523239
+UCI Hungarian,XGBoost,50,clean,0.8748126458652775
+UCI Hungarian,XGBoost,50,leak_prep_select,0.8738095238095238
+UCI Hungarian,XGBoost,50,leak_tune_on_test,0.8893128603654917
+UCI Hungarian,XGBoost,50,leak_oversample_before_split,0.9226026168415927
+UCI Hungarian,XGBoost,50,leak_all_combined,0.9342015557520537
+UCI Hungarian,Logistic Regression,51,clean,0.8993306361727414
+UCI Hungarian,Logistic Regression,51,leak_prep_select,0.9001307527623316
+UCI Hungarian,Logistic Regression,51,leak_tune_on_test,0.9051773578089367
+UCI Hungarian,Logistic Regression,51,leak_oversample_before_split,0.9071110940243231
+UCI Hungarian,Logistic Regression,51,leak_all_combined,0.9193648840875015
+UCI Hungarian,Random Forest,51,clean,0.895308090044932
+UCI Hungarian,Random Forest,51,leak_prep_select,0.8966911545858913
+UCI Hungarian,Random Forest,51,leak_tune_on_test,0.8975739923108345
+UCI Hungarian,Random Forest,51,leak_oversample_before_split,0.9071303166608999
+UCI Hungarian,Random Forest,51,leak_all_combined,0.9131905732190229
+UCI Hungarian,XGBoost,51,clean,0.8894426894426893
+UCI Hungarian,XGBoost,51,leak_prep_select,0.8953730558993717
+UCI Hungarian,XGBoost,51,leak_tune_on_test,0.8984957274430959
+UCI Hungarian,XGBoost,51,leak_oversample_before_split,0.9227615239706279
+UCI Hungarian,XGBoost,51,leak_all_combined,0.9447214639960017
+UCI VA Long Beach,Logistic Regression,42,clean,0.6725848136537792
+UCI VA Long Beach,Logistic Regression,42,leak_prep_select,0.6936931382793452
+UCI VA Long Beach,Logistic Regression,42,leak_tune_on_test,0.7007129919888542
+UCI VA Long Beach,Logistic Regression,42,leak_oversample_before_split,0.7153026819923373
+UCI VA Long Beach,Logistic Regression,42,leak_all_combined,0.735749680715198
+UCI VA Long Beach,Random Forest,42,clean,0.6935583420411007
+UCI VA Long Beach,Random Forest,42,leak_prep_select,0.6990309996516892
+UCI VA Long Beach,Random Forest,42,leak_tune_on_test,0.7014259839777082
+UCI VA Long Beach,Random Forest,42,leak_oversample_before_split,0.8213167305236271
+UCI VA Long Beach,Random Forest,42,leak_all_combined,0.8325606641123883
+UCI VA Long Beach,XGBoost,42,clean,0.6541901776384534
+UCI VA Long Beach,XGBoost,42,leak_prep_select,0.6309404388714733
+UCI VA Long Beach,XGBoost,42,leak_tune_on_test,0.6806088470916056
+UCI VA Long Beach,XGBoost,42,leak_oversample_before_split,0.8868671775223498
+UCI VA Long Beach,XGBoost,42,leak_all_combined,0.8999348659003831
+UCI VA Long Beach,Logistic Regression,43,clean,0.6872713340299548
+UCI VA Long Beach,Logistic Regression,43,leak_prep_select,0.6992741205155
+UCI VA Long Beach,Logistic Regression,43,leak_tune_on_test,0.7066534308603276
+UCI VA Long Beach,Logistic Regression,43,leak_oversample_before_split,0.7117369093231161
+UCI VA Long Beach,Logistic Regression,43,leak_all_combined,0.7376219667943805
+UCI VA Long Beach,Random Forest,43,clean,0.6928265412748171
+UCI VA Long Beach,Random Forest,43,leak_prep_select,0.6983862765586903
+UCI VA Long Beach,Random Forest,43,leak_tune_on_test,0.7032382445141068
+UCI VA Long Beach,Random Forest,43,leak_oversample_before_split,0.80998595146871
+UCI VA Long Beach,Random Forest,43,leak_all_combined,0.8223984674329501
+UCI VA Long Beach,XGBoost,43,clean,0.6285712295367467
+UCI VA Long Beach,XGBoost,43,leak_prep_select,0.6468460466736331
+UCI VA Long Beach,XGBoost,43,leak_tune_on_test,0.6563646812957157
+UCI VA Long Beach,XGBoost,43,leak_oversample_before_split,0.89274840357599
+UCI VA Long Beach,XGBoost,43,leak_all_combined,0.9157905491698595
+UCI VA Long Beach,Logistic Regression,44,clean,0.6822403343782655
+UCI VA Long Beach,Logistic Regression,44,leak_prep_select,0.6994632532218741
+UCI VA Long Beach,Logistic Regression,44,leak_tune_on_test,0.6964625566004877
+UCI VA Long Beach,Logistic Regression,44,leak_oversample_before_split,0.7237484035759897
+UCI VA Long Beach,Logistic Regression,44,leak_all_combined,0.7454955300127714
+UCI VA Long Beach,Random Forest,44,clean,0.6935388366422849
+UCI VA Long Beach,Random Forest,44,leak_prep_select,0.7069787530477186
+UCI VA Long Beach,Random Forest,44,leak_tune_on_test,0.7080160222918844
+UCI VA Long Beach,Random Forest,44,leak_oversample_before_split,0.811301404853129
+UCI VA Long Beach,Random Forest,44,leak_all_combined,0.8160280970625798
+UCI VA Long Beach,XGBoost,44,clean,0.6568080808080806
+UCI VA Long Beach,XGBoost,44,leak_prep_select,0.6628223615464995
+UCI VA Long Beach,XGBoost,44,leak_tune_on_test,0.6682901428073843
+UCI VA Long Beach,XGBoost,44,leak_oversample_before_split,0.8543690932311622
+UCI VA Long Beach,XGBoost,44,leak_all_combined,0.8570306513409961
+UCI VA Long Beach,Logistic Regression,45,clean,0.6782483455242077
+UCI VA Long Beach,Logistic Regression,45,leak_prep_select,0.7089686520376176
+UCI VA Long Beach,Logistic Regression,45,leak_tune_on_test,0.7040031347962383
+UCI VA Long Beach,Logistic Regression,45,leak_oversample_before_split,0.7206066411238824
+UCI VA Long Beach,Logistic Regression,45,leak_all_combined,0.7508671775223499
+UCI VA Long Beach,Random Forest,45,clean,0.6864956461163358
+UCI VA Long Beach,Random Forest,45,leak_prep_select,0.693344827586207
+UCI VA Long Beach,Random Forest,45,leak_tune_on_test,0.7019083942877046
+UCI VA Long Beach,Random Forest,45,leak_oversample_before_split,0.8168058748403577
+UCI VA Long Beach,Random Forest,45,leak_all_combined,0.8324227330779055
+UCI VA Long Beach,XGBoost,45,clean,0.6372577499129224
+UCI VA Long Beach,XGBoost,45,leak_prep_select,0.6304886799024729
+UCI VA Long Beach,XGBoost,45,leak_tune_on_test,0.6769216300940438
+UCI VA Long Beach,XGBoost,45,leak_oversample_before_split,0.8697190293742019
+UCI VA Long Beach,XGBoost,45,leak_all_combined,0.8904559386973181
+UCI VA Long Beach,Logistic Regression,46,clean,0.6717673284569837
+UCI VA Long Beach,Logistic Regression,46,leak_prep_select,0.7005353535353536
+UCI VA Long Beach,Logistic Regression,46,leak_tune_on_test,0.7114364332985023
+UCI VA Long Beach,Logistic Regression,46,leak_oversample_before_split,0.7515185185185185
+UCI VA Long Beach,Logistic Regression,46,leak_all_combined,0.7833218390804598
+UCI VA Long Beach,Random Forest,46,clean,0.6917509578544061
+UCI VA Long Beach,Random Forest,46,leak_prep_select,0.6926210379658655
+UCI VA Long Beach,Random Forest,46,leak_tune_on_test,0.701314872866597
+UCI VA Long Beach,Random Forest,46,leak_oversample_before_split,0.8074010217113667
+UCI VA Long Beach,Random Forest,46,leak_all_combined,0.8308058748403576
+UCI VA Long Beach,XGBoost,46,clean,0.6494123998606758
+UCI VA Long Beach,XGBoost,46,leak_prep_select,0.6502549634273773
+UCI VA Long Beach,XGBoost,46,leak_tune_on_test,0.6871842563566701
+UCI VA Long Beach,XGBoost,46,leak_oversample_before_split,0.8657394636015325
+UCI VA Long Beach,XGBoost,46,leak_all_combined,0.8901558109833974
+UCI VA Long Beach,Logistic Regression,47,clean,0.6531260884709161
+UCI VA Long Beach,Logistic Regression,47,leak_prep_select,0.6945761058864507
+UCI VA Long Beach,Logistic Regression,47,leak_tune_on_test,0.6846816440264717
+UCI VA Long Beach,Logistic Regression,47,leak_oversample_before_split,0.7059859514687101
+UCI VA Long Beach,Logistic Regression,47,leak_all_combined,0.7341123882503193
+UCI VA Long Beach,Random Forest,47,clean,0.680400208986416
+UCI VA Long Beach,Random Forest,47,leak_prep_select,0.7012431208638105
+UCI VA Long Beach,Random Forest,47,leak_tune_on_test,0.6956684082201324
+UCI VA Long Beach,Random Forest,47,leak_oversample_before_split,0.7882158365261813
+UCI VA Long Beach,Random Forest,47,leak_all_combined,0.8146079182630906
+UCI VA Long Beach,XGBoost,47,clean,0.6207415534656915
+UCI VA Long Beach,XGBoost,47,leak_prep_select,0.6353504005572971
+UCI VA Long Beach,XGBoost,47,leak_tune_on_test,0.6581717171717172
+UCI VA Long Beach,XGBoost,47,leak_oversample_before_split,0.8589067688378033
+UCI VA Long Beach,XGBoost,47,leak_all_combined,0.8821583652618136
+UCI VA Long Beach,Logistic Regression,48,clean,0.6577088122605363
+UCI VA Long Beach,Logistic Regression,48,leak_prep_select,0.6988349007314525
+UCI VA Long Beach,Logistic Regression,48,leak_tune_on_test,0.6983086032741206
+UCI VA Long Beach,Logistic Regression,48,leak_oversample_before_split,0.7516730523627076
+UCI VA Long Beach,Logistic Regression,48,leak_all_combined,0.7744661558109835
+UCI VA Long Beach,Random Forest,48,clean,0.7023754789272031
+UCI VA Long Beach,Random Forest,48,leak_prep_select,0.7082427725531173
+UCI VA Long Beach,Random Forest,48,leak_tune_on_test,0.7113639846743294
+UCI VA Long Beach,Random Forest,48,leak_oversample_before_split,0.817969348659004
+UCI VA Long Beach,Random Forest,48,leak_all_combined,0.8250255427841634
+UCI VA Long Beach,XGBoost,48,clean,0.6524158829676071
+UCI VA Long Beach,XGBoost,48,leak_prep_select,0.6762685475444097
+UCI VA Long Beach,XGBoost,48,leak_tune_on_test,0.6778373389063044
+UCI VA Long Beach,XGBoost,48,leak_oversample_before_split,0.8808378033205619
+UCI VA Long Beach,XGBoost,48,leak_all_combined,0.8914521072796935
+UCI VA Long Beach,Logistic Regression,49,clean,0.6856858237547893
+UCI VA Long Beach,Logistic Regression,49,leak_prep_select,0.7002103796586555
+UCI VA Long Beach,Logistic Regression,49,leak_tune_on_test,0.7014183211424591
+UCI VA Long Beach,Logistic Regression,49,leak_oversample_before_split,0.7221570881226053
+UCI VA Long Beach,Logistic Regression,49,leak_all_combined,0.7451328224776502
+UCI VA Long Beach,Random Forest,49,clean,0.6887345872518285
+UCI VA Long Beach,Random Forest,49,leak_prep_select,0.6989989550679206
+UCI VA Long Beach,Random Forest,49,leak_tune_on_test,0.6989616858237547
+UCI VA Long Beach,Random Forest,49,leak_oversample_before_split,0.8075593869731801
+UCI VA Long Beach,Random Forest,49,leak_all_combined,0.8149003831417623
+UCI VA Long Beach,XGBoost,49,clean,0.6382692441657959
+UCI VA Long Beach,XGBoost,49,leak_prep_select,0.6526074538488331
+UCI VA Long Beach,XGBoost,49,leak_tune_on_test,0.6833901079763149
+UCI VA Long Beach,XGBoost,49,leak_oversample_before_split,0.8807318007662837
+UCI VA Long Beach,XGBoost,49,leak_all_combined,0.8892452107279694
+UCI VA Long Beach,Logistic Regression,50,clean,0.6784054336468129
+UCI VA Long Beach,Logistic Regression,50,leak_prep_select,0.69401776384535
+UCI VA Long Beach,Logistic Regression,50,leak_tune_on_test,0.6986123301985371
+UCI VA Long Beach,Logistic Regression,50,leak_oversample_before_split,0.767206896551724
+UCI VA Long Beach,Logistic Regression,50,leak_all_combined,0.778565772669221
+UCI VA Long Beach,Random Forest,50,clean,0.6879529780564262
+UCI VA Long Beach,Random Forest,50,leak_prep_select,0.6821776384535004
+UCI VA Long Beach,Random Forest,50,leak_tune_on_test,0.6975196795541623
+UCI VA Long Beach,Random Forest,50,leak_oversample_before_split,0.8445581098339721
+UCI VA Long Beach,Random Forest,50,leak_all_combined,0.8528620689655171
+UCI VA Long Beach,XGBoost,50,clean,0.6439049111807733
+UCI VA Long Beach,XGBoost,50,leak_prep_select,0.6334691745036573
+UCI VA Long Beach,XGBoost,50,leak_tune_on_test,0.6706071055381402
+UCI VA Long Beach,XGBoost,50,leak_oversample_before_split,0.9050332056194126
+UCI VA Long Beach,XGBoost,50,leak_all_combined,0.9094521072796932
+UCI VA Long Beach,Logistic Regression,51,clean,0.6779070010449321
+UCI VA Long Beach,Logistic Regression,51,leak_prep_select,0.6967701149425287
+UCI VA Long Beach,Logistic Regression,51,leak_tune_on_test,0.7003145245559038
+UCI VA Long Beach,Logistic Regression,51,leak_oversample_before_split,0.7409272030651342
+UCI VA Long Beach,Logistic Regression,51,leak_all_combined,0.7576998722860792
+UCI VA Long Beach,Random Forest,51,clean,0.6873591083246257
+UCI VA Long Beach,Random Forest,51,leak_prep_select,0.699707767328457
+UCI VA Long Beach,Random Forest,51,leak_tune_on_test,0.6943935910832463
+UCI VA Long Beach,Random Forest,51,leak_oversample_before_split,0.8342145593869732
+UCI VA Long Beach,Random Forest,51,leak_all_combined,0.8433550446998722
+UCI VA Long Beach,XGBoost,51,clean,0.6267819575060954
+UCI VA Long Beach,XGBoost,51,leak_prep_select,0.6453490073145246
+UCI VA Long Beach,XGBoost,51,leak_tune_on_test,0.6723270637408568
+UCI VA Long Beach,XGBoost,51,leak_oversample_before_split,0.9031851851851852
+UCI VA Long Beach,XGBoost,51,leak_all_combined,0.9067318007662835

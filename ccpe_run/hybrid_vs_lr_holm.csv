@@ -1,0 +1,8 @@
+dataset,comparison,mean_dAUC,wilcoxon_p,nadeau_bengio_p,holm_p
+Kaggle Cardio,Hybrid vs Logistic Regression,0.0077969030712382,0.0625,0.000177181367213,0.001240269570491
+BRFSS 2020,Hybrid vs Logistic Regression,-0.0037970768531753,0.0625,0.0455515683743326,0.2733094102459956
+Framingham,Hybrid vs Logistic Regression,-0.0067832953297561,0.037109375,0.2142121810987758,1.0
+UCI VA Long Beach,Hybrid vs Logistic Regression,-0.0142904911180773,0.05859375,0.30970186997113,1.0
+BRFSS 2015,Hybrid vs Logistic Regression,-0.00091244839755,0.3125,0.4720671032464869,1.0
+UCI Hungarian,Hybrid vs Logistic Regression,0.0018316676211413,0.921875,0.7739798888267957,1.0
+UCI Cleveland,Hybrid vs Logistic Regression,-0.0029250841750841,0.625,0.8074950142214862,1.0

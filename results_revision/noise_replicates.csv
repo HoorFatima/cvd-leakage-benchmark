@@ -1,0 +1,1601 @@
+dataset,replicate,model,protocol,auc
+UCI Cleveland,0,Logistic Regression,clean,0.5154225789642456
+UCI Cleveland,0,Logistic Regression,leak_prep_select,0.7349662297578964
+UCI Cleveland,0,Random Forest,clean,0.49514481788787346
+UCI Cleveland,0,Random Forest,leak_prep_select,0.6992461820586819
+UCI Cleveland,1,Logistic Regression,clean,0.5584227693602694
+UCI Cleveland,1,Logistic Regression,leak_prep_select,0.7850966677355565
+UCI Cleveland,1,Random Forest,clean,0.5121410032868366
+UCI Cleveland,1,Random Forest,leak_prep_select,0.713635862594196
+UCI Cleveland,2,Logistic Regression,clean,0.5374021297632408
+UCI Cleveland,2,Logistic Regression,leak_prep_select,0.7362566638608304
+UCI Cleveland,2,Random Forest,clean,0.5415587755865534
+UCI Cleveland,2,Random Forest,leak_prep_select,0.7180497935706269
+UCI Cleveland,3,Logistic Regression,clean,0.4617665577735022
+UCI Cleveland,3,Logistic Regression,leak_prep_select,0.7115089385922719
+UCI Cleveland,3,Random Forest,clean,0.4635304767249212
+UCI Cleveland,3,Random Forest,leak_prep_select,0.705811170568115
+UCI Cleveland,4,Logistic Regression,clean,0.5161637038373148
+UCI Cleveland,4,Logistic Regression,leak_prep_select,0.7174443676179788
+UCI Cleveland,4,Random Forest,clean,0.5072544225322003
+UCI Cleveland,4,Random Forest,leak_prep_select,0.6919157681310459
+UCI Cleveland,5,Logistic Regression,clean,0.45882510622093964
+UCI Cleveland,5,Logistic Regression,leak_prep_select,0.725368265993266
+UCI Cleveland,5,Random Forest,clean,0.4898002845919512
+UCI Cleveland,5,Random Forest,leak_prep_select,0.7066167628667629
+UCI Cleveland,6,Logistic Regression,clean,0.5773460464432687
+UCI Cleveland,6,Logistic Regression,leak_prep_select,0.7486400880498103
+UCI Cleveland,6,Random Forest,clean,0.5618995844690288
+UCI Cleveland,6,Random Forest,leak_prep_select,0.7115143665490888
+UCI Cleveland,7,Logistic Regression,clean,0.5233402978194645
+UCI Cleveland,7,Logistic Regression,leak_prep_select,0.7197965935813158
+UCI Cleveland,7,Random Forest,clean,0.5249163259579926
+UCI Cleveland,7,Random Forest,leak_prep_select,0.689893561942173
+UCI Cleveland,8,Logistic Regression,clean,0.4325507889744001
+UCI Cleveland,8,Logistic Regression,leak_prep_select,0.690094980893592
+UCI Cleveland,8,Random Forest,clean,0.44629345705734597
+UCI Cleveland,8,Random Forest,leak_prep_select,0.6496514416653305
+UCI Cleveland,9,Logistic Regression,clean,0.5199075744214634
+UCI Cleveland,9,Logistic Regression,leak_prep_select,0.729527250013361
+UCI Cleveland,9,Random Forest,clean,0.5353780029127252
+UCI Cleveland,9,Random Forest,leak_prep_select,0.7008007488910267
+UCI Cleveland,10,Logistic Regression,clean,0.43651186133825015
+UCI Cleveland,10,Logistic Regression,leak_prep_select,0.7279205747955749
+UCI Cleveland,10,Random Forest,clean,0.43729298607770833
+UCI Cleveland,10,Random Forest,leak_prep_select,0.6570200183047405
+UCI Cleveland,11,Logistic Regression,clean,0.5247019634172412
+UCI Cleveland,11,Logistic Regression,leak_prep_select,0.759886146518091
+UCI Cleveland,11,Random Forest,clean,0.5280921817380151
+UCI Cleveland,11,Random Forest,leak_prep_select,0.7207291165624501
+UCI Cleveland,12,Logistic Regression,clean,0.4851726591309925
+UCI Cleveland,12,Logistic Regression,leak_prep_select,0.7375927763080541
+UCI Cleveland,12,Random Forest,clean,0.4730957892416225
+UCI Cleveland,12,Random Forest,leak_prep_select,0.6732148702634814
+UCI Cleveland,13,Logistic Regression,clean,0.48078160908022016
+UCI Cleveland,13,Logistic Regression,leak_prep_select,0.7088613482710706
+UCI Cleveland,13,Random Forest,clean,0.45312082464860237
+UCI Cleveland,13,Random Forest,leak_prep_select,0.6733087321628987
+UCI Cleveland,14,Logistic Regression,clean,0.48391253807920476
+UCI Cleveland,14,Logistic Regression,leak_prep_select,0.747570279514724
+UCI Cleveland,14,Random Forest,clean,0.5151858365400032
+UCI Cleveland,14,Random Forest,leak_prep_select,0.7338261083052751
+UCI Cleveland,15,Logistic Regression,clean,0.4615859320720432
+UCI Cleveland,15,Logistic Regression,leak_prep_select,0.7326241081449415
+UCI Cleveland,15,Random Forest,clean,0.47817618980813426
+UCI Cleveland,15,Random Forest,leak_prep_select,0.7013962375073486
+UCI Cleveland,16,Logistic Regression,clean,0.5876050518411629
+UCI Cleveland,16,Logistic Regression,leak_prep_select,0.78124674322591
+UCI Cleveland,16,Random Forest,clean,0.5523396999091443
+UCI Cleveland,16,Random Forest,leak_prep_select,0.7367496893538561
+UCI Cleveland,17,Logistic Regression,clean,0.4411615326545882
+UCI Cleveland,17,Logistic Regression,leak_prep_select,0.7339981327828549
+UCI Cleveland,17,Random Forest,clean,0.4786030777350222
+UCI Cleveland,17,Random Forest,leak_prep_select,0.6775060459088237
+UCI Cleveland,18,Logistic Regression,clean,0.5191619401688847
+UCI Cleveland,18,Logistic Regression,leak_prep_select,0.733222101972102
+UCI Cleveland,18,Random Forest,clean,0.5008494334883224
+UCI Cleveland,18,Random Forest,leak_prep_select,0.6866698566351344
+UCI Cleveland,19,Logistic Regression,clean,0.4993265158195714
+UCI Cleveland,19,Logistic Regression,leak_prep_select,0.7377115233018011
+UCI Cleveland,19,Random Forest,clean,0.5069275760247982
+UCI Cleveland,19,Random Forest,leak_prep_select,0.6882168243279356
+UCI Cleveland,20,Logistic Regression,clean,0.5226415110095666
+UCI Cleveland,20,Logistic Regression,leak_prep_select,0.7465247715247716
+UCI Cleveland,20,Random Forest,clean,0.5251700203089092
+UCI Cleveland,20,Random Forest,leak_prep_select,0.6918068749665972
+UCI Cleveland,21,Logistic Regression,clean,0.4532901769012879
+UCI Cleveland,21,Logistic Regression,leak_prep_select,0.7146770282186948
+UCI Cleveland,21,Random Forest,clean,0.4262814153439153
+UCI Cleveland,21,Random Forest,leak_prep_select,0.6584709529153974
+UCI Cleveland,22,Logistic Regression,clean,0.4678791887125221
+UCI Cleveland,22,Logistic Regression,leak_prep_select,0.7253211680295013
+UCI Cleveland,22,Random Forest,clean,0.4678710885308108
+UCI Cleveland,22,Random Forest,leak_prep_select,0.6606498182887072
+UCI Cleveland,23,Logistic Regression,clean,0.5361649731441399
+UCI Cleveland,23,Logistic Regression,leak_prep_select,0.7818799770188658
+UCI Cleveland,23,Random Forest,clean,0.5336160046229491
+UCI Cleveland,23,Random Forest,leak_prep_select,0.726901538533483
+UCI Cleveland,24,Logistic Regression,clean,0.5745292708834376
+UCI Cleveland,24,Logistic Regression,leak_prep_select,0.7761349440168884
+UCI Cleveland,24,Random Forest,clean,0.5479180862861418
+UCI Cleveland,24,Random Forest,leak_prep_select,0.7185217752926089
+UCI Cleveland,25,Logistic Regression,clean,0.44746472663139325
+UCI Cleveland,25,Logistic Regression,leak_prep_select,0.7203485750360751
+UCI Cleveland,25,Random Forest,clean,0.4405551881246325
+UCI Cleveland,25,Random Forest,leak_prep_select,0.6520241268505156
+UCI Cleveland,26,Logistic Regression,clean,0.442638270936882
+UCI Cleveland,26,Logistic Regression,leak_prep_select,0.6962691565122121
+UCI Cleveland,26,Random Forest,clean,0.46397039174816956
+UCI Cleveland,26,Random Forest,leak_prep_select,0.671692537143926
+UCI Cleveland,27,Logistic Regression,clean,0.45271222476083595
+UCI Cleveland,27,Logistic Regression,leak_prep_select,0.7113048474159586
+UCI Cleveland,27,Random Forest,clean,0.4518039188178077
+UCI Cleveland,27,Random Forest,leak_prep_select,0.6589408469616802
+UCI Cleveland,28,Logistic Regression,clean,0.518352506546951
+UCI Cleveland,28,Logistic Regression,leak_prep_select,0.7418940563037786
+UCI Cleveland,28,Random Forest,clean,0.500273569023569
+UCI Cleveland,28,Random Forest,leak_prep_select,0.6935224433488324
+UCI Cleveland,29,Logistic Regression,clean,0.5264992016728128
+UCI Cleveland,29,Logistic Regression,leak_prep_select,0.7196021892202448
+UCI Cleveland,29,Random Forest,clean,0.5252536943509166
+UCI Cleveland,29,Random Forest,leak_prep_select,0.6905291339319117
+UCI Cleveland,30,Logistic Regression,clean,0.5595983812997701
+UCI Cleveland,30,Logistic Regression,leak_prep_select,0.7565315856982525
+UCI Cleveland,30,Random Forest,clean,0.5320579304954304
+UCI Cleveland,30,Random Forest,leak_prep_select,0.7181915885040885
+UCI Cleveland,31,Logistic Regression,clean,0.5081611418416974
+UCI Cleveland,31,Logistic Regression,leak_prep_select,0.7572246105232217
+UCI Cleveland,31,Random Forest,clean,0.5223555829458607
+UCI Cleveland,31,Random Forest,leak_prep_select,0.7236948686601464
+UCI Cleveland,32,Logistic Regression,clean,0.4481029708460263
+UCI Cleveland,32,Logistic Regression,leak_prep_select,0.7298990233018009
+UCI Cleveland,32,Random Forest,clean,0.46792102573352584
+UCI Cleveland,32,Random Forest,leak_prep_select,0.7017133971995084
+UCI Cleveland,33,Logistic Regression,clean,0.47255825450269895
+UCI Cleveland,33,Logistic Regression,leak_prep_select,0.7135527731013842
+UCI Cleveland,33,Random Forest,clean,0.46113015071348407
+UCI Cleveland,33,Random Forest,leak_prep_select,0.6633286402383624
+UCI Cleveland,34,Logistic Regression,clean,0.5573764263000374
+UCI Cleveland,34,Logistic Regression,leak_prep_select,0.7523817039442039
+UCI Cleveland,34,Random Forest,clean,0.5114996693121694
+UCI Cleveland,34,Random Forest,leak_prep_select,0.6813097910320133
+UCI Cleveland,35,Logistic Regression,clean,0.5284211994281438
+UCI Cleveland,35,Logistic Regression,leak_prep_select,0.738890225001336
+UCI Cleveland,35,Random Forest,clean,0.4941837355031799
+UCI Cleveland,35,Random Forest,leak_prep_select,0.6508509366148255
+UCI Cleveland,36,Logistic Regression,clean,0.4750501042167709
+UCI Cleveland,36,Logistic Regression,leak_prep_select,0.7387317286622841
+UCI Cleveland,36,Random Forest,clean,0.45245560766394094
+UCI Cleveland,36,Random Forest,leak_prep_select,0.6815811053658276
+UCI Cleveland,37,Logistic Regression,clean,0.42399131860937417
+UCI Cleveland,37,Logistic Regression,leak_prep_select,0.7040514269680936
+UCI Cleveland,37,Random Forest,clean,0.4297968942066163
+UCI Cleveland,37,Random Forest,leak_prep_select,0.6749991649297205
+UCI Cleveland,38,Logistic Regression,clean,0.44420377718988824
+UCI Cleveland,38,Logistic Regression,leak_prep_select,0.6837608893164447
+UCI Cleveland,38,Random Forest,clean,0.43005334428945546
+UCI Cleveland,38,Random Forest,leak_prep_select,0.6437270355673134
+UCI Cleveland,39,Logistic Regression,clean,0.5443504990379989
+UCI Cleveland,39,Logistic Regression,leak_prep_select,0.754971340388007
+UCI Cleveland,39,Random Forest,clean,0.5212566304580194
+UCI Cleveland,39,Random Forest,leak_prep_select,0.6941039027844583
+UCI Cleveland,40,Logistic Regression,clean,0.4826633564480787
+UCI Cleveland,40,Logistic Regression,leak_prep_select,0.7074312904174015
+UCI Cleveland,40,Random Forest,clean,0.5116634265939821
+UCI Cleveland,40,Random Forest,leak_prep_select,0.694266407460852
+UCI Cleveland,41,Logistic Regression,clean,0.4637626262626263
+UCI Cleveland,41,Logistic Regression,leak_prep_select,0.7342592592592593
+UCI Cleveland,41,Random Forest,clean,0.45479489003794565
+UCI Cleveland,41,Random Forest,leak_prep_select,0.6666149758163648
+UCI Cleveland,42,Logistic Regression,clean,0.4080489919031585
+UCI Cleveland,42,Logistic Regression,leak_prep_select,0.7088538326385547
+UCI Cleveland,42,Random Forest,clean,0.41712904508043397
+UCI Cleveland,42,Random Forest,leak_prep_select,0.636414241622575
+UCI Cleveland,43,Logistic Regression,clean,0.5636556537598205
+UCI Cleveland,43,Logistic Regression,leak_prep_select,0.7608622601678158
+UCI Cleveland,43,Random Forest,clean,0.5791722616375394
+UCI Cleveland,43,Random Forest,leak_prep_select,0.7207864858906526
+UCI Cleveland,44,Logistic Regression,clean,0.4881129415851637
+UCI Cleveland,44,Logistic Regression,leak_prep_select,0.723033075463631
+UCI Cleveland,44,Random Forest,clean,0.4924771858799637
+UCI Cleveland,44,Random Forest,leak_prep_select,0.6729408837047726
+UCI Cleveland,45,Logistic Regression,clean,0.4314696234835124
+UCI Cleveland,45,Logistic Regression,leak_prep_select,0.7130959896584896
+UCI Cleveland,45,Random Forest,clean,0.4059046984394206
+UCI Cleveland,45,Random Forest,leak_prep_select,0.6286643718935386
+UCI Cleveland,46,Logistic Regression,clean,0.4943963443963444
+UCI Cleveland,46,Logistic Regression,leak_prep_select,0.7300470812623592
+UCI Cleveland,46,Random Forest,clean,0.5386113115279781
+UCI Cleveland,46,Random Forest,leak_prep_select,0.7084636878039654
+UCI Cleveland,47,Logistic Regression,clean,0.5996551159745603
+UCI Cleveland,47,Logistic Regression,leak_prep_select,0.7669683775586553
+UCI Cleveland,47,Random Forest,clean,0.558451078242745
+UCI Cleveland,47,Random Forest,leak_prep_select,0.7012936073699962
+UCI Cleveland,48,Logistic Regression,clean,0.5302185211907434
+UCI Cleveland,48,Logistic Regression,leak_prep_select,0.7391476771685105
+UCI Cleveland,48,Random Forest,clean,0.5257343608038052
+UCI Cleveland,48,Random Forest,leak_prep_select,0.6917540985249317
+UCI Cleveland,49,Logistic Regression,clean,0.5301263294318851
+UCI Cleveland,49,Logistic Regression,leak_prep_select,0.7506832545026989
+UCI Cleveland,49,Random Forest,clean,0.4772855873550318
+UCI Cleveland,49,Random Forest,leak_prep_select,0.6780197811447811
+UCI Cleveland,50,Logistic Regression,clean,0.4492233846400513
+UCI Cleveland,50,Logistic Regression,leak_prep_select,0.6693415637860084
+UCI Cleveland,50,Random Forest,clean,0.4902516400780289
+UCI Cleveland,50,Random Forest,leak_prep_select,0.6728824287852064
+UCI Cleveland,51,Logistic Regression,clean,0.3937951773021217
+UCI Cleveland,51,Logistic Regression,leak_prep_select,0.7010080968414302
+UCI Cleveland,51,Random Forest,clean,0.39450874485596715
+UCI Cleveland,51,Random Forest,leak_prep_select,0.6563793523862969
+UCI Cleveland,52,Logistic Regression,clean,0.5580512465929132
+UCI Cleveland,52,Logistic Regression,leak_prep_select,0.7627121078509967
+UCI Cleveland,52,Random Forest,clean,0.5370912330981775
+UCI Cleveland,52,Random Forest,leak_prep_select,0.7235761216663994
+UCI Cleveland,53,Logistic Regression,clean,0.5026597823472823
+UCI Cleveland,53,Logistic Regression,leak_prep_select,0.7327391808294587
+UCI Cleveland,53,Random Forest,clean,0.48271663393191167
+UCI Cleveland,53,Random Forest,leak_prep_select,0.7000827554646999
+UCI Cleveland,54,Logistic Regression,clean,0.5482993793757682
+UCI Cleveland,54,Logistic Regression,leak_prep_select,0.7378298527604082
+UCI Cleveland,54,Random Forest,clean,0.5439215234354122
+UCI Cleveland,54,Random Forest,leak_prep_select,0.7180664114691891
+UCI Cleveland,55,Logistic Regression,clean,0.5197550905884238
+UCI Cleveland,55,Logistic Regression,leak_prep_select,0.7346095712415156
+UCI Cleveland,55,Random Forest,clean,0.48789148094703644
+UCI Cleveland,55,Random Forest,leak_prep_select,0.689576652771097
+UCI Cleveland,56,Logistic Regression,clean,0.5118506493506494
+UCI Cleveland,56,Logistic Regression,leak_prep_select,0.7453860696916252
+UCI Cleveland,56,Random Forest,clean,0.5288472522847523
+UCI Cleveland,56,Random Forest,leak_prep_select,0.7044910079632303
+UCI Cleveland,57,Logistic Regression,clean,0.5220555421944311
+UCI Cleveland,57,Logistic Regression,leak_prep_select,0.7328975101544547
+UCI Cleveland,57,Random Forest,clean,0.5266289715942495
+UCI Cleveland,57,Random Forest,leak_prep_select,0.710356040564374
+UCI Cleveland,58,Logistic Regression,clean,0.5795131373256374
+UCI Cleveland,58,Logistic Regression,leak_prep_select,0.7704152971514084
+UCI Cleveland,58,Random Forest,clean,0.5628303538025762
+UCI Cleveland,58,Random Forest,leak_prep_select,0.724225722836834
+UCI Cleveland,59,Logistic Regression,clean,0.543056557639891
+UCI Cleveland,59,Logistic Regression,leak_prep_select,0.7655387372401261
+UCI Cleveland,59,Random Forest,clean,0.5359831783442893
+UCI Cleveland,59,Random Forest,leak_prep_select,0.7019941478274812
+UCI Cleveland,60,Logistic Regression,clean,0.41919534298006517
+UCI Cleveland,60,Logistic Regression,leak_prep_select,0.7131344028913472
+UCI Cleveland,60,Random Forest,clean,0.4527370263481373
+UCI Cleveland,60,Random Forest,leak_prep_select,0.6562808140933142
+UCI Cleveland,61,Logistic Regression,clean,0.4046626984126985
+UCI Cleveland,61,Logistic Regression,leak_prep_select,0.6917770629576185
+UCI Cleveland,61,Random Forest,clean,0.42048652864625086
+UCI Cleveland,61,Random Forest,leak_prep_select,0.6574173447437336
+UCI Cleveland,62,Logistic Regression,clean,0.5077605586286141
+UCI Cleveland,62,Logistic Regression,leak_prep_select,0.7323568021484689
+UCI Cleveland,62,Random Forest,clean,0.5103122828817275
+UCI Cleveland,62,Random Forest,leak_prep_select,0.699836493239271
+UCI Cleveland,63,Logistic Regression,clean,0.49932943856554973
+UCI Cleveland,63,Logistic Regression,leak_prep_select,0.7349752485169152
+UCI Cleveland,63,Random Forest,clean,0.46016505999144885
+UCI Cleveland,63,Random Forest,leak_prep_select,0.6749372862220084
+UCI Cleveland,64,Logistic Regression,clean,0.4339323292448293
+UCI Cleveland,64,Logistic Regression,leak_prep_select,0.6836262759873871
+UCI Cleveland,64,Random Forest,clean,0.4562391440863663
+UCI Cleveland,64,Random Forest,leak_prep_select,0.6575719162524718
+UCI Cleveland,65,Logistic Regression,clean,0.457993209208487
+UCI Cleveland,65,Logistic Regression,leak_prep_select,0.7207360476457699
+UCI Cleveland,65,Random Forest,clean,0.45281193215220994
+UCI Cleveland,65,Random Forest,leak_prep_select,0.672191658649992
+UCI Cleveland,66,Logistic Regression,clean,0.44141163620330287
+UCI Cleveland,66,Logistic Regression,leak_prep_select,0.6917875013361123
+UCI Cleveland,66,Random Forest,clean,0.43050503380364485
+UCI Cleveland,66,Random Forest,leak_prep_select,0.626044672919673
+UCI Cleveland,67,Logistic Regression,clean,0.5620166613222168
+UCI Cleveland,67,Logistic Regression,leak_prep_select,0.7357320727112394
+UCI Cleveland,67,Random Forest,clean,0.5758168657474213
+UCI Cleveland,67,Random Forest,leak_prep_select,0.7180643237934904
+UCI Cleveland,68,Logistic Regression,clean,0.5544507575757576
+UCI Cleveland,68,Logistic Regression,leak_prep_select,0.7598900713484046
+UCI Cleveland,68,Random Forest,clean,0.5579860276040832
+UCI Cleveland,68,Random Forest,leak_prep_select,0.7032838303671638
+UCI Cleveland,69,Logistic Regression,clean,0.5340693642776977
+UCI Cleveland,69,Logistic Regression,leak_prep_select,0.7702057780182779
+UCI Cleveland,69,Random Forest,clean,0.5292311340922451
+UCI Cleveland,69,Random Forest,leak_prep_select,0.7260279715140828
+UCI Cleveland,70,Logistic Regression,clean,0.5300545968948746
+UCI Cleveland,70,Logistic Regression,leak_prep_select,0.7516788252899365
+UCI Cleveland,70,Random Forest,clean,0.4965090722035166
+UCI Cleveland,70,Random Forest,leak_prep_select,0.6760059256587034
+UCI Cleveland,71,Logistic Regression,clean,0.40003858024691363
+UCI Cleveland,71,Logistic Regression,leak_prep_select,0.6979787123884347
+UCI Cleveland,71,Random Forest,clean,0.3963318702902036
+UCI Cleveland,71,Random Forest,leak_prep_select,0.6415885040885041
+UCI Cleveland,72,Logistic Regression,clean,0.5778996145315588
+UCI Cleveland,72,Logistic Regression,leak_prep_select,0.779462031024531
+UCI Cleveland,72,Random Forest,clean,0.5383004148629149
+UCI Cleveland,72,Random Forest,leak_prep_select,0.7110927395649618
+UCI Cleveland,73,Logistic Regression,clean,0.4449748810859921
+UCI Cleveland,73,Logistic Regression,leak_prep_select,0.726645338971728
+UCI Cleveland,73,Random Forest,clean,0.4374847182138849
+UCI Cleveland,73,Random Forest,leak_prep_select,0.6676807760141094
+UCI Cleveland,74,Logistic Regression,clean,0.5227729510715622
+UCI Cleveland,74,Logistic Regression,leak_prep_select,0.7371546149323928
+UCI Cleveland,74,Random Forest,clean,0.502698362594196
+UCI Cleveland,74,Random Forest,leak_prep_select,0.6871114417989418
+UCI Cleveland,75,Logistic Regression,clean,0.5797182305862861
+UCI Cleveland,75,Logistic Regression,leak_prep_select,0.7956086994281438
+UCI Cleveland,75,Random Forest,clean,0.5295486278125167
+UCI Cleveland,75,Random Forest,leak_prep_select,0.6943574301213189
+UCI Cleveland,76,Logistic Regression,clean,0.46458341684036136
+UCI Cleveland,76,Logistic Regression,leak_prep_select,0.7359207985944097
+UCI Cleveland,76,Random Forest,clean,0.45049970605526163
+UCI Cleveland,76,Random Forest,leak_prep_select,0.6777060452407674
+UCI Cleveland,77,Logistic Regression,clean,0.5126031311795202
+UCI Cleveland,77,Logistic Regression,leak_prep_select,0.7432665778151891
+UCI Cleveland,77,Random Forest,clean,0.5024271317674095
+UCI Cleveland,77,Random Forest,leak_prep_select,0.716948252364919
+UCI Cleveland,78,Logistic Regression,clean,0.4854271885521885
+UCI Cleveland,78,Logistic Regression,leak_prep_select,0.7113215488215486
+UCI Cleveland,78,Random Forest,clean,0.507070707070707
+UCI Cleveland,78,Random Forest,leak_prep_select,0.7013675945967611
+UCI Cleveland,79,Logistic Regression,clean,0.49301730933675375
+UCI Cleveland,79,Logistic Regression,leak_prep_select,0.7454032721393832
+UCI Cleveland,79,Random Forest,clean,0.4619343233926567
+UCI Cleveland,79,Random Forest,leak_prep_select,0.7096666065416065
+UCI Cleveland,80,Logistic Regression,clean,0.5118316932553043
+UCI Cleveland,80,Logistic Regression,leak_prep_select,0.7536972736625513
+UCI Cleveland,80,Random Forest,clean,0.5128929005665117
+UCI Cleveland,80,Random Forest,leak_prep_select,0.7231583360055581
+UCI Cleveland,81,Logistic Regression,clean,0.4629313973063972
+UCI Cleveland,81,Logistic Regression,leak_prep_select,0.7230070212709101
+UCI Cleveland,81,Random Forest,clean,0.44565087047725943
+UCI Cleveland,81,Random Forest,leak_prep_select,0.6562120878093101
+UCI Cleveland,82,Logistic Regression,clean,0.49360828857356637
+UCI Cleveland,82,Logistic Regression,leak_prep_select,0.7486886891400779
+UCI Cleveland,82,Random Forest,clean,0.5152749385388274
+UCI Cleveland,82,Random Forest,leak_prep_select,0.7141384913954361
+UCI Cleveland,83,Logistic Regression,clean,0.4880217519106408
+UCI Cleveland,83,Logistic Regression,leak_prep_select,0.7230397560258672
+UCI Cleveland,83,Random Forest,clean,0.4931579351718242
+UCI Cleveland,83,Random Forest,leak_prep_select,0.6930119648869649
+UCI Cleveland,84,Logistic Regression,clean,0.5150710143765699
+UCI Cleveland,84,Logistic Regression,leak_prep_select,0.724409688819411
+UCI Cleveland,84,Random Forest,clean,0.538962876115654
+UCI Cleveland,84,Random Forest,leak_prep_select,0.7253224206349207
+UCI Cleveland,85,Logistic Regression,clean,0.5386970732456844
+UCI Cleveland,85,Logistic Regression,leak_prep_select,0.7656346868152425
+UCI Cleveland,85,Random Forest,clean,0.5305933842392175
+UCI Cleveland,85,Random Forest,leak_prep_select,0.7001175778953556
+UCI Cleveland,86,Logistic Regression,clean,0.5389114357864357
+UCI Cleveland,86,Logistic Regression,leak_prep_select,0.7494481855592967
+UCI Cleveland,86,Random Forest,clean,0.562876783710117
+UCI Cleveland,86,Random Forest,leak_prep_select,0.7361738248891027
+UCI Cleveland,87,Logistic Regression,clean,0.45490161201966756
+UCI Cleveland,87,Logistic Regression,leak_prep_select,0.7097542889209556
+UCI Cleveland,87,Random Forest,clean,0.43631428371011705
+UCI Cleveland,87,Random Forest,leak_prep_select,0.6362975823045267
+UCI Cleveland,88,Logistic Regression,clean,0.5624891440863664
+UCI Cleveland,88,Logistic Regression,leak_prep_select,0.7451339619742399
+UCI Cleveland,88,Random Forest,clean,0.5991821321682433
+UCI Cleveland,88,Random Forest,leak_prep_select,0.748473575036075
+UCI Cleveland,89,Logistic Regression,clean,0.518484948693282
+UCI Cleveland,89,Logistic Regression,leak_prep_select,0.7412006974506973
+UCI Cleveland,89,Random Forest,clean,0.48560363890224995
+UCI Cleveland,89,Random Forest,leak_prep_select,0.6661177749719417
+UCI Cleveland,90,Logistic Regression,clean,0.4726827634813746
+UCI Cleveland,90,Logistic Regression,leak_prep_select,0.7442080360483138
+UCI Cleveland,90,Random Forest,clean,0.49802096694457804
+UCI Cleveland,90,Random Forest,leak_prep_select,0.7159173581048581
+UCI Cleveland,91,Logistic Regression,clean,0.46420128868045535
+UCI Cleveland,91,Logistic Regression,leak_prep_select,0.7473494034257923
+UCI Cleveland,91,Random Forest,clean,0.4766876770348993
+UCI Cleveland,91,Random Forest,leak_prep_select,0.6985893992838437
+UCI Cleveland,92,Logistic Regression,clean,0.5009964893645449
+UCI Cleveland,92,Logistic Regression,leak_prep_select,0.7244773295120518
+UCI Cleveland,92,Random Forest,clean,0.5058489992517771
+UCI Cleveland,92,Random Forest,leak_prep_select,0.6949737119876009
+UCI Cleveland,93,Logistic Regression,clean,0.4517610797124686
+UCI Cleveland,93,Logistic Regression,leak_prep_select,0.7383238803377691
+UCI Cleveland,93,Random Forest,clean,0.4423718000106888
+UCI Cleveland,93,Random Forest,leak_prep_select,0.6691637773234995
+UCI Cleveland,94,Logistic Regression,clean,0.48976036823259045
+UCI Cleveland,94,Logistic Regression,leak_prep_select,0.7336785513868846
+UCI Cleveland,94,Random Forest,clean,0.5052543457057347
+UCI Cleveland,94,Random Forest,leak_prep_select,0.6917999438832771
+UCI Cleveland,95,Logistic Regression,clean,0.5018699728769174
+UCI Cleveland,95,Logistic Regression,leak_prep_select,0.7345888614985837
+UCI Cleveland,95,Random Forest,clean,0.49345313251563255
+UCI Cleveland,95,Random Forest,leak_prep_select,0.7131702274063386
+UCI Cleveland,96,Logistic Regression,clean,0.5510093494468493
+UCI Cleveland,96,Logistic Regression,leak_prep_select,0.7582793042862488
+UCI Cleveland,96,Random Forest,clean,0.49200077828550043
+UCI Cleveland,96,Random Forest,leak_prep_select,0.6665499238415907
+UCI Cleveland,97,Logistic Regression,clean,0.5240789174816952
+UCI Cleveland,97,Logistic Regression,leak_prep_select,0.7426552228635562
+UCI Cleveland,97,Random Forest,clean,0.5619941979316979
+UCI Cleveland,97,Random Forest,leak_prep_select,0.7202297445353
+UCI Cleveland,98,Logistic Regression,clean,0.449535199882422
+UCI Cleveland,98,Logistic Regression,leak_prep_select,0.7234605479397147
+UCI Cleveland,98,Random Forest,clean,0.4319958012666346
+UCI Cleveland,98,Random Forest,leak_prep_select,0.6859293163112608
+UCI Cleveland,99,Logistic Regression,clean,0.5235192533803644
+UCI Cleveland,99,Logistic Regression,leak_prep_select,0.7383506025867137
+UCI Cleveland,99,Random Forest,clean,0.4921316337983004
+UCI Cleveland,99,Random Forest,leak_prep_select,0.6731146618299396
+UCI Hungarian,0,Logistic Regression,clean,0.5241558031031716
+UCI Hungarian,0,Logistic Regression,leak_prep_select,0.7675072201387991
+UCI Hungarian,0,Random Forest,clean,0.5782063676800518
+UCI Hungarian,0,Random Forest,leak_prep_select,0.7533124375229637
+UCI Hungarian,1,Logistic Regression,clean,0.4625076204023572
+UCI Hungarian,1,Logistic Regression,leak_prep_select,0.7197321723637512
+UCI Hungarian,1,Random Forest,clean,0.484448837080416
+UCI Hungarian,1,Random Forest,leak_prep_select,0.665770076296392
+UCI Hungarian,2,Logistic Regression,clean,0.4500003078950448
+UCI Hungarian,2,Logistic Regression,leak_prep_select,0.7132524185155763
+UCI Hungarian,2,Random Forest,clean,0.47156897156897154
+UCI Hungarian,2,Random Forest,leak_prep_select,0.7022344969713391
+UCI Hungarian,3,Logistic Regression,clean,0.5634411581780002
+UCI Hungarian,3,Logistic Regression,leak_prep_select,0.7708523971681867
+UCI Hungarian,3,Random Forest,clean,0.5721065563170827
+UCI Hungarian,3,Random Forest,leak_prep_select,0.7287372813688601
+UCI Hungarian,4,Logistic Regression,clean,0.5163933584986217
+UCI Hungarian,4,Logistic Regression,leak_prep_select,0.7395201763622815
+UCI Hungarian,4,Random Forest,clean,0.519696661801925
+UCI Hungarian,4,Random Forest,leak_prep_select,0.6998476945845364
+UCI Hungarian,5,Logistic Regression,clean,0.5290833553991449
+UCI Hungarian,5,Logistic Regression,leak_prep_select,0.7590384643016223
+UCI Hungarian,5,Random Forest,clean,0.48566563829721726
+UCI Hungarian,5,Random Forest,leak_prep_select,0.6586868481605322
+UCI Hungarian,6,Logistic Regression,clean,0.503820977505188
+UCI Hungarian,6,Logistic Regression,leak_prep_select,0.721794863900127
+UCI Hungarian,6,Random Forest,clean,0.506659154027575
+UCI Hungarian,6,Random Forest,leak_prep_select,0.6752275857539015
+UCI Hungarian,7,Logistic Regression,clean,0.4426713795134848
+UCI Hungarian,7,Logistic Regression,leak_prep_select,0.7248438458964774
+UCI Hungarian,7,Random Forest,clean,0.4388015493278651
+UCI Hungarian,7,Random Forest,leak_prep_select,0.6858844490423438
+UCI Hungarian,8,Logistic Regression,clean,0.46444140654666966
+UCI Hungarian,8,Logistic Regression,leak_prep_select,0.726240457819405
+UCI Hungarian,8,Random Forest,clean,0.4310448520974836
+UCI Hungarian,8,Random Forest,leak_prep_select,0.680687591213907
+UCI Hungarian,9,Logistic Regression,clean,0.44764840027997915
+UCI Hungarian,9,Logistic Regression,leak_prep_select,0.729157660736608
+UCI Hungarian,9,Random Forest,clean,0.44447974974290766
+UCI Hungarian,9,Random Forest,leak_prep_select,0.6592199171146539
+UCI Hungarian,10,Logistic Regression,clean,0.507093901830744
+UCI Hungarian,10,Logistic Regression,leak_prep_select,0.7625289677921258
+UCI Hungarian,10,Random Forest,clean,0.4891859049753787
+UCI Hungarian,10,Random Forest,leak_prep_select,0.7199955252586833
+UCI Hungarian,11,Logistic Regression,clean,0.4829692987587725
+UCI Hungarian,11,Logistic Regression,leak_prep_select,0.7798809061966956
+UCI Hungarian,11,Random Forest,clean,0.48758423495265596
+UCI Hungarian,11,Random Forest,leak_prep_select,0.7480751428119851
+UCI Hungarian,12,Logistic Regression,clean,0.6213816687500897
+UCI Hungarian,12,Logistic Regression,leak_prep_select,0.7924454871823293
+UCI Hungarian,12,Random Forest,clean,0.5954940586519533
+UCI Hungarian,12,Random Forest,leak_prep_select,0.7187912451070344
+UCI Hungarian,13,Logistic Regression,clean,0.5305591989802516
+UCI Hungarian,13,Logistic Regression,leak_prep_select,0.7580433475170316
+UCI Hungarian,13,Random Forest,clean,0.5294739715792347
+UCI Hungarian,13,Random Forest,leak_prep_select,0.7191250033355295
+UCI Hungarian,14,Logistic Regression,clean,0.5429589534852692
+UCI Hungarian,14,Logistic Regression,leak_prep_select,0.74676515202831
+UCI Hungarian,14,Random Forest,clean,0.5934295197453091
+UCI Hungarian,14,Random Forest,leak_prep_select,0.7488459067406436
+UCI Hungarian,15,Logistic Regression,clean,0.58324927798612
+UCI Hungarian,15,Logistic Regression,leak_prep_select,0.7932226142752459
+UCI Hungarian,15,Random Forest,clean,0.5815817184238236
+UCI Hungarian,15,Random Forest,leak_prep_select,0.7549299128246497
+UCI Hungarian,16,Logistic Regression,clean,0.5060579376368851
+UCI Hungarian,16,Logistic Regression,leak_prep_select,0.734213297371192
+UCI Hungarian,16,Random Forest,clean,0.481665260612629
+UCI Hungarian,16,Random Forest,leak_prep_select,0.6860773966037125
+UCI Hungarian,17,Logistic Regression,clean,0.5181812023917287
+UCI Hungarian,17,Logistic Regression,leak_prep_select,0.7617177669809249
+UCI Hungarian,17,Random Forest,clean,0.526493547546179
+UCI Hungarian,17,Random Forest,leak_prep_select,0.7329554434817591
+UCI Hungarian,18,Logistic Regression,clean,0.498573214362688
+UCI Hungarian,18,Logistic Regression,leak_prep_select,0.7493247861668914
+UCI Hungarian,18,Random Forest,clean,0.522720396404607
+UCI Hungarian,18,Random Forest,leak_prep_select,0.7249817828765195
+UCI Hungarian,19,Logistic Regression,clean,0.4732788153840784
+UCI Hungarian,19,Logistic Regression,leak_prep_select,0.7345883135356819
+UCI Hungarian,19,Random Forest,clean,0.51210027525817
+UCI Hungarian,19,Random Forest,leak_prep_select,0.7233626654679285
+UCI Hungarian,20,Logistic Regression,clean,0.4361056203161465
+UCI Hungarian,20,Logistic Regression,leak_prep_select,0.7202373255004832
+UCI Hungarian,20,Random Forest,clean,0.4925626925626926
+UCI Hungarian,20,Random Forest,leak_prep_select,0.7073389862863547
+UCI Hungarian,21,Logistic Regression,clean,0.5266056213424635
+UCI Hungarian,21,Logistic Regression,leak_prep_select,0.7459730407098829
+UCI Hungarian,21,Random Forest,clean,0.5109963688911057
+UCI Hungarian,21,Random Forest,leak_prep_select,0.6976944819050082
+UCI Hungarian,22,Logistic Regression,clean,0.4826127562969668
+UCI Hungarian,22,Logistic Regression,leak_prep_select,0.7485129695656012
+UCI Hungarian,22,Random Forest,clean,0.48835335677440933
+UCI Hungarian,22,Random Forest,leak_prep_select,0.714517867149446
+UCI Hungarian,23,Logistic Regression,clean,0.4940553677395783
+UCI Hungarian,23,Logistic Regression,leak_prep_select,0.7625028993450047
+UCI Hungarian,23,Random Forest,clean,0.5176025649709859
+UCI Hungarian,23,Random Forest,leak_prep_select,0.7273306115411379
+UCI Hungarian,24,Logistic Regression,clean,0.4924871556450503
+UCI Hungarian,24,Logistic Regression,leak_prep_select,0.7177977704293493
+UCI Hungarian,24,Random Forest,clean,0.4945135155661472
+UCI Hungarian,24,Random Forest,leak_prep_select,0.6844435002329737
+UCI Hungarian,25,Logistic Regression,clean,0.5214272372167109
+UCI Hungarian,25,Logistic Regression,leak_prep_select,0.7423452160294265
+UCI Hungarian,25,Random Forest,clean,0.5205700574121627
+UCI Hungarian,25,Random Forest,leak_prep_select,0.6939168149694465
+UCI Hungarian,26,Logistic Regression,clean,0.5512998302471986
+UCI Hungarian,26,Logistic Regression,leak_prep_select,0.7704147756779336
+UCI Hungarian,26,Random Forest,clean,0.5871090502669449
+UCI Hungarian,26,Random Forest,leak_prep_select,0.7407221986169354
+UCI Hungarian,27,Logistic Regression,clean,0.47482178008493797
+UCI Hungarian,27,Logistic Regression,leak_prep_select,0.7269701690754323
+UCI Hungarian,27,Random Forest,clean,0.46657594026015087
+UCI Hungarian,27,Random Forest,leak_prep_select,0.6575679575679575
+UCI Hungarian,28,Logistic Regression,clean,0.5767243661980503
+UCI Hungarian,28,Logistic Regression,leak_prep_select,0.7667276298855247
+UCI Hungarian,28,Random Forest,clean,0.6187452661136871
+UCI Hungarian,28,Random Forest,leak_prep_select,0.7468053836474889
+UCI Hungarian,29,Logistic Regression,clean,0.51267419162156
+UCI Hungarian,29,Logistic Regression,leak_prep_select,0.7257743047216731
+UCI Hungarian,29,Random Forest,clean,0.4721621826884984
+UCI Hungarian,29,Random Forest,leak_prep_select,0.6709363498837182
+UCI Hungarian,30,Logistic Regression,clean,0.5294039767723978
+UCI Hungarian,30,Logistic Regression,leak_prep_select,0.759214785530575
+UCI Hungarian,30,Random Forest,clean,0.5683557788820947
+UCI Hungarian,30,Random Forest,leak_prep_select,0.7333029543555861
+UCI Hungarian,31,Logistic Regression,clean,0.5343350185455449
+UCI Hungarian,31,Logistic Regression,leak_prep_select,0.7606662027714658
+UCI Hungarian,31,Random Forest,clean,0.564141927299822
+UCI Hungarian,31,Random Forest,leak_prep_select,0.743777749040907
+UCI Hungarian,32,Logistic Regression,clean,0.5643320011741064
+UCI Hungarian,32,Logistic Regression,leak_prep_select,0.7805755174176225
+UCI Hungarian,32,Random Forest,clean,0.5578464999517632
+UCI Hungarian,32,Random Forest,leak_prep_select,0.7142551300446037
+UCI Hungarian,33,Logistic Regression,clean,0.4498859762017656
+UCI Hungarian,33,Logistic Regression,leak_prep_select,0.7242631558421034
+UCI Hungarian,33,Random Forest,clean,0.4544190123137491
+UCI Hungarian,33,Random Forest,leak_prep_select,0.6667836667836669
+UCI Hungarian,34,Logistic Regression,clean,0.5198389093125935
+UCI Hungarian,34,Logistic Regression,leak_prep_select,0.775195975195975
+UCI Hungarian,34,Random Forest,clean,0.5060195533879744
+UCI Hungarian,34,Random Forest,leak_prep_select,0.7029697503381713
+UCI Hungarian,35,Logistic Regression,clean,0.4633799896957792
+UCI Hungarian,35,Logistic Regression,leak_prep_select,0.7311292153397417
+UCI Hungarian,35,Random Forest,clean,0.45280954228322645
+UCI Hungarian,35,Random Forest,leak_prep_select,0.673189731084468
+UCI Hungarian,36,Logistic Regression,clean,0.5142054563107193
+UCI Hungarian,36,Logistic Regression,leak_prep_select,0.7447775868828502
+UCI Hungarian,36,Random Forest,clean,0.46820819452398404
+UCI Hungarian,36,Random Forest,leak_prep_select,0.6598443282653809
+UCI Hungarian,37,Logistic Regression,clean,0.5005334794808479
+UCI Hungarian,37,Logistic Regression,leak_prep_select,0.7305879358510937
+UCI Hungarian,37,Random Forest,clean,0.5028537765379871
+UCI Hungarian,37,Random Forest,leak_prep_select,0.6969573811679074
+UCI Hungarian,38,Logistic Regression,clean,0.4757144704513126
+UCI Hungarian,38,Logistic Regression,leak_prep_select,0.7093407146038725
+UCI Hungarian,38,Random Forest,clean,0.44812399549241655
+UCI Hungarian,38,Random Forest,leak_prep_select,0.662472109840531
+UCI Hungarian,39,Logistic Regression,clean,0.5376387323755745
+UCI Hungarian,39,Logistic Regression,leak_prep_select,0.7561803772330088
+UCI Hungarian,39,Random Forest,clean,0.5531203110150478
+UCI Hungarian,39,Random Forest,leak_prep_select,0.7019594440647072
+UCI Hungarian,40,Logistic Regression,clean,0.5184837605890237
+UCI Hungarian,40,Logistic Regression,leak_prep_select,0.7471463260936946
+UCI Hungarian,40,Random Forest,clean,0.5022858128121286
+UCI Hungarian,40,Random Forest,leak_prep_select,0.6982800982800982
+UCI Hungarian,41,Logistic Regression,clean,0.5277429856377225
+UCI Hungarian,41,Logistic Regression,leak_prep_select,0.7334891282259703
+UCI Hungarian,41,Random Forest,clean,0.5074980653928022
+UCI Hungarian,41,Random Forest,leak_prep_select,0.6812079338395128
+UCI Hungarian,42,Logistic Regression,clean,0.4518959150538097
+UCI Hungarian,42,Logistic Regression,leak_prep_select,0.7103740103740106
+UCI Hungarian,42,Random Forest,clean,0.4980469190995507
+UCI Hungarian,42,Random Forest,leak_prep_select,0.6853470695575958
+UCI Hungarian,43,Logistic Regression,clean,0.42195866406392724
+UCI Hungarian,43,Logistic Regression,leak_prep_select,0.6945477945477945
+UCI Hungarian,43,Random Forest,clean,0.4453578664104979
+UCI Hungarian,43,Random Forest,leak_prep_select,0.6727968570073833
+UCI Hungarian,44,Logistic Regression,clean,0.49862247756984596
+UCI Hungarian,44,Logistic Regression,leak_prep_select,0.7373969321337742
+UCI Hungarian,44,Random Forest,clean,0.5009561167455904
+UCI Hungarian,44,Random Forest,leak_prep_select,0.715599194546563
+UCI Hungarian,45,Logistic Regression,clean,0.5465241728399624
+UCI Hungarian,45,Logistic Regression,leak_prep_select,0.7807489649594912
+UCI Hungarian,45,Random Forest,clean,0.5323201533727848
+UCI Hungarian,45,Random Forest,leak_prep_select,0.7213367160735582
+UCI Hungarian,46,Logistic Regression,clean,0.51418534050113
+UCI Hungarian,46,Logistic Regression,leak_prep_select,0.7462737515369094
+UCI Hungarian,46,Random Forest,clean,0.48872016240437294
+UCI Hungarian,46,Random Forest,leak_prep_select,0.6707902023691498
+UCI Hungarian,47,Logistic Regression,clean,0.5085137085137085
+UCI Hungarian,47,Logistic Regression,leak_prep_select,0.7634460844987162
+UCI Hungarian,47,Random Forest,clean,0.495940301203459
+UCI Hungarian,47,Random Forest,leak_prep_select,0.7111464164095742
+UCI Hungarian,48,Logistic Regression,clean,0.5287625287625288
+UCI Hungarian,48,Logistic Regression,leak_prep_select,0.7421799790220843
+UCI Hungarian,48,Random Forest,clean,0.5056291424712478
+UCI Hungarian,48,Random Forest,leak_prep_select,0.6878087930719511
+UCI Hungarian,49,Logistic Regression,clean,0.4913167439483228
+UCI Hungarian,49,Logistic Regression,leak_prep_select,0.7652298231245599
+UCI Hungarian,49,Random Forest,clean,0.47281676755360974
+UCI Hungarian,49,Random Forest,leak_prep_select,0.669286032443927
+UCI Hungarian,50,Logistic Regression,clean,0.46715642505116184
+UCI Hungarian,50,Logistic Regression,leak_prep_select,0.728805634068792
+UCI Hungarian,50,Random Forest,clean,0.480198243356138
+UCI Hungarian,50,Random Forest,leak_prep_select,0.6873494136652031
+UCI Hungarian,51,Logistic Regression,clean,0.5139226033962875
+UCI Hungarian,51,Logistic Regression,leak_prep_select,0.7409832936148726
+UCI Hungarian,51,Random Forest,clean,0.4984777668988195
+UCI Hungarian,51,Random Forest,leak_prep_select,0.6834639834639835
+UCI Hungarian,52,Logistic Regression,clean,0.542019873598821
+UCI Hungarian,52,Logistic Regression,leak_prep_select,0.7641014904172799
+UCI Hungarian,52,Random Forest,clean,0.5319297424560582
+UCI Hungarian,52,Random Forest,leak_prep_select,0.7467468835889889
+UCI Hungarian,53,Logistic Regression,clean,0.42175442701758487
+UCI Hungarian,53,Logistic Regression,leak_prep_select,0.7093351724930671
+UCI Hungarian,53,Random Forest,clean,0.4383197962145331
+UCI Hungarian,53,Random Forest,leak_prep_select,0.6905018483965851
+UCI Hungarian,54,Logistic Regression,clean,0.5015916121179279
+UCI Hungarian,54,Logistic Regression,leak_prep_select,0.7372064477327634
+UCI Hungarian,54,Random Forest,clean,0.4837033205454258
+UCI Hungarian,54,Random Forest,leak_prep_select,0.7051785893891156
+UCI Hungarian,55,Logistic Regression,clean,0.5170450696766485
+UCI Hungarian,55,Logistic Regression,leak_prep_select,0.7742365742365743
+UCI Hungarian,55,Random Forest,clean,0.4940678888047309
+UCI Hungarian,55,Random Forest,leak_prep_select,0.7323722902670272
+UCI Hungarian,56,Logistic Regression,clean,0.4998696577643945
+UCI Hungarian,56,Logistic Regression,leak_prep_select,0.7402205349573772
+UCI Hungarian,56,Random Forest,clean,0.48607144396618085
+UCI Hungarian,56,Random Forest,leak_prep_select,0.6837072205493258
+UCI Hungarian,57,Logistic Regression,clean,0.5318755529281846
+UCI Hungarian,57,Logistic Regression,leak_prep_select,0.7780559096348569
+UCI Hungarian,57,Random Forest,clean,0.48450158976474766
+UCI Hungarian,57,Random Forest,leak_prep_select,0.707434433750223
+UCI Hungarian,58,Logistic Regression,clean,0.530937704621915
+UCI Hungarian,58,Logistic Regression,leak_prep_select,0.7482276534908113
+UCI Hungarian,58,Random Forest,clean,0.4923662555241503
+UCI Hungarian,58,Random Forest,leak_prep_select,0.7146073619757831
+UCI Hungarian,59,Logistic Regression,clean,0.48557368031052245
+UCI Hungarian,59,Logistic Regression,leak_prep_select,0.709766020292336
+UCI Hungarian,59,Random Forest,clean,0.49246026614447663
+UCI Hungarian,59,Random Forest,leak_prep_select,0.6900127058021794
+UCI Hungarian,60,Logistic Regression,clean,0.45891920628762733
+UCI Hungarian,60,Logistic Regression,leak_prep_select,0.7472489577752736
+UCI Hungarian,60,Random Forest,clean,0.473217031111768
+UCI Hungarian,60,Random Forest,leak_prep_select,0.6837445784814205
+UCI Hungarian,61,Logistic Regression,clean,0.5212024738340527
+UCI Hungarian,61,Logistic Regression,leak_prep_select,0.7447158026105394
+UCI Hungarian,61,Random Forest,clean,0.5002705371126424
+UCI Hungarian,61,Random Forest,leak_prep_select,0.6991296833402096
+UCI Hungarian,62,Logistic Regression,clean,0.4604486236065183
+UCI Hungarian,62,Logistic Regression,leak_prep_select,0.7442623758413233
+UCI Hungarian,62,Random Forest,clean,0.4478774741932637
+UCI Hungarian,62,Random Forest,leak_prep_select,0.6744695481537588
+UCI Hungarian,63,Logistic Regression,clean,0.5135373240636398
+UCI Hungarian,63,Logistic Regression,leak_prep_select,0.743753117437328
+UCI Hungarian,63,Random Forest,clean,0.5502794660689397
+UCI Hungarian,63,Random Forest,leak_prep_select,0.7276910540068435
+UCI Hungarian,64,Logistic Regression,clean,0.4432500169342274
+UCI Hungarian,64,Logistic Regression,leak_prep_select,0.719325545641335
+UCI Hungarian,64,Random Forest,clean,0.48862533073059383
+UCI Hungarian,64,Random Forest,leak_prep_select,0.6972769762243447
+UCI Hungarian,65,Logistic Regression,clean,0.4711847185531396
+UCI Hungarian,65,Logistic Regression,leak_prep_select,0.7533237270079376
+UCI Hungarian,65,Random Forest,clean,0.4893889104415419
+UCI Hungarian,65,Random Forest,leak_prep_select,0.6982593666804192
+UCI Hungarian,66,Logistic Regression,clean,0.5616522879680773
+UCI Hungarian,66,Logistic Regression,leak_prep_select,0.7673937094989725
+UCI Hungarian,66,Random Forest,clean,0.5567569620201199
+UCI Hungarian,66,Random Forest,leak_prep_select,0.7212357264988845
+UCI Hungarian,67,Logistic Regression,clean,0.4419426945742735
+UCI Hungarian,67,Logistic Regression,leak_prep_select,0.7272905851853221
+UCI Hungarian,67,Random Forest,clean,0.47568306515674935
+UCI Hungarian,67,Random Forest,leak_prep_select,0.7079365079365078
+UCI Hungarian,68,Logistic Regression,clean,0.40611828506565356
+UCI Hungarian,68,Logistic Regression,leak_prep_select,0.7015686226212542
+UCI Hungarian,68,Random Forest,clean,0.4051428735639263
+UCI Hungarian,68,Random Forest,leak_prep_select,0.6598038913828387
+UCI Hungarian,69,Logistic Regression,clean,0.5280677122782386
+UCI Hungarian,69,Logistic Regression,leak_prep_select,0.7661260029681081
+UCI Hungarian,69,Random Forest,clean,0.5704677336256283
+UCI Hungarian,69,Random Forest,leak_prep_select,0.7408285250390514
+UCI Hungarian,70,Logistic Regression,clean,0.5198413724729514
+UCI Hungarian,70,Logistic Regression,leak_prep_select,0.7522933049248839
+UCI Hungarian,70,Random Forest,clean,0.5264095948306474
+UCI Hungarian,70,Random Forest,leak_prep_select,0.6858826016720753
+UCI Hungarian,71,Logistic Regression,clean,0.45281036333667907
+UCI Hungarian,71,Logistic Regression,leak_prep_select,0.7080758817600924
+UCI Hungarian,71,Random Forest,clean,0.45305421621211095
+UCI Hungarian,71,Random Forest,leak_prep_select,0.65958364379417
+UCI Hungarian,72,Logistic Regression,clean,0.4326229168334431
+UCI Hungarian,72,Logistic Regression,leak_prep_select,0.7483448588711747
+UCI Hungarian,72,Random Forest,clean,0.3994244415297047
+UCI Hungarian,72,Random Forest,leak_prep_select,0.6586373796900112
+UCI Hungarian,73,Logistic Regression,clean,0.5466286518918098
+UCI Hungarian,73,Logistic Regression,leak_prep_select,0.7524043524043524
+UCI Hungarian,73,Random Forest,clean,0.543535127745654
+UCI Hungarian,73,Random Forest,leak_prep_select,0.6903528271949324
+UCI Hungarian,74,Logistic Regression,clean,0.6062038798880903
+UCI Hungarian,74,Logistic Regression,leak_prep_select,0.8056051266577582
+UCI Hungarian,74,Random Forest,clean,0.5997360313149787
+UCI Hungarian,74,Random Forest,leak_prep_select,0.7454009717167615
+UCI Hungarian,75,Logistic Regression,clean,0.42993006677217205
+UCI Hungarian,75,Logistic Regression,leak_prep_select,0.726740274108695
+UCI Hungarian,75,Random Forest,clean,0.4487042750200645
+UCI Hungarian,75,Random Forest,leak_prep_select,0.6810689705426548
+UCI Hungarian,76,Logistic Regression,clean,0.5129032655348444
+UCI Hungarian,76,Logistic Regression,leak_prep_select,0.7618692513429356
+UCI Hungarian,76,Random Forest,clean,0.531673573778837
+UCI Hungarian,76,Random Forest,leak_prep_select,0.7450858924543134
+UCI Hungarian,77,Logistic Regression,clean,0.5018609176503913
+UCI Hungarian,77,Logistic Regression,leak_prep_select,0.7633229264808213
+UCI Hungarian,77,Random Forest,clean,0.5181643707959497
+UCI Hungarian,77,Random Forest,leak_prep_select,0.6843336843336844
+UCI Hungarian,78,Logistic Regression,clean,0.5085859612175402
+UCI Hungarian,78,Logistic Regression,leak_prep_select,0.7498040761198655
+UCI Hungarian,78,Random Forest,clean,0.4828379302063512
+UCI Hungarian,78,Random Forest,leak_prep_select,0.691567575778102
+UCI Hungarian,79,Logistic Regression,clean,0.504963473384526
+UCI Hungarian,79,Logistic Regression,leak_prep_select,0.7446353393721814
+UCI Hungarian,79,Random Forest,clean,0.5052481736692263
+UCI Hungarian,79,Random Forest,leak_prep_select,0.6939751097645835
+UCI Hungarian,80,Logistic Regression,clean,0.43743162164214794
+UCI Hungarian,80,Logistic Regression,leak_prep_select,0.7382855172328857
+UCI Hungarian,80,Random Forest,clean,0.42849938113096003
+UCI Hungarian,80,Random Forest,leak_prep_select,0.6742300058089531
+UCI Hungarian,81,Logistic Regression,clean,0.49271520324151896
+UCI Hungarian,81,Logistic Regression,leak_prep_select,0.7723811986969883
+UCI Hungarian,81,Random Forest,clean,0.4790064842696421
+UCI Hungarian,81,Random Forest,leak_prep_select,0.6869331395647186
+UCI Hungarian,82,Logistic Regression,clean,0.4809597704334546
+UCI Hungarian,82,Logistic Regression,leak_prep_select,0.7580681843839738
+UCI Hungarian,82,Random Forest,clean,0.46015858647437585
+UCI Hungarian,82,Random Forest,leak_prep_select,0.6636821373663478
+UCI Hungarian,83,Logistic Regression,clean,0.5325757062599167
+UCI Hungarian,83,Logistic Regression,leak_prep_select,0.7472216577479733
+UCI Hungarian,83,Random Forest,clean,0.5009961431014063
+UCI Hungarian,83,Random Forest,leak_prep_select,0.7101547891021575
+UCI Hungarian,84,Logistic Regression,clean,0.5034597139860298
+UCI Hungarian,84,Logistic Regression,leak_prep_select,0.7400370295107136
+UCI Hungarian,84,Random Forest,clean,0.5315027946606894
+UCI Hungarian,84,Random Forest,leak_prep_select,0.7135798135798136
+UCI Hungarian,85,Logistic Regression,clean,0.524101818838661
+UCI Hungarian,85,Logistic Regression,leak_prep_select,0.7579503632135209
+UCI Hungarian,85,Random Forest,clean,0.5405399247504511
+UCI Hungarian,85,Random Forest,leak_prep_select,0.7325490220227063
+UCI Hungarian,86,Logistic Regression,clean,0.4966708335129387
+UCI Hungarian,86,Logistic Regression,leak_prep_select,0.7437765174607278
+UCI Hungarian,86,Random Forest,clean,0.4966903335324388
+UCI Hungarian,86,Random Forest,leak_prep_select,0.7038616196510933
+UCI Hungarian,87,Logistic Regression,clean,0.45883032725137984
+UCI Hungarian,87,Logistic Regression,leak_prep_select,0.7137405347931663
+UCI Hungarian,87,Random Forest,clean,0.4720971142023773
+UCI Hungarian,87,Random Forest,leak_prep_select,0.6910808963440543
+UCI Hungarian,88,Logistic Regression,clean,0.4818828397775767
+UCI Hungarian,88,Logistic Regression,leak_prep_select,0.7415543362911785
+UCI Hungarian,88,Random Forest,clean,0.5140250298145035
+UCI Hungarian,88,Random Forest,leak_prep_select,0.7246533614954666
+UCI Hungarian,89,Logistic Regression,clean,0.39244199770515553
+UCI Hungarian,89,Logistic Regression,leak_prep_select,0.7019434335223809
+UCI Hungarian,89,Random Forest,clean,0.42720191141243774
+UCI Hungarian,89,Random Forest,leak_prep_select,0.675651454598823
+UCI Hungarian,90,Logistic Regression,clean,0.5763587921482659
+UCI Hungarian,90,Logistic Regression,leak_prep_select,0.7724889619626462
+UCI Hungarian,90,Random Forest,clean,0.5461421777211252
+UCI Hungarian,90,Random Forest,leak_prep_select,0.7144353512774567
+UCI Hungarian,91,Logistic Regression,clean,0.523442307652834
+UCI Hungarian,91,Logistic Regression,leak_prep_select,0.7417604207077891
+UCI Hungarian,91,Random Forest,clean,0.5009973746815851
+UCI Hungarian,91,Random Forest,leak_prep_select,0.703559882507251
+UCI Hungarian,92,Logistic Regression,clean,0.5177111492900967
+UCI Hungarian,92,Logistic Regression,leak_prep_select,0.7660280923438818
+UCI Hungarian,92,Random Forest,clean,0.5433596275701539
+UCI Hungarian,92,Random Forest,leak_prep_select,0.7391759497022654
+UCI Hungarian,93,Logistic Regression,clean,0.49534380587012167
+UCI Hungarian,93,Logistic Regression,leak_prep_select,0.7798365693102536
+UCI Hungarian,93,Random Forest,clean,0.4889200889200889
+UCI Hungarian,93,Random Forest,leak_prep_select,0.7086549297075613
+UCI Hungarian,94,Logistic Regression,clean,0.5358915306283727
+UCI Hungarian,94,Logistic Regression,leak_prep_select,0.7566715724610461
+UCI Hungarian,94,Random Forest,clean,0.5095726622042411
+UCI Hungarian,94,Random Forest,leak_prep_select,0.6969536864273707
+UCI Hungarian,95,Logistic Regression,clean,0.5273232220600641
+UCI Hungarian,95,Logistic Regression,leak_prep_select,0.7506739822529295
+UCI Hungarian,95,Random Forest,clean,0.5283864862812231
+UCI Hungarian,95,Random Forest,leak_prep_select,0.7047758626705996
+UCI Hungarian,96,Logistic Regression,clean,0.511648490595859
+UCI Hungarian,96,Logistic Regression,leak_prep_select,0.7562435983488616
+UCI Hungarian,96,Random Forest,clean,0.5287025918604865
+UCI Hungarian,96,Random Forest,leak_prep_select,0.7060825692404639
+UCI Hungarian,97,Logistic Regression,clean,0.4877034929666508
+UCI Hungarian,97,Logistic Regression,leak_prep_select,0.7643931696563276
+UCI Hungarian,97,Random Forest,clean,0.5071267439688493
+UCI Hungarian,97,Random Forest,leak_prep_select,0.7164081374607689
+UCI Hungarian,98,Logistic Regression,clean,0.5186272396798712
+UCI Hungarian,98,Logistic Regression,leak_prep_select,0.7484630905683538
+UCI Hungarian,98,Random Forest,clean,0.5136151188782768
+UCI Hungarian,98,Random Forest,leak_prep_select,0.7149246991352255
+UCI Hungarian,99,Logistic Regression,clean,0.47288737815053605
+UCI Hungarian,99,Logistic Regression,leak_prep_select,0.74883071725177
+UCI Hungarian,99,Random Forest,clean,0.46518692308166004
+UCI Hungarian,99,Random Forest,leak_prep_select,0.6877006192795664
+UCI VA Long Beach,0,Logistic Regression,clean,0.4805224660397075
+UCI VA Long Beach,0,Logistic Regression,leak_prep_select,0.7955081853012888
+UCI VA Long Beach,0,Random Forest,clean,0.482440961337513
+UCI VA Long Beach,0,Random Forest,leak_prep_select,0.7056321839080459
+UCI VA Long Beach,1,Logistic Regression,clean,0.5613026819923371
+UCI VA Long Beach,1,Logistic Regression,leak_prep_select,0.824718216649251
+UCI VA Long Beach,1,Random Forest,clean,0.4668610240334379
+UCI VA Long Beach,1,Random Forest,leak_prep_select,0.7381017067223964
+UCI VA Long Beach,2,Logistic Regression,clean,0.581995123650296
+UCI VA Long Beach,2,Logistic Regression,leak_prep_select,0.8133019853709508
+UCI VA Long Beach,2,Random Forest,clean,0.5861915708812261
+UCI VA Long Beach,2,Random Forest,leak_prep_select,0.7616182514803206
+UCI VA Long Beach,3,Logistic Regression,clean,0.6109905956112853
+UCI VA Long Beach,3,Logistic Regression,leak_prep_select,0.822002786485545
+UCI VA Long Beach,3,Random Forest,clean,0.6210525949146638
+UCI VA Long Beach,3,Random Forest,leak_prep_select,0.7791257401602231
+UCI VA Long Beach,4,Logistic Regression,clean,0.4954002089864159
+UCI VA Long Beach,4,Logistic Regression,leak_prep_select,0.8268610240334379
+UCI VA Long Beach,4,Random Forest,clean,0.45012817833507485
+UCI VA Long Beach,4,Random Forest,leak_prep_select,0.7427210031347964
+UCI VA Long Beach,5,Logistic Regression,clean,0.505246952281435
+UCI VA Long Beach,5,Logistic Regression,leak_prep_select,0.8197220480668755
+UCI VA Long Beach,5,Random Forest,clean,0.4843984674329503
+UCI VA Long Beach,5,Random Forest,leak_prep_select,0.7190330895158481
+UCI VA Long Beach,6,Logistic Regression,clean,0.5444360849878093
+UCI VA Long Beach,6,Logistic Regression,leak_prep_select,0.8531389759665623
+UCI VA Long Beach,6,Random Forest,clean,0.5572288401253919
+UCI VA Long Beach,6,Random Forest,leak_prep_select,0.8150637408568443
+UCI VA Long Beach,7,Logistic Regression,clean,0.5178544061302681
+UCI VA Long Beach,7,Logistic Regression,leak_prep_select,0.7882814350400558
+UCI VA Long Beach,7,Random Forest,clean,0.4686819923371648
+UCI VA Long Beach,7,Random Forest,leak_prep_select,0.7469836293974226
+UCI VA Long Beach,8,Logistic Regression,clean,0.6277443399512366
+UCI VA Long Beach,8,Logistic Regression,leak_prep_select,0.8215158481365376
+UCI VA Long Beach,8,Random Forest,clean,0.6275381400208986
+UCI VA Long Beach,8,Random Forest,leak_prep_select,0.7948122605363983
+UCI VA Long Beach,9,Logistic Regression,clean,0.5048094740508534
+UCI VA Long Beach,9,Logistic Regression,leak_prep_select,0.8183998606757228
+UCI VA Long Beach,9,Random Forest,clean,0.5291347962382446
+UCI VA Long Beach,9,Random Forest,leak_prep_select,0.7952525252525252
+UCI VA Long Beach,10,Logistic Regression,clean,0.5311758969000349
+UCI VA Long Beach,10,Logistic Regression,leak_prep_select,0.8130679205851619
+UCI VA Long Beach,10,Random Forest,clean,0.5230825496342738
+UCI VA Long Beach,10,Random Forest,leak_prep_select,0.7700215952629746
+UCI VA Long Beach,11,Logistic Regression,clean,0.5728937652385928
+UCI VA Long Beach,11,Logistic Regression,leak_prep_select,0.8149968652037618
+UCI VA Long Beach,11,Random Forest,clean,0.533760362243121
+UCI VA Long Beach,11,Random Forest,leak_prep_select,0.7403615464994775
+UCI VA Long Beach,12,Logistic Regression,clean,0.5086687565308254
+UCI VA Long Beach,12,Logistic Regression,leak_prep_select,0.7834225008707766
+UCI VA Long Beach,12,Random Forest,clean,0.5037917102055033
+UCI VA Long Beach,12,Random Forest,leak_prep_select,0.7473207941483804
+UCI VA Long Beach,13,Logistic Regression,clean,0.5570546847788227
+UCI VA Long Beach,13,Logistic Regression,leak_prep_select,0.8489919888540579
+UCI VA Long Beach,13,Random Forest,clean,0.5397067223963776
+UCI VA Long Beach,13,Random Forest,leak_prep_select,0.7514357366771162
+UCI VA Long Beach,14,Logistic Regression,clean,0.5016454197143853
+UCI VA Long Beach,14,Logistic Regression,leak_prep_select,0.8159484500174156
+UCI VA Long Beach,14,Random Forest,clean,0.48444444444444446
+UCI VA Long Beach,14,Random Forest,leak_prep_select,0.7452908394287705
+UCI VA Long Beach,15,Logistic Regression,clean,0.45914454893765233
+UCI VA Long Beach,15,Logistic Regression,leak_prep_select,0.7603141762452107
+UCI VA Long Beach,15,Random Forest,clean,0.4904339951236503
+UCI VA Long Beach,15,Random Forest,leak_prep_select,0.7098077324973876
+UCI VA Long Beach,16,Logistic Regression,clean,0.5617931034482758
+UCI VA Long Beach,16,Logistic Regression,leak_prep_select,0.8360961337513062
+UCI VA Long Beach,16,Random Forest,clean,0.5311090212469523
+UCI VA Long Beach,16,Random Forest,leak_prep_select,0.7709961685823754
+UCI VA Long Beach,17,Logistic Regression,clean,0.4684869383490073
+UCI VA Long Beach,17,Logistic Regression,leak_prep_select,0.7848686868686869
+UCI VA Long Beach,17,Random Forest,clean,0.515201671891327
+UCI VA Long Beach,17,Random Forest,leak_prep_select,0.7525099268547544
+UCI VA Long Beach,18,Logistic Regression,clean,0.511050505050505
+UCI VA Long Beach,18,Logistic Regression,leak_prep_select,0.8073542319749216
+UCI VA Long Beach,18,Random Forest,clean,0.4973793103448276
+UCI VA Long Beach,18,Random Forest,leak_prep_select,0.7477283176593521
+UCI VA Long Beach,19,Logistic Regression,clean,0.5047537443399511
+UCI VA Long Beach,19,Logistic Regression,leak_prep_select,0.7905454545454547
+UCI VA Long Beach,19,Random Forest,clean,0.49295367467781254
+UCI VA Long Beach,19,Random Forest,leak_prep_select,0.7456356670149773
+UCI VA Long Beach,20,Logistic Regression,clean,0.4091062347614071
+UCI VA Long Beach,20,Logistic Regression,leak_prep_select,0.7563183559735285
+UCI VA Long Beach,20,Random Forest,clean,0.4498808777429467
+UCI VA Long Beach,20,Random Forest,leak_prep_select,0.7593423894113551
+UCI VA Long Beach,21,Logistic Regression,clean,0.5836112852664577
+UCI VA Long Beach,21,Logistic Regression,leak_prep_select,0.8072810867293626
+UCI VA Long Beach,21,Random Forest,clean,0.5965447579240682
+UCI VA Long Beach,21,Random Forest,leak_prep_select,0.8091243469174504
+UCI VA Long Beach,22,Logistic Regression,clean,0.43646464646464656
+UCI VA Long Beach,22,Logistic Regression,leak_prep_select,0.7986924416579589
+UCI VA Long Beach,22,Random Forest,clean,0.4918801811215604
+UCI VA Long Beach,22,Random Forest,leak_prep_select,0.7908561476837338
+UCI VA Long Beach,23,Logistic Regression,clean,0.5601595262974574
+UCI VA Long Beach,23,Logistic Regression,leak_prep_select,0.832622082897945
+UCI VA Long Beach,23,Random Forest,clean,0.4978989898989898
+UCI VA Long Beach,23,Random Forest,leak_prep_select,0.744735632183908
+UCI VA Long Beach,24,Logistic Regression,clean,0.4218996865203762
+UCI VA Long Beach,24,Logistic Regression,leak_prep_select,0.7826144200626959
+UCI VA Long Beach,24,Random Forest,clean,0.4509481017067224
+UCI VA Long Beach,24,Random Forest,leak_prep_select,0.722649947753396
+UCI VA Long Beach,25,Logistic Regression,clean,0.47497248345524207
+UCI VA Long Beach,25,Logistic Regression,leak_prep_select,0.8189334726576105
+UCI VA Long Beach,25,Random Forest,clean,0.45494183211424594
+UCI VA Long Beach,25,Random Forest,leak_prep_select,0.7419261581330546
+UCI VA Long Beach,26,Logistic Regression,clean,0.446249390456287
+UCI VA Long Beach,26,Logistic Regression,leak_prep_select,0.7523998606757227
+UCI VA Long Beach,26,Random Forest,clean,0.4689752699407871
+UCI VA Long Beach,26,Random Forest,leak_prep_select,0.7160013932427726
+UCI VA Long Beach,27,Logistic Regression,clean,0.4780543364681296
+UCI VA Long Beach,27,Logistic Regression,leak_prep_select,0.8242466039707419
+UCI VA Long Beach,27,Random Forest,clean,0.45553744339951235
+UCI VA Long Beach,27,Random Forest,leak_prep_select,0.7551076280041797
+UCI VA Long Beach,28,Logistic Regression,clean,0.4786799024730059
+UCI VA Long Beach,28,Logistic Regression,leak_prep_select,0.7873946360153258
+UCI VA Long Beach,28,Random Forest,clean,0.47857331940090553
+UCI VA Long Beach,28,Random Forest,leak_prep_select,0.7362089864158831
+UCI VA Long Beach,29,Logistic Regression,clean,0.5675876001393243
+UCI VA Long Beach,29,Logistic Regression,leak_prep_select,0.8331201671891326
+UCI VA Long Beach,29,Random Forest,clean,0.5292044583768721
+UCI VA Long Beach,29,Random Forest,leak_prep_select,0.7891933124346919
+UCI VA Long Beach,30,Logistic Regression,clean,0.40896482061999306
+UCI VA Long Beach,30,Logistic Regression,leak_prep_select,0.7944165795889934
+UCI VA Long Beach,30,Random Forest,clean,0.40526158133054674
+UCI VA Long Beach,30,Random Forest,leak_prep_select,0.6916753744339952
+UCI VA Long Beach,31,Logistic Regression,clean,0.554193660745385
+UCI VA Long Beach,31,Logistic Regression,leak_prep_select,0.8142236154649949
+UCI VA Long Beach,31,Random Forest,clean,0.5979895506792059
+UCI VA Long Beach,31,Random Forest,leak_prep_select,0.8070010449320792
+UCI VA Long Beach,32,Logistic Regression,clean,0.5469515848136539
+UCI VA Long Beach,32,Logistic Regression,leak_prep_select,0.8297763845350055
+UCI VA Long Beach,32,Random Forest,clean,0.48237826541274825
+UCI VA Long Beach,32,Random Forest,leak_prep_select,0.7107795193312435
+UCI VA Long Beach,33,Logistic Regression,clean,0.552
+UCI VA Long Beach,33,Logistic Regression,leak_prep_select,0.8239700452803902
+UCI VA Long Beach,33,Random Forest,clean,0.5157318007662836
+UCI VA Long Beach,33,Random Forest,leak_prep_select,0.753549285963079
+UCI VA Long Beach,34,Logistic Regression,clean,0.41229676071055377
+UCI VA Long Beach,34,Logistic Regression,leak_prep_select,0.7796036224312087
+UCI VA Long Beach,34,Random Forest,clean,0.4355262974573319
+UCI VA Long Beach,34,Random Forest,leak_prep_select,0.7171703239289448
+UCI VA Long Beach,35,Logistic Regression,clean,0.507778474399164
+UCI VA Long Beach,35,Logistic Regression,leak_prep_select,0.8014120515499826
+UCI VA Long Beach,35,Random Forest,clean,0.5051090212469522
+UCI VA Long Beach,35,Random Forest,leak_prep_select,0.7554050853361198
+UCI VA Long Beach,36,Logistic Regression,clean,0.48068547544409607
+UCI VA Long Beach,36,Logistic Regression,leak_prep_select,0.7876161616161615
+UCI VA Long Beach,36,Random Forest,clean,0.5129042145593868
+UCI VA Long Beach,36,Random Forest,leak_prep_select,0.7590525949146639
+UCI VA Long Beach,37,Logistic Regression,clean,0.44929153605015676
+UCI VA Long Beach,37,Logistic Regression,leak_prep_select,0.8146715430163705
+UCI VA Long Beach,37,Random Forest,clean,0.44429606408916755
+UCI VA Long Beach,37,Random Forest,leak_prep_select,0.7379937304075235
+UCI VA Long Beach,38,Logistic Regression,clean,0.5972253570184605
+UCI VA Long Beach,38,Logistic Regression,leak_prep_select,0.8243817485196795
+UCI VA Long Beach,38,Random Forest,clean,0.5394726576105886
+UCI VA Long Beach,38,Random Forest,leak_prep_select,0.7317213514454894
+UCI VA Long Beach,39,Logistic Regression,clean,0.6437875304771856
+UCI VA Long Beach,39,Logistic Regression,leak_prep_select,0.8504026471612678
+UCI VA Long Beach,39,Random Forest,clean,0.5949265064437477
+UCI VA Long Beach,39,Random Forest,leak_prep_select,0.7550999651689309
+UCI VA Long Beach,40,Logistic Regression,clean,0.43229745733194014
+UCI VA Long Beach,40,Logistic Regression,leak_prep_select,0.7930923023336816
+UCI VA Long Beach,40,Random Forest,clean,0.44239219784047373
+UCI VA Long Beach,40,Random Forest,leak_prep_select,0.7335214211076281
+UCI VA Long Beach,41,Logistic Regression,clean,0.5500564263322884
+UCI VA Long Beach,41,Logistic Regression,leak_prep_select,0.7989508881922674
+UCI VA Long Beach,41,Random Forest,clean,0.5476461163357714
+UCI VA Long Beach,41,Random Forest,leak_prep_select,0.775050505050505
+UCI VA Long Beach,42,Logistic Regression,clean,0.5275820271682341
+UCI VA Long Beach,42,Logistic Regression,leak_prep_select,0.8056565656565658
+UCI VA Long Beach,42,Random Forest,clean,0.4813932427725531
+UCI VA Long Beach,42,Random Forest,leak_prep_select,0.7245015673981191
+UCI VA Long Beach,43,Logistic Regression,clean,0.5165879484500174
+UCI VA Long Beach,43,Logistic Regression,leak_prep_select,0.7903908045977012
+UCI VA Long Beach,43,Random Forest,clean,0.506093347265761
+UCI VA Long Beach,43,Random Forest,leak_prep_select,0.7381832114245906
+UCI VA Long Beach,44,Logistic Regression,clean,0.5353396029258097
+UCI VA Long Beach,44,Logistic Regression,leak_prep_select,0.8222041100661791
+UCI VA Long Beach,44,Random Forest,clean,0.563705329153605
+UCI VA Long Beach,44,Random Forest,leak_prep_select,0.79190456287008
+UCI VA Long Beach,45,Logistic Regression,clean,0.47104423545802854
+UCI VA Long Beach,45,Logistic Regression,leak_prep_select,0.7691417624521075
+UCI VA Long Beach,45,Random Forest,clean,0.5137136886102402
+UCI VA Long Beach,45,Random Forest,leak_prep_select,0.7572525252525252
+UCI VA Long Beach,46,Logistic Regression,clean,0.4701490769766632
+UCI VA Long Beach,46,Logistic Regression,leak_prep_select,0.8214371299198885
+UCI VA Long Beach,46,Random Forest,clean,0.4028972483455242
+UCI VA Long Beach,46,Random Forest,leak_prep_select,0.7137756879136189
+UCI VA Long Beach,47,Logistic Regression,clean,0.4939930337861372
+UCI VA Long Beach,47,Logistic Regression,leak_prep_select,0.7805099268547544
+UCI VA Long Beach,47,Random Forest,clean,0.49344130964820626
+UCI VA Long Beach,47,Random Forest,leak_prep_select,0.7286102403343782
+UCI VA Long Beach,48,Logistic Regression,clean,0.4763545802856147
+UCI VA Long Beach,48,Logistic Regression,leak_prep_select,0.7743086032741205
+UCI VA Long Beach,48,Random Forest,clean,0.4361602229188436
+UCI VA Long Beach,48,Random Forest,leak_prep_select,0.6777331940090561
+UCI VA Long Beach,49,Logistic Regression,clean,0.4220599094392198
+UCI VA Long Beach,49,Logistic Regression,leak_prep_select,0.7850853361198188
+UCI VA Long Beach,49,Random Forest,clean,0.4249125740160223
+UCI VA Long Beach,49,Random Forest,leak_prep_select,0.7606931382793449
+UCI VA Long Beach,50,Logistic Regression,clean,0.6096196447230929
+UCI VA Long Beach,50,Logistic Regression,leak_prep_select,0.8544339951236503
+UCI VA Long Beach,50,Random Forest,clean,0.5769892023685127
+UCI VA Long Beach,50,Random Forest,leak_prep_select,0.7754545454545456
+UCI VA Long Beach,51,Logistic Regression,clean,0.4957248345524208
+UCI VA Long Beach,51,Logistic Regression,leak_prep_select,0.8035527690700105
+UCI VA Long Beach,51,Random Forest,clean,0.4669926854754441
+UCI VA Long Beach,51,Random Forest,leak_prep_select,0.7639979101358413
+UCI VA Long Beach,52,Logistic Regression,clean,0.5218140020898642
+UCI VA Long Beach,52,Logistic Regression,leak_prep_select,0.8184465343086035
+UCI VA Long Beach,52,Random Forest,clean,0.503145942180425
+UCI VA Long Beach,52,Random Forest,leak_prep_select,0.741838383838384
+UCI VA Long Beach,53,Logistic Regression,clean,0.5039366074538488
+UCI VA Long Beach,53,Logistic Regression,leak_prep_select,0.802216649251132
+UCI VA Long Beach,53,Random Forest,clean,0.5761922675026123
+UCI VA Long Beach,53,Random Forest,leak_prep_select,0.7685092302333681
+UCI VA Long Beach,54,Logistic Regression,clean,0.4622626262626263
+UCI VA Long Beach,54,Logistic Regression,leak_prep_select,0.7920369209334727
+UCI VA Long Beach,54,Random Forest,clean,0.494413096482062
+UCI VA Long Beach,54,Random Forest,leak_prep_select,0.7611431556948798
+UCI VA Long Beach,55,Logistic Regression,clean,0.5049557645419714
+UCI VA Long Beach,55,Logistic Regression,leak_prep_select,0.8034294670846395
+UCI VA Long Beach,55,Random Forest,clean,0.49792337164750966
+UCI VA Long Beach,55,Random Forest,leak_prep_select,0.7193667711598746
+UCI VA Long Beach,56,Logistic Regression,clean,0.5575604319052595
+UCI VA Long Beach,56,Logistic Regression,leak_prep_select,0.8021037965865551
+UCI VA Long Beach,56,Random Forest,clean,0.5596328805294323
+UCI VA Long Beach,56,Random Forest,leak_prep_select,0.7772274468826195
+UCI VA Long Beach,57,Logistic Regression,clean,0.6061720654824104
+UCI VA Long Beach,57,Logistic Regression,leak_prep_select,0.8404952978056426
+UCI VA Long Beach,57,Random Forest,clean,0.6074538488331592
+UCI VA Long Beach,57,Random Forest,leak_prep_select,0.7792922326715429
+UCI VA Long Beach,58,Logistic Regression,clean,0.4729968652037618
+UCI VA Long Beach,58,Logistic Regression,leak_prep_select,0.7970240334378265
+UCI VA Long Beach,58,Random Forest,clean,0.47895228143504
+UCI VA Long Beach,58,Random Forest,leak_prep_select,0.7415437129919888
+UCI VA Long Beach,59,Logistic Regression,clean,0.45956461163357704
+UCI VA Long Beach,59,Logistic Regression,leak_prep_select,0.7986924416579589
+UCI VA Long Beach,59,Random Forest,clean,0.40343643329850226
+UCI VA Long Beach,59,Random Forest,leak_prep_select,0.7003887147335423
+UCI VA Long Beach,60,Logistic Regression,clean,0.4734517589690003
+UCI VA Long Beach,60,Logistic Regression,leak_prep_select,0.8109954719609893
+UCI VA Long Beach,60,Random Forest,clean,0.48706931382793456
+UCI VA Long Beach,60,Random Forest,leak_prep_select,0.727098571926158
+UCI VA Long Beach,61,Logistic Regression,clean,0.46240404040404043
+UCI VA Long Beach,61,Logistic Regression,leak_prep_select,0.7780745384883316
+UCI VA Long Beach,61,Random Forest,clean,0.4406137234413096
+UCI VA Long Beach,61,Random Forest,leak_prep_select,0.7086757227446883
+UCI VA Long Beach,62,Logistic Regression,clean,0.6247753396029257
+UCI VA Long Beach,62,Logistic Regression,leak_prep_select,0.8351152908394288
+UCI VA Long Beach,62,Random Forest,clean,0.5706562173458726
+UCI VA Long Beach,62,Random Forest,leak_prep_select,0.729337513061651
+UCI VA Long Beach,63,Logistic Regression,clean,0.48229258098223615
+UCI VA Long Beach,63,Logistic Regression,leak_prep_select,0.8130442354580285
+UCI VA Long Beach,63,Random Forest,clean,0.456015325670498
+UCI VA Long Beach,63,Random Forest,leak_prep_select,0.720299547196099
+UCI VA Long Beach,64,Logistic Regression,clean,0.4398899338209683
+UCI VA Long Beach,64,Logistic Regression,leak_prep_select,0.8119881574364332
+UCI VA Long Beach,64,Random Forest,clean,0.42993451758969
+UCI VA Long Beach,64,Random Forest,leak_prep_select,0.7262396377568794
+UCI VA Long Beach,65,Logistic Regression,clean,0.5223510971786834
+UCI VA Long Beach,65,Logistic Regression,leak_prep_select,0.8053507488679902
+UCI VA Long Beach,65,Random Forest,clean,0.5497694183211425
+UCI VA Long Beach,65,Random Forest,leak_prep_select,0.7528554510623476
+UCI VA Long Beach,66,Logistic Regression,clean,0.5921323580633925
+UCI VA Long Beach,66,Logistic Regression,leak_prep_select,0.8312476489028213
+UCI VA Long Beach,66,Random Forest,clean,0.5678167885754092
+UCI VA Long Beach,66,Random Forest,leak_prep_select,0.7902445141065829
+UCI VA Long Beach,67,Logistic Regression,clean,0.4542995471960989
+UCI VA Long Beach,67,Logistic Regression,leak_prep_select,0.7716913967258794
+UCI VA Long Beach,67,Random Forest,clean,0.4601727621037965
+UCI VA Long Beach,67,Random Forest,leak_prep_select,0.7271062347614071
+UCI VA Long Beach,68,Logistic Regression,clean,0.5266952281435041
+UCI VA Long Beach,68,Logistic Regression,leak_prep_select,0.7887001044932078
+UCI VA Long Beach,68,Random Forest,clean,0.5515576454197144
+UCI VA Long Beach,68,Random Forest,leak_prep_select,0.7496913967258795
+UCI VA Long Beach,69,Logistic Regression,clean,0.49246394984326014
+UCI VA Long Beach,69,Logistic Regression,leak_prep_select,0.7733772204806688
+UCI VA Long Beach,69,Random Forest,clean,0.48424939045628695
+UCI VA Long Beach,69,Random Forest,leak_prep_select,0.7735346569139672
+UCI VA Long Beach,70,Logistic Regression,clean,0.48268129571577845
+UCI VA Long Beach,70,Logistic Regression,leak_prep_select,0.7948073841866946
+UCI VA Long Beach,70,Random Forest,clean,0.4901372344130965
+UCI VA Long Beach,70,Random Forest,leak_prep_select,0.7198955067920585
+UCI VA Long Beach,71,Logistic Regression,clean,0.5125078369905957
+UCI VA Long Beach,71,Logistic Regression,leak_prep_select,0.8038300243817486
+UCI VA Long Beach,71,Random Forest,clean,0.5367864855451062
+UCI VA Long Beach,71,Random Forest,leak_prep_select,0.7665816788575408
+UCI VA Long Beach,72,Logistic Regression,clean,0.48610797631487296
+UCI VA Long Beach,72,Logistic Regression,leak_prep_select,0.8071431556948798
+UCI VA Long Beach,72,Random Forest,clean,0.45930059212817836
+UCI VA Long Beach,72,Random Forest,leak_prep_select,0.7265503308951584
+UCI VA Long Beach,73,Logistic Regression,clean,0.470040404040404
+UCI VA Long Beach,73,Logistic Regression,leak_prep_select,0.780667363288053
+UCI VA Long Beach,73,Random Forest,clean,0.46554371299198893
+UCI VA Long Beach,73,Random Forest,leak_prep_select,0.7411988854057819
+UCI VA Long Beach,74,Logistic Regression,clean,0.4488979449669105
+UCI VA Long Beach,74,Logistic Regression,leak_prep_select,0.786715430163706
+UCI VA Long Beach,74,Random Forest,clean,0.4436175548589341
+UCI VA Long Beach,74,Random Forest,leak_prep_select,0.7509230233368165
+UCI VA Long Beach,75,Logistic Regression,clean,0.5687662835249043
+UCI VA Long Beach,75,Logistic Regression,leak_prep_select,0.8360654824103099
+UCI VA Long Beach,75,Random Forest,clean,0.5002257053291537
+UCI VA Long Beach,75,Random Forest,leak_prep_select,0.7456307906652734
+UCI VA Long Beach,76,Logistic Regression,clean,0.467402995471961
+UCI VA Long Beach,76,Logistic Regression,leak_prep_select,0.8234761407175201
+UCI VA Long Beach,76,Random Forest,clean,0.4533744339951237
+UCI VA Long Beach,76,Random Forest,leak_prep_select,0.7335597352838732
+UCI VA Long Beach,77,Logistic Regression,clean,0.5027244862417276
+UCI VA Long Beach,77,Logistic Regression,leak_prep_select,0.8188317659352141
+UCI VA Long Beach,77,Random Forest,clean,0.4783002438174851
+UCI VA Long Beach,77,Random Forest,leak_prep_select,0.7275311738070358
+UCI VA Long Beach,78,Logistic Regression,clean,0.6375680947405086
+UCI VA Long Beach,78,Logistic Regression,leak_prep_select,0.8563336816440265
+UCI VA Long Beach,78,Random Forest,clean,0.5652664576802507
+UCI VA Long Beach,78,Random Forest,leak_prep_select,0.7208686868686869
+UCI VA Long Beach,79,Logistic Regression,clean,0.45400487634970393
+UCI VA Long Beach,79,Logistic Regression,leak_prep_select,0.7777861372344131
+UCI VA Long Beach,79,Random Forest,clean,0.5038153953326366
+UCI VA Long Beach,79,Random Forest,leak_prep_select,0.7453187042842214
+UCI VA Long Beach,80,Logistic Regression,clean,0.500740508533612
+UCI VA Long Beach,80,Logistic Regression,leak_prep_select,0.8009787530477186
+UCI VA Long Beach,80,Random Forest,clean,0.46518843608498783
+UCI VA Long Beach,80,Random Forest,leak_prep_select,0.7681999303378614
+UCI VA Long Beach,81,Logistic Regression,clean,0.4377624521072797
+UCI VA Long Beach,81,Logistic Regression,leak_prep_select,0.7669390456287009
+UCI VA Long Beach,81,Random Forest,clean,0.4684904214559387
+UCI VA Long Beach,81,Random Forest,leak_prep_select,0.7916182514803204
+UCI VA Long Beach,82,Logistic Regression,clean,0.5124144897248345
+UCI VA Long Beach,82,Logistic Regression,leak_prep_select,0.7916468129571578
+UCI VA Long Beach,82,Random Forest,clean,0.5166011842563567
+UCI VA Long Beach,82,Random Forest,leak_prep_select,0.7443859282479971
+UCI VA Long Beach,83,Logistic Regression,clean,0.5889864158829676
+UCI VA Long Beach,83,Logistic Regression,leak_prep_select,0.8485377917102056
+UCI VA Long Beach,83,Random Forest,clean,0.5121727621037966
+UCI VA Long Beach,83,Random Forest,leak_prep_select,0.768438174851968
+UCI VA Long Beach,84,Logistic Regression,clean,0.570702890978753
+UCI VA Long Beach,84,Logistic Regression,leak_prep_select,0.8124409613375131
+UCI VA Long Beach,84,Random Forest,clean,0.5650344827586207
+UCI VA Long Beach,84,Random Forest,leak_prep_select,0.7369355625217696
+UCI VA Long Beach,85,Logistic Regression,clean,0.5261790316962731
+UCI VA Long Beach,85,Logistic Regression,leak_prep_select,0.8108700801114594
+UCI VA Long Beach,85,Random Forest,clean,0.48860954371299203
+UCI VA Long Beach,85,Random Forest,leak_prep_select,0.7346151166840823
+UCI VA Long Beach,86,Logistic Regression,clean,0.5471138975966562
+UCI VA Long Beach,86,Logistic Regression,leak_prep_select,0.8407997213514454
+UCI VA Long Beach,86,Random Forest,clean,0.5280118425635668
+UCI VA Long Beach,86,Random Forest,leak_prep_select,0.7971598746081505
+UCI VA Long Beach,87,Logistic Regression,clean,0.4659637756879136
+UCI VA Long Beach,87,Logistic Regression,leak_prep_select,0.7919679554162311
+UCI VA Long Beach,87,Random Forest,clean,0.4209056078021595
+UCI VA Long Beach,87,Random Forest,leak_prep_select,0.7193584117032393
+UCI VA Long Beach,88,Logistic Regression,clean,0.4867600139324278
+UCI VA Long Beach,88,Logistic Regression,leak_prep_select,0.8358230581678856
+UCI VA Long Beach,88,Random Forest,clean,0.46696760710553814
+UCI VA Long Beach,88,Random Forest,leak_prep_select,0.7678564959944271
+UCI VA Long Beach,89,Logistic Regression,clean,0.4968526645768025
+UCI VA Long Beach,89,Logistic Regression,leak_prep_select,0.7835249042145592
+UCI VA Long Beach,89,Random Forest,clean,0.49725949146638804
+UCI VA Long Beach,89,Random Forest,leak_prep_select,0.7450212469522816
+UCI VA Long Beach,90,Logistic Regression,clean,0.5860773249738767
+UCI VA Long Beach,90,Logistic Regression,leak_prep_select,0.8548422152560085
+UCI VA Long Beach,90,Random Forest,clean,0.5232908394287704
+UCI VA Long Beach,90,Random Forest,leak_prep_select,0.7782375478927203
+UCI VA Long Beach,91,Logistic Regression,clean,0.6009703935910833
+UCI VA Long Beach,91,Logistic Regression,leak_prep_select,0.8819240682688959
+UCI VA Long Beach,91,Random Forest,clean,0.6406429815395334
+UCI VA Long Beach,91,Random Forest,leak_prep_select,0.8183155694879835
+UCI VA Long Beach,92,Logistic Regression,clean,0.5995256008359457
+UCI VA Long Beach,92,Logistic Regression,leak_prep_select,0.8184771856495996
+UCI VA Long Beach,92,Random Forest,clean,0.5391640543364681
+UCI VA Long Beach,92,Random Forest,leak_prep_select,0.7268450017415534
+UCI VA Long Beach,93,Logistic Regression,clean,0.6114670846394984
+UCI VA Long Beach,93,Logistic Regression,leak_prep_select,0.8636489028213165
+UCI VA Long Beach,93,Random Forest,clean,0.5705997910135842
+UCI VA Long Beach,93,Random Forest,leak_prep_select,0.7966924416579588
+UCI VA Long Beach,94,Logistic Regression,clean,0.5828617206548241
+UCI VA Long Beach,94,Logistic Regression,leak_prep_select,0.8612267502612329
+UCI VA Long Beach,94,Random Forest,clean,0.5109801462904913
+UCI VA Long Beach,94,Random Forest,leak_prep_select,0.7827941483803552
+UCI VA Long Beach,95,Logistic Regression,clean,0.5363155694879833
+UCI VA Long Beach,95,Logistic Regression,leak_prep_select,0.8270895158481364
+UCI VA Long Beach,95,Random Forest,clean,0.5544312086381052
+UCI VA Long Beach,95,Random Forest,leak_prep_select,0.786564263322884
+UCI VA Long Beach,96,Logistic Regression,clean,0.505448275862069
+UCI VA Long Beach,96,Logistic Regression,leak_prep_select,0.7882103796586555
+UCI VA Long Beach,96,Random Forest,clean,0.5069125740160223
+UCI VA Long Beach,96,Random Forest,leak_prep_select,0.7467363288052943
+UCI VA Long Beach,97,Logistic Regression,clean,0.4684883315917798
+UCI VA Long Beach,97,Logistic Regression,leak_prep_select,0.7918836642284919
+UCI VA Long Beach,97,Random Forest,clean,0.4606610936955765
+UCI VA Long Beach,97,Random Forest,leak_prep_select,0.739256704980843
+UCI VA Long Beach,98,Logistic Regression,clean,0.6286994078718215
+UCI VA Long Beach,98,Logistic Regression,leak_prep_select,0.827959595959596
+UCI VA Long Beach,98,Random Forest,clean,0.5867969348659003
+UCI VA Long Beach,98,Random Forest,leak_prep_select,0.7449620341344477
+UCI VA Long Beach,99,Logistic Regression,clean,0.5228909787530478
+UCI VA Long Beach,99,Logistic Regression,leak_prep_select,0.838198537095089
+UCI VA Long Beach,99,Random Forest,clean,0.4757011494252873
+UCI VA Long Beach,99,Random Forest,leak_prep_select,0.7446840822013236
+UCI Statlog,0,Logistic Regression,clean,0.5576851851851852
+UCI Statlog,0,Logistic Regression,leak_prep_select,0.7963888888888889
+UCI Statlog,0,Random Forest,clean,0.5420370370370371
+UCI Statlog,0,Random Forest,leak_prep_select,0.7400925925925925
+UCI Statlog,1,Logistic Regression,clean,0.5213888888888889
+UCI Statlog,1,Logistic Regression,leak_prep_select,0.7107407407407409
+UCI Statlog,1,Random Forest,clean,0.5058333333333334
+UCI Statlog,1,Random Forest,leak_prep_select,0.6740740740740739
+UCI Statlog,2,Logistic Regression,clean,0.46398148148148144
+UCI Statlog,2,Logistic Regression,leak_prep_select,0.7389814814814816
+UCI Statlog,2,Random Forest,clean,0.45370370370370366
+UCI Statlog,2,Random Forest,leak_prep_select,0.6633333333333334
+UCI Statlog,3,Logistic Regression,clean,0.47620370370370363
+UCI Statlog,3,Logistic Regression,leak_prep_select,0.7388888888888889
+UCI Statlog,3,Random Forest,clean,0.48555555555555546
+UCI Statlog,3,Random Forest,leak_prep_select,0.6991666666666668
+UCI Statlog,4,Logistic Regression,clean,0.5503703703703704
+UCI Statlog,4,Logistic Regression,leak_prep_select,0.7704629629629629
+UCI Statlog,4,Random Forest,clean,0.5719444444444445
+UCI Statlog,4,Random Forest,leak_prep_select,0.7418518518518518
+UCI Statlog,5,Logistic Regression,clean,0.537037037037037
+UCI Statlog,5,Logistic Regression,leak_prep_select,0.7584259259259258
+UCI Statlog,5,Random Forest,clean,0.5061111111111111
+UCI Statlog,5,Random Forest,leak_prep_select,0.715
+UCI Statlog,6,Logistic Regression,clean,0.5292592592592592
+UCI Statlog,6,Logistic Regression,leak_prep_select,0.7611111111111112
+UCI Statlog,6,Random Forest,clean,0.512962962962963
+UCI Statlog,6,Random Forest,leak_prep_select,0.6989814814814816
+UCI Statlog,7,Logistic Regression,clean,0.4606481481481482
+UCI Statlog,7,Logistic Regression,leak_prep_select,0.7139814814814816
+UCI Statlog,7,Random Forest,clean,0.46249999999999997
+UCI Statlog,7,Random Forest,leak_prep_select,0.674537037037037
+UCI Statlog,8,Logistic Regression,clean,0.5421296296296296
+UCI Statlog,8,Logistic Regression,leak_prep_select,0.7475925925925926
+UCI Statlog,8,Random Forest,clean,0.5358333333333333
+UCI Statlog,8,Random Forest,leak_prep_select,0.7185185185185186
+UCI Statlog,9,Logistic Regression,clean,0.4936111111111111
+UCI Statlog,9,Logistic Regression,leak_prep_select,0.753148148148148
+UCI Statlog,9,Random Forest,clean,0.5037962962962962
+UCI Statlog,9,Random Forest,leak_prep_select,0.7108333333333335
+UCI Statlog,10,Logistic Regression,clean,0.4861111111111111
+UCI Statlog,10,Logistic Regression,leak_prep_select,0.7317592592592593
+UCI Statlog,10,Random Forest,clean,0.46175925925925926
+UCI Statlog,10,Random Forest,leak_prep_select,0.6696296296296296
+UCI Statlog,11,Logistic Regression,clean,0.5136111111111111
+UCI Statlog,11,Logistic Regression,leak_prep_select,0.7510185185185185
+UCI Statlog,11,Random Forest,clean,0.49138888888888893
+UCI Statlog,11,Random Forest,leak_prep_select,0.6993518518518518
+UCI Statlog,12,Logistic Regression,clean,0.5232407407407407
+UCI Statlog,12,Logistic Regression,leak_prep_select,0.7657407407407408
+UCI Statlog,12,Random Forest,clean,0.5259259259259259
+UCI Statlog,12,Random Forest,leak_prep_select,0.7224999999999999
+UCI Statlog,13,Logistic Regression,clean,0.5015740740740741
+UCI Statlog,13,Logistic Regression,leak_prep_select,0.7324074074074075
+UCI Statlog,13,Random Forest,clean,0.5456481481481482
+UCI Statlog,13,Random Forest,leak_prep_select,0.7234259259259261
+UCI Statlog,14,Logistic Regression,clean,0.5549999999999999
+UCI Statlog,14,Logistic Regression,leak_prep_select,0.777037037037037
+UCI Statlog,14,Random Forest,clean,0.5598148148148148
+UCI Statlog,14,Random Forest,leak_prep_select,0.7318518518518519
+UCI Statlog,15,Logistic Regression,clean,0.4432407407407408
+UCI Statlog,15,Logistic Regression,leak_prep_select,0.7013888888888888
+UCI Statlog,15,Random Forest,clean,0.4530555555555555
+UCI Statlog,15,Random Forest,leak_prep_select,0.6575000000000001
+UCI Statlog,16,Logistic Regression,clean,0.4097222222222222
+UCI Statlog,16,Logistic Regression,leak_prep_select,0.7035185185185184
+UCI Statlog,16,Random Forest,clean,0.44351851851851853
+UCI Statlog,16,Random Forest,leak_prep_select,0.6948148148148149
+UCI Statlog,17,Logistic Regression,clean,0.47648148148148145
+UCI Statlog,17,Logistic Regression,leak_prep_select,0.7588888888888888
+UCI Statlog,17,Random Forest,clean,0.5023148148148148
+UCI Statlog,17,Random Forest,leak_prep_select,0.7406481481481481
+UCI Statlog,18,Logistic Regression,clean,0.5116666666666666
+UCI Statlog,18,Logistic Regression,leak_prep_select,0.7464814814814815
+UCI Statlog,18,Random Forest,clean,0.515462962962963
+UCI Statlog,18,Random Forest,leak_prep_select,0.6962037037037035
+UCI Statlog,19,Logistic Regression,clean,0.49824074074074076
+UCI Statlog,19,Logistic Regression,leak_prep_select,0.7664814814814815
+UCI Statlog,19,Random Forest,clean,0.4710185185185185
+UCI Statlog,19,Random Forest,leak_prep_select,0.7022222222222222
+UCI Statlog,20,Logistic Regression,clean,0.48620370370370375
+UCI Statlog,20,Logistic Regression,leak_prep_select,0.7266666666666667
+UCI Statlog,20,Random Forest,clean,0.5009259259259259
+UCI Statlog,20,Random Forest,leak_prep_select,0.6898148148148148
+UCI Statlog,21,Logistic Regression,clean,0.5222222222222223
+UCI Statlog,21,Logistic Regression,leak_prep_select,0.7497222222222223
+UCI Statlog,21,Random Forest,clean,0.478425925925926
+UCI Statlog,21,Random Forest,leak_prep_select,0.6849074074074075
+UCI Statlog,22,Logistic Regression,clean,0.5363888888888889
+UCI Statlog,22,Logistic Regression,leak_prep_select,0.7818518518518517
+UCI Statlog,22,Random Forest,clean,0.5770370370370371
+UCI Statlog,22,Random Forest,leak_prep_select,0.7685185185185186
+UCI Statlog,23,Logistic Regression,clean,0.5035185185185187
+UCI Statlog,23,Logistic Regression,leak_prep_select,0.755
+UCI Statlog,23,Random Forest,clean,0.5075925925925926
+UCI Statlog,23,Random Forest,leak_prep_select,0.7046296296296295
+UCI Statlog,24,Logistic Regression,clean,0.46944444444444444
+UCI Statlog,24,Logistic Regression,leak_prep_select,0.7246296296296296
+UCI Statlog,24,Random Forest,clean,0.477037037037037
+UCI Statlog,24,Random Forest,leak_prep_select,0.6953703703703703
+UCI Statlog,25,Logistic Regression,clean,0.5
+UCI Statlog,25,Logistic Regression,leak_prep_select,0.7632407407407407
+UCI Statlog,25,Random Forest,clean,0.5137962962962963
+UCI Statlog,25,Random Forest,leak_prep_select,0.7253703703703702
+UCI Statlog,26,Logistic Regression,clean,0.5236111111111111
+UCI Statlog,26,Logistic Regression,leak_prep_select,0.7669444444444444
+UCI Statlog,26,Random Forest,clean,0.5151851851851852
+UCI Statlog,26,Random Forest,leak_prep_select,0.7346296296296296
+UCI Statlog,27,Logistic Regression,clean,0.42703703703703705
+UCI Statlog,27,Logistic Regression,leak_prep_select,0.7092592592592594
+UCI Statlog,27,Random Forest,clean,0.4376851851851852
+UCI Statlog,27,Random Forest,leak_prep_select,0.6712037037037037
+UCI Statlog,28,Logistic Regression,clean,0.44185185185185183
+UCI Statlog,28,Logistic Regression,leak_prep_select,0.7192592592592593
+UCI Statlog,28,Random Forest,clean,0.4294444444444446
+UCI Statlog,28,Random Forest,leak_prep_select,0.6563888888888889
+UCI Statlog,29,Logistic Regression,clean,0.4698148148148148
+UCI Statlog,29,Logistic Regression,leak_prep_select,0.7517592592592593
+UCI Statlog,29,Random Forest,clean,0.4759259259259259
+UCI Statlog,29,Random Forest,leak_prep_select,0.7333333333333332
+UCI Statlog,30,Logistic Regression,clean,0.46888888888888886
+UCI Statlog,30,Logistic Regression,leak_prep_select,0.7233333333333332
+UCI Statlog,30,Random Forest,clean,0.4593518518518519
+UCI Statlog,30,Random Forest,leak_prep_select,0.6707407407407406
+UCI Statlog,31,Logistic Regression,clean,0.4619444444444445
+UCI Statlog,31,Logistic Regression,leak_prep_select,0.7433333333333335
+UCI Statlog,31,Random Forest,clean,0.44962962962962966
+UCI Statlog,31,Random Forest,leak_prep_select,0.6773148148148148
+UCI Statlog,32,Logistic Regression,clean,0.47740740740740734
+UCI Statlog,32,Logistic Regression,leak_prep_select,0.7450925925925926
+UCI Statlog,32,Random Forest,clean,0.4834259259259259
+UCI Statlog,32,Random Forest,leak_prep_select,0.7453703703703705
+UCI Statlog,33,Logistic Regression,clean,0.5105555555555555
+UCI Statlog,33,Logistic Regression,leak_prep_select,0.7150925925925925
+UCI Statlog,33,Random Forest,clean,0.5137962962962963
+UCI Statlog,33,Random Forest,leak_prep_select,0.6875925925925928
+UCI Statlog,34,Logistic Regression,clean,0.41564814814814816
+UCI Statlog,34,Logistic Regression,leak_prep_select,0.7132407407407408
+UCI Statlog,34,Random Forest,clean,0.4427777777777777
+UCI Statlog,34,Random Forest,leak_prep_select,0.6909259259259259
+UCI Statlog,35,Logistic Regression,clean,0.52
+UCI Statlog,35,Logistic Regression,leak_prep_select,0.7409259259259258
+UCI Statlog,35,Random Forest,clean,0.500925925925926
+UCI Statlog,35,Random Forest,leak_prep_select,0.7062037037037038
+UCI Statlog,36,Logistic Regression,clean,0.5671296296296297
+UCI Statlog,36,Logistic Regression,leak_prep_select,0.7650925925925927
+UCI Statlog,36,Random Forest,clean,0.523611111111111
+UCI Statlog,36,Random Forest,leak_prep_select,0.7067592592592594
+UCI Statlog,37,Logistic Regression,clean,0.4928703703703704
+UCI Statlog,37,Logistic Regression,leak_prep_select,0.742962962962963
+UCI Statlog,37,Random Forest,clean,0.47879629629629633
+UCI Statlog,37,Random Forest,leak_prep_select,0.7116666666666666
+UCI Statlog,38,Logistic Regression,clean,0.5187037037037037
+UCI Statlog,38,Logistic Regression,leak_prep_select,0.7366666666666666
+UCI Statlog,38,Random Forest,clean,0.5360185185185186
+UCI Statlog,38,Random Forest,leak_prep_select,0.7173148148148148
+UCI Statlog,39,Logistic Regression,clean,0.5202777777777778
+UCI Statlog,39,Logistic Regression,leak_prep_select,0.7288888888888889
+UCI Statlog,39,Random Forest,clean,0.4888888888888888
+UCI Statlog,39,Random Forest,leak_prep_select,0.7066666666666668
+UCI Statlog,40,Logistic Regression,clean,0.4350925925925926
+UCI Statlog,40,Logistic Regression,leak_prep_select,0.7162037037037036
+UCI Statlog,40,Random Forest,clean,0.44703703703703707
+UCI Statlog,40,Random Forest,leak_prep_select,0.6851851851851851
+UCI Statlog,41,Logistic Regression,clean,0.46314814814814814
+UCI Statlog,41,Logistic Regression,leak_prep_select,0.7240740740740741
+UCI Statlog,41,Random Forest,clean,0.4373148148148148
+UCI Statlog,41,Random Forest,leak_prep_select,0.6600925925925927
+UCI Statlog,42,Logistic Regression,clean,0.4955555555555556
+UCI Statlog,42,Logistic Regression,leak_prep_select,0.7224074074074073
+UCI Statlog,42,Random Forest,clean,0.5318518518518518
+UCI Statlog,42,Random Forest,leak_prep_select,0.6887962962962962
+UCI Statlog,43,Logistic Regression,clean,0.4626851851851852
+UCI Statlog,43,Logistic Regression,leak_prep_select,0.7122222222222223
+UCI Statlog,43,Random Forest,clean,0.4579629629629629
+UCI Statlog,43,Random Forest,leak_prep_select,0.673425925925926
+UCI Statlog,44,Logistic Regression,clean,0.484537037037037
+UCI Statlog,44,Logistic Regression,leak_prep_select,0.7537962962962962
+UCI Statlog,44,Random Forest,clean,0.4658333333333333
+UCI Statlog,44,Random Forest,leak_prep_select,0.6837962962962962
+UCI Statlog,45,Logistic Regression,clean,0.4574999999999999
+UCI Statlog,45,Logistic Regression,leak_prep_select,0.7397222222222222
+UCI Statlog,45,Random Forest,clean,0.42305555555555546
+UCI Statlog,45,Random Forest,leak_prep_select,0.6681481481481482
+UCI Statlog,46,Logistic Regression,clean,0.47027777777777774
+UCI Statlog,46,Logistic Regression,leak_prep_select,0.7124074074074075
+UCI Statlog,46,Random Forest,clean,0.49518518518518523
+UCI Statlog,46,Random Forest,leak_prep_select,0.6833333333333335
+UCI Statlog,47,Logistic Regression,clean,0.4787962962962962
+UCI Statlog,47,Logistic Regression,leak_prep_select,0.7280555555555555
+UCI Statlog,47,Random Forest,clean,0.5043518518518517
+UCI Statlog,47,Random Forest,leak_prep_select,0.7008333333333333
+UCI Statlog,48,Logistic Regression,clean,0.496388888888889
+UCI Statlog,48,Logistic Regression,leak_prep_select,0.7546296296296297
+UCI Statlog,48,Random Forest,clean,0.500462962962963
+UCI Statlog,48,Random Forest,leak_prep_select,0.7117592592592593
+UCI Statlog,49,Logistic Regression,clean,0.46953703703703714
+UCI Statlog,49,Logistic Regression,leak_prep_select,0.742962962962963
+UCI Statlog,49,Random Forest,clean,0.464537037037037
+UCI Statlog,49,Random Forest,leak_prep_select,0.6759259259259258
+UCI Statlog,50,Logistic Regression,clean,0.5769444444444445
+UCI Statlog,50,Logistic Regression,leak_prep_select,0.7837037037037037
+UCI Statlog,50,Random Forest,clean,0.5394444444444445
+UCI Statlog,50,Random Forest,leak_prep_select,0.7214814814814815
+UCI Statlog,51,Logistic Regression,clean,0.5089814814814815
+UCI Statlog,51,Logistic Regression,leak_prep_select,0.7189814814814814
+UCI Statlog,51,Random Forest,clean,0.5174074074074074
+UCI Statlog,51,Random Forest,leak_prep_select,0.6984259259259259
+UCI Statlog,52,Logistic Regression,clean,0.5329629629629631
+UCI Statlog,52,Logistic Regression,leak_prep_select,0.765925925925926
+UCI Statlog,52,Random Forest,clean,0.5425000000000001
+UCI Statlog,52,Random Forest,leak_prep_select,0.7162037037037038
+UCI Statlog,53,Logistic Regression,clean,0.4900925925925926
+UCI Statlog,53,Logistic Regression,leak_prep_select,0.749074074074074
+UCI Statlog,53,Random Forest,clean,0.49064814814814817
+UCI Statlog,53,Random Forest,leak_prep_select,0.7242592592592593
+UCI Statlog,54,Logistic Regression,clean,0.5023148148148148
+UCI Statlog,54,Logistic Regression,leak_prep_select,0.7413888888888889
+UCI Statlog,54,Random Forest,clean,0.49175925925925923
+UCI Statlog,54,Random Forest,leak_prep_select,0.6955555555555556
+UCI Statlog,55,Logistic Regression,clean,0.5003703703703704
+UCI Statlog,55,Logistic Regression,leak_prep_select,0.7484259259259259
+UCI Statlog,55,Random Forest,clean,0.5091666666666668
+UCI Statlog,55,Random Forest,leak_prep_select,0.696388888888889
+UCI Statlog,56,Logistic Regression,clean,0.5075000000000001
+UCI Statlog,56,Logistic Regression,leak_prep_select,0.7768518518518518
+UCI Statlog,56,Random Forest,clean,0.5212037037037036
+UCI Statlog,56,Random Forest,leak_prep_select,0.7457407407407409
+UCI Statlog,57,Logistic Regression,clean,0.4631481481481481
+UCI Statlog,57,Logistic Regression,leak_prep_select,0.7226851851851852
+UCI Statlog,57,Random Forest,clean,0.49000000000000005
+UCI Statlog,57,Random Forest,leak_prep_select,0.720462962962963
+UCI Statlog,58,Logistic Regression,clean,0.4098148148148149
+UCI Statlog,58,Logistic Regression,leak_prep_select,0.6824074074074075
+UCI Statlog,58,Random Forest,clean,0.42824074074074076
+UCI Statlog,58,Random Forest,leak_prep_select,0.6712962962962964
+UCI Statlog,59,Logistic Regression,clean,0.5368518518518519
+UCI Statlog,59,Logistic Regression,leak_prep_select,0.7639814814814816
+UCI Statlog,59,Random Forest,clean,0.4964814814814814
+UCI Statlog,59,Random Forest,leak_prep_select,0.6794444444444443
+UCI Statlog,60,Logistic Regression,clean,0.4700925925925926
+UCI Statlog,60,Logistic Regression,leak_prep_select,0.7258333333333333
+UCI Statlog,60,Random Forest,clean,0.5070370370370371
+UCI Statlog,60,Random Forest,leak_prep_select,0.683425925925926
+UCI Statlog,61,Logistic Regression,clean,0.5091666666666667
+UCI Statlog,61,Logistic Regression,leak_prep_select,0.733425925925926
+UCI Statlog,61,Random Forest,clean,0.5203703703703704
+UCI Statlog,61,Random Forest,leak_prep_select,0.7023148148148148
+UCI Statlog,62,Logistic Regression,clean,0.4504629629629629
+UCI Statlog,62,Logistic Regression,leak_prep_select,0.7283333333333333
+UCI Statlog,62,Random Forest,clean,0.46231481481481485
+UCI Statlog,62,Random Forest,leak_prep_select,0.6832407407407407
+UCI Statlog,63,Logistic Regression,clean,0.5375
+UCI Statlog,63,Logistic Regression,leak_prep_select,0.7814814814814814
+UCI Statlog,63,Random Forest,clean,0.5439814814814814
+UCI Statlog,63,Random Forest,leak_prep_select,0.7335185185185185
+UCI Statlog,64,Logistic Regression,clean,0.5828703703703704
+UCI Statlog,64,Logistic Regression,leak_prep_select,0.7639814814814816
+UCI Statlog,64,Random Forest,clean,0.580925925925926
+UCI Statlog,64,Random Forest,leak_prep_select,0.7634259259259261
+UCI Statlog,65,Logistic Regression,clean,0.48398148148148146
+UCI Statlog,65,Logistic Regression,leak_prep_select,0.7146296296296295
+UCI Statlog,65,Random Forest,clean,0.4638888888888889
+UCI Statlog,65,Random Forest,leak_prep_select,0.674074074074074
+UCI Statlog,66,Logistic Regression,clean,0.49953703703703706
+UCI Statlog,66,Logistic Regression,leak_prep_select,0.7370370370370369
+UCI Statlog,66,Random Forest,clean,0.4799999999999999
+UCI Statlog,66,Random Forest,leak_prep_select,0.6725
+UCI Statlog,67,Logistic Regression,clean,0.48629629629629634
+UCI Statlog,67,Logistic Regression,leak_prep_select,0.7490740740740739
+UCI Statlog,67,Random Forest,clean,0.5032407407407408
+UCI Statlog,67,Random Forest,leak_prep_select,0.717962962962963
+UCI Statlog,68,Logistic Regression,clean,0.5575
+UCI Statlog,68,Logistic Regression,leak_prep_select,0.7691666666666667
+UCI Statlog,68,Random Forest,clean,0.5470370370370371
+UCI Statlog,68,Random Forest,leak_prep_select,0.7189814814814814
+UCI Statlog,69,Logistic Regression,clean,0.46629629629629626
+UCI Statlog,69,Logistic Regression,leak_prep_select,0.7356481481481482
+UCI Statlog,69,Random Forest,clean,0.47666666666666674
+UCI Statlog,69,Random Forest,leak_prep_select,0.6986111111111112
+UCI Statlog,70,Logistic Regression,clean,0.4815740740740741
+UCI Statlog,70,Logistic Regression,leak_prep_select,0.7353703703703702
+UCI Statlog,70,Random Forest,clean,0.5061111111111111
+UCI Statlog,70,Random Forest,leak_prep_select,0.701851851851852
+UCI Statlog,71,Logistic Regression,clean,0.5522222222222223
+UCI Statlog,71,Logistic Regression,leak_prep_select,0.7658333333333334
+UCI Statlog,71,Random Forest,clean,0.528425925925926
+UCI Statlog,71,Random Forest,leak_prep_select,0.7226851851851851
+UCI Statlog,72,Logistic Regression,clean,0.5196296296296297
+UCI Statlog,72,Logistic Regression,leak_prep_select,0.7577777777777776
+UCI Statlog,72,Random Forest,clean,0.5024074074074073
+UCI Statlog,72,Random Forest,leak_prep_select,0.6867592592592594
+UCI Statlog,73,Logistic Regression,clean,0.5341666666666668
+UCI Statlog,73,Logistic Regression,leak_prep_select,0.7500925925925925
+UCI Statlog,73,Random Forest,clean,0.5612037037037038
+UCI Statlog,73,Random Forest,leak_prep_select,0.7323148148148149
+UCI Statlog,74,Logistic Regression,clean,0.495
+UCI Statlog,74,Logistic Regression,leak_prep_select,0.7393518518518519
+UCI Statlog,74,Random Forest,clean,0.5430555555555555
+UCI Statlog,74,Random Forest,leak_prep_select,0.7328703703703705
+UCI Statlog,75,Logistic Regression,clean,0.42416666666666664
+UCI Statlog,75,Logistic Regression,leak_prep_select,0.7528703703703703
+UCI Statlog,75,Random Forest,clean,0.45157407407407396
+UCI Statlog,75,Random Forest,leak_prep_select,0.7071296296296298
+UCI Statlog,76,Logistic Regression,clean,0.4691666666666667
+UCI Statlog,76,Logistic Regression,leak_prep_select,0.711111111111111
+UCI Statlog,76,Random Forest,clean,0.5102777777777778
+UCI Statlog,76,Random Forest,leak_prep_select,0.7062962962962963
+UCI Statlog,77,Logistic Regression,clean,0.4800000000000001
+UCI Statlog,77,Logistic Regression,leak_prep_select,0.7501851851851852
+UCI Statlog,77,Random Forest,clean,0.45629629629629637
+UCI Statlog,77,Random Forest,leak_prep_select,0.6872222222222223
+UCI Statlog,78,Logistic Regression,clean,0.5037037037037038
+UCI Statlog,78,Logistic Regression,leak_prep_select,0.7387962962962962
+UCI Statlog,78,Random Forest,clean,0.5302777777777778
+UCI Statlog,78,Random Forest,leak_prep_select,0.7239814814814814
+UCI Statlog,79,Logistic Regression,clean,0.5420370370370371
+UCI Statlog,79,Logistic Regression,leak_prep_select,0.763425925925926
+UCI Statlog,79,Random Forest,clean,0.5448148148148148
+UCI Statlog,79,Random Forest,leak_prep_select,0.7035185185185184
+UCI Statlog,80,Logistic Regression,clean,0.49268518518518517
+UCI Statlog,80,Logistic Regression,leak_prep_select,0.7435185185185185
+UCI Statlog,80,Random Forest,clean,0.4651851851851852
+UCI Statlog,80,Random Forest,leak_prep_select,0.6689814814814815
+UCI Statlog,81,Logistic Regression,clean,0.5587037037037036
+UCI Statlog,81,Logistic Regression,leak_prep_select,0.7585185185185187
+UCI Statlog,81,Random Forest,clean,0.5690740740740741
+UCI Statlog,81,Random Forest,leak_prep_select,0.7219444444444444
+UCI Statlog,82,Logistic Regression,clean,0.5530555555555556
+UCI Statlog,82,Logistic Regression,leak_prep_select,0.776574074074074
+UCI Statlog,82,Random Forest,clean,0.5200925925925926
+UCI Statlog,82,Random Forest,leak_prep_select,0.7061111111111111
+UCI Statlog,83,Logistic Regression,clean,0.4933333333333333
+UCI Statlog,83,Logistic Regression,leak_prep_select,0.7387037037037038
+UCI Statlog,83,Random Forest,clean,0.5432407407407407
+UCI Statlog,83,Random Forest,leak_prep_select,0.7394444444444445
+UCI Statlog,84,Logistic Regression,clean,0.5258333333333333
+UCI Statlog,84,Logistic Regression,leak_prep_select,0.7817592592592592
+UCI Statlog,84,Random Forest,clean,0.5215740740740741
+UCI Statlog,84,Random Forest,leak_prep_select,0.7306481481481482
+UCI Statlog,85,Logistic Regression,clean,0.43666666666666665
+UCI Statlog,85,Logistic Regression,leak_prep_select,0.7034259259259259
+UCI Statlog,85,Random Forest,clean,0.4437962962962963
+UCI Statlog,85,Random Forest,leak_prep_select,0.661388888888889
+UCI Statlog,86,Logistic Regression,clean,0.5028703703703704
+UCI Statlog,86,Logistic Regression,leak_prep_select,0.7362962962962963
+UCI Statlog,86,Random Forest,clean,0.5014814814814815
+UCI Statlog,86,Random Forest,leak_prep_select,0.7251851851851853
+UCI Statlog,87,Logistic Regression,clean,0.46703703703703703
+UCI Statlog,87,Logistic Regression,leak_prep_select,0.7241666666666667
+UCI Statlog,87,Random Forest,clean,0.4972222222222222
+UCI Statlog,87,Random Forest,leak_prep_select,0.7113888888888888
+UCI Statlog,88,Logistic Regression,clean,0.5612037037037038
+UCI Statlog,88,Logistic Regression,leak_prep_select,0.7512962962962962
+UCI Statlog,88,Random Forest,clean,0.5172222222222222
+UCI Statlog,88,Random Forest,leak_prep_select,0.6873148148148148
+UCI Statlog,89,Logistic Regression,clean,0.49138888888888876
+UCI Statlog,89,Logistic Regression,leak_prep_select,0.7655555555555557
+UCI Statlog,89,Random Forest,clean,0.4910185185185186
+UCI Statlog,89,Random Forest,leak_prep_select,0.7235185185185187
+UCI Statlog,90,Logistic Regression,clean,0.4475925925925927
+UCI Statlog,90,Logistic Regression,leak_prep_select,0.7365740740740743
+UCI Statlog,90,Random Forest,clean,0.43944444444444447
+UCI Statlog,90,Random Forest,leak_prep_select,0.6755555555555556
+UCI Statlog,91,Logistic Regression,clean,0.48787037037037034
+UCI Statlog,91,Logistic Regression,leak_prep_select,0.7607407407407407
+UCI Statlog,91,Random Forest,clean,0.4755555555555555
+UCI Statlog,91,Random Forest,leak_prep_select,0.7204629629629629
+UCI Statlog,92,Logistic Regression,clean,0.5139814814814814
+UCI Statlog,92,Logistic Regression,leak_prep_select,0.7251851851851853
+UCI Statlog,92,Random Forest,clean,0.4683333333333333
+UCI Statlog,92,Random Forest,leak_prep_select,0.6825
+UCI Statlog,93,Logistic Regression,clean,0.45379629629629625
+UCI Statlog,93,Logistic Regression,leak_prep_select,0.7219444444444444
+UCI Statlog,93,Random Forest,clean,0.43787037037037035
+UCI Statlog,93,Random Forest,leak_prep_select,0.6521296296296295
+UCI Statlog,94,Logistic Regression,clean,0.5420370370370371
+UCI Statlog,94,Logistic Regression,leak_prep_select,0.7461111111111112
+UCI Statlog,94,Random Forest,clean,0.5542592592592592
+UCI Statlog,94,Random Forest,leak_prep_select,0.7216666666666666
+UCI Statlog,95,Logistic Regression,clean,0.5137037037037038
+UCI Statlog,95,Logistic Regression,leak_prep_select,0.742037037037037
+UCI Statlog,95,Random Forest,clean,0.5038888888888889
+UCI Statlog,95,Random Forest,leak_prep_select,0.6789814814814814
+UCI Statlog,96,Logistic Regression,clean,0.487962962962963
+UCI Statlog,96,Logistic Regression,leak_prep_select,0.7593518518518518
+UCI Statlog,96,Random Forest,clean,0.4900925925925926
+UCI Statlog,96,Random Forest,leak_prep_select,0.7249999999999999
+UCI Statlog,97,Logistic Regression,clean,0.49500000000000005
+UCI Statlog,97,Logistic Regression,leak_prep_select,0.7612037037037038
+UCI Statlog,97,Random Forest,clean,0.48935185185185187
+UCI Statlog,97,Random Forest,leak_prep_select,0.6888888888888888
+UCI Statlog,98,Logistic Regression,clean,0.5136111111111111
+UCI Statlog,98,Logistic Regression,leak_prep_select,0.7471296296296295
+UCI Statlog,98,Random Forest,clean,0.5011111111111111
+UCI Statlog,98,Random Forest,leak_prep_select,0.6887037037037038
+UCI Statlog,99,Logistic Regression,clean,0.48555555555555563
+UCI Statlog,99,Logistic Regression,leak_prep_select,0.7226851851851852
+UCI Statlog,99,Random Forest,clean,0.45416666666666666
+UCI Statlog,99,Random Forest,leak_prep_select,0.650462962962963

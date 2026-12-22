@@ -1,0 +1,211 @@
+dataset,model,seed,protocol,auc
+Kaggle Cardio,Logistic Regression,42,oversample_in_training_folds,0.7898192849037425
+Kaggle Cardio,Random Forest,42,oversample_in_training_folds,0.7945405120465242
+Kaggle Cardio,XGBoost,42,oversample_in_training_folds,0.7963161761714665
+Kaggle Cardio,Logistic Regression,43,oversample_in_training_folds,0.7896680356517344
+Kaggle Cardio,Random Forest,43,oversample_in_training_folds,0.7945940898306764
+Kaggle Cardio,XGBoost,43,oversample_in_training_folds,0.7958845912912735
+Kaggle Cardio,Logistic Regression,44,oversample_in_training_folds,0.7896485064260593
+Kaggle Cardio,Random Forest,44,oversample_in_training_folds,0.7947425729656137
+Kaggle Cardio,XGBoost,44,oversample_in_training_folds,0.7960707655041761
+Kaggle Cardio,Logistic Regression,45,oversample_in_training_folds,0.7898293893412033
+Kaggle Cardio,Random Forest,45,oversample_in_training_folds,0.7946596520110405
+Kaggle Cardio,XGBoost,45,oversample_in_training_folds,0.7964518937128379
+Kaggle Cardio,Logistic Regression,46,oversample_in_training_folds,0.7897455298123253
+Kaggle Cardio,Random Forest,46,oversample_in_training_folds,0.7945648172360337
+Kaggle Cardio,XGBoost,46,oversample_in_training_folds,0.7954984318195807
+Kaggle Cardio,Logistic Regression,47,oversample_in_training_folds,0.7894913446384264
+Kaggle Cardio,Random Forest,47,oversample_in_training_folds,0.7940483352800143
+Kaggle Cardio,XGBoost,47,oversample_in_training_folds,0.7954178227581064
+Kaggle Cardio,Logistic Regression,48,oversample_in_training_folds,0.7897582088334494
+Kaggle Cardio,Random Forest,48,oversample_in_training_folds,0.7944997513088727
+Kaggle Cardio,XGBoost,48,oversample_in_training_folds,0.7953770571798151
+Kaggle Cardio,Logistic Regression,49,oversample_in_training_folds,0.7898416827145356
+Kaggle Cardio,Random Forest,49,oversample_in_training_folds,0.7943167219161976
+Kaggle Cardio,XGBoost,49,oversample_in_training_folds,0.7956418505823648
+Kaggle Cardio,Logistic Regression,50,oversample_in_training_folds,0.7894841692344624
+Kaggle Cardio,Random Forest,50,oversample_in_training_folds,0.7941088196198648
+Kaggle Cardio,XGBoost,50,oversample_in_training_folds,0.7954204307860546
+Kaggle Cardio,Logistic Regression,51,oversample_in_training_folds,0.7898816835006585
+Kaggle Cardio,Random Forest,51,oversample_in_training_folds,0.7947476985633782
+Kaggle Cardio,XGBoost,51,oversample_in_training_folds,0.7958587101066372
+BRFSS 2015,Logistic Regression,42,oversample_in_training_folds,0.8475897380396734
+BRFSS 2015,Random Forest,42,oversample_in_training_folds,0.8399528320304842
+BRFSS 2015,XGBoost,42,oversample_in_training_folds,0.8451908040138452
+BRFSS 2015,Logistic Regression,43,oversample_in_training_folds,0.8509927665035788
+BRFSS 2015,Random Forest,43,oversample_in_training_folds,0.8416109130345252
+BRFSS 2015,XGBoost,43,oversample_in_training_folds,0.8499918705121875
+BRFSS 2015,Logistic Regression,44,oversample_in_training_folds,0.8488776729013413
+BRFSS 2015,Random Forest,44,oversample_in_training_folds,0.8417986317578958
+BRFSS 2015,XGBoost,44,oversample_in_training_folds,0.8482781298826703
+BRFSS 2015,Logistic Regression,45,oversample_in_training_folds,0.8496244717776005
+BRFSS 2015,Random Forest,45,oversample_in_training_folds,0.8414311696905111
+BRFSS 2015,XGBoost,45,oversample_in_training_folds,0.8487613650668937
+BRFSS 2015,Logistic Regression,46,oversample_in_training_folds,0.8485362406358179
+BRFSS 2015,Random Forest,46,oversample_in_training_folds,0.8407478950239758
+BRFSS 2015,XGBoost,46,oversample_in_training_folds,0.8475770162842661
+BRFSS 2015,Logistic Regression,47,oversample_in_training_folds,0.8502915102830666
+BRFSS 2015,Random Forest,47,oversample_in_training_folds,0.8415701303366985
+BRFSS 2015,XGBoost,47,oversample_in_training_folds,0.8476558633033487
+BRFSS 2015,Logistic Regression,48,oversample_in_training_folds,0.8477504945403872
+BRFSS 2015,Random Forest,48,oversample_in_training_folds,0.8415393652343439
+BRFSS 2015,XGBoost,48,oversample_in_training_folds,0.8474473202459819
+BRFSS 2015,Logistic Regression,49,oversample_in_training_folds,0.848245599831348
+BRFSS 2015,Random Forest,49,oversample_in_training_folds,0.8398252762916625
+BRFSS 2015,XGBoost,49,oversample_in_training_folds,0.8471231247872753
+BRFSS 2015,Logistic Regression,50,oversample_in_training_folds,0.8492428192424718
+BRFSS 2015,Random Forest,50,oversample_in_training_folds,0.8411291330398164
+BRFSS 2015,XGBoost,50,oversample_in_training_folds,0.8480611521172617
+BRFSS 2015,Logistic Regression,51,oversample_in_training_folds,0.8483693864275356
+BRFSS 2015,Random Forest,51,oversample_in_training_folds,0.8395410183634704
+BRFSS 2015,XGBoost,51,oversample_in_training_folds,0.8458840209709196
+BRFSS 2020,Logistic Regression,42,oversample_in_training_folds,0.8335563311163237
+BRFSS 2020,Random Forest,42,oversample_in_training_folds,0.828073379898498
+BRFSS 2020,XGBoost,42,oversample_in_training_folds,0.8314236685701184
+BRFSS 2020,Logistic Regression,43,oversample_in_training_folds,0.8334148674633506
+BRFSS 2020,Random Forest,43,oversample_in_training_folds,0.8282722674654408
+BRFSS 2020,XGBoost,43,oversample_in_training_folds,0.8317799270474293
+BRFSS 2020,Logistic Regression,44,oversample_in_training_folds,0.8336759879572255
+BRFSS 2020,Random Forest,44,oversample_in_training_folds,0.8286805651219368
+BRFSS 2020,XGBoost,44,oversample_in_training_folds,0.8324062661860507
+BRFSS 2020,Logistic Regression,45,oversample_in_training_folds,0.83292964673645
+BRFSS 2020,Random Forest,45,oversample_in_training_folds,0.8264019607700682
+BRFSS 2020,XGBoost,45,oversample_in_training_folds,0.8301716813618067
+BRFSS 2020,Logistic Regression,46,oversample_in_training_folds,0.8329571575301518
+BRFSS 2020,Random Forest,46,oversample_in_training_folds,0.8263480196654666
+BRFSS 2020,XGBoost,46,oversample_in_training_folds,0.8313299379895522
+BRFSS 2020,Logistic Regression,47,oversample_in_training_folds,0.8331836726034071
+BRFSS 2020,Random Forest,47,oversample_in_training_folds,0.8264389996804523
+BRFSS 2020,XGBoost,47,oversample_in_training_folds,0.8313051438205822
+BRFSS 2020,Logistic Regression,48,oversample_in_training_folds,0.8333552438818478
+BRFSS 2020,Random Forest,48,oversample_in_training_folds,0.8279531837307703
+BRFSS 2020,XGBoost,48,oversample_in_training_folds,0.8310477712576108
+BRFSS 2020,Logistic Regression,49,oversample_in_training_folds,0.8329495301908711
+BRFSS 2020,Random Forest,49,oversample_in_training_folds,0.8251642622165043
+BRFSS 2020,XGBoost,49,oversample_in_training_folds,0.8304892294913578
+BRFSS 2020,Logistic Regression,50,oversample_in_training_folds,0.8326325627106185
+BRFSS 2020,Random Forest,50,oversample_in_training_folds,0.8254271100571835
+BRFSS 2020,XGBoost,50,oversample_in_training_folds,0.8297178979815183
+BRFSS 2020,Logistic Regression,51,oversample_in_training_folds,0.8334831905679101
+BRFSS 2020,Random Forest,51,oversample_in_training_folds,0.8287642805652524
+BRFSS 2020,XGBoost,51,oversample_in_training_folds,0.8322007196212778
+Framingham,Logistic Regression,42,oversample_in_training_folds,0.7179763188012946
+Framingham,Random Forest,42,oversample_in_training_folds,0.7062379829766922
+Framingham,XGBoost,42,oversample_in_training_folds,0.7002871064549955
+Framingham,Logistic Regression,43,oversample_in_training_folds,0.720009233952554
+Framingham,Random Forest,43,oversample_in_training_folds,0.7073984307334512
+Framingham,XGBoost,43,oversample_in_training_folds,0.7091673083774217
+Framingham,Logistic Regression,44,oversample_in_training_folds,0.7175907902853548
+Framingham,Random Forest,44,oversample_in_training_folds,0.7041089029419719
+Framingham,XGBoost,44,oversample_in_training_folds,0.7049755592936292
+Framingham,Logistic Regression,45,oversample_in_training_folds,0.7130790592750798
+Framingham,Random Forest,45,oversample_in_training_folds,0.701184483593281
+Framingham,XGBoost,45,oversample_in_training_folds,0.7020293592971144
+Framingham,Logistic Regression,46,oversample_in_training_folds,0.7168837559188115
+Framingham,Random Forest,46,oversample_in_training_folds,0.7016385384602774
+Framingham,XGBoost,46,oversample_in_training_folds,0.7043377775590582
+Framingham,Logistic Regression,47,oversample_in_training_folds,0.7162607947042949
+Framingham,Random Forest,47,oversample_in_training_folds,0.7036267361415278
+Framingham,XGBoost,47,oversample_in_training_folds,0.7023445189345069
+Framingham,Logistic Regression,48,oversample_in_training_folds,0.7192941972763621
+Framingham,Random Forest,48,oversample_in_training_folds,0.7045894464492335
+Framingham,XGBoost,48,oversample_in_training_folds,0.7030382862912192
+Framingham,Logistic Regression,49,oversample_in_training_folds,0.7142325189674879
+Framingham,Random Forest,49,oversample_in_training_folds,0.705121382222107
+Framingham,XGBoost,49,oversample_in_training_folds,0.7033861843143127
+Framingham,Logistic Regression,50,oversample_in_training_folds,0.7153154769772997
+Framingham,Random Forest,50,oversample_in_training_folds,0.7037984560584065
+Framingham,XGBoost,50,oversample_in_training_folds,0.7024740810296745
+Framingham,Logistic Regression,51,oversample_in_training_folds,0.717291741702358
+Framingham,Random Forest,51,oversample_in_training_folds,0.7045777705493629
+Framingham,XGBoost,51,oversample_in_training_folds,0.7039221138484096
+UCI Cleveland,Logistic Regression,42,oversample_in_training_folds,0.9093696555502111
+UCI Cleveland,Random Forest,42,oversample_in_training_folds,0.9096294459141679
+UCI Cleveland,XGBoost,42,oversample_in_training_folds,0.8907612417161028
+UCI Cleveland,Logistic Regression,43,oversample_in_training_folds,0.9094358766233767
+UCI Cleveland,Random Forest,43,oversample_in_training_folds,0.902555273301801
+UCI Cleveland,XGBoost,43,oversample_in_training_folds,0.8858925732189621
+UCI Cleveland,Logistic Regression,44,oversample_in_training_folds,0.9124915657901769
+UCI Cleveland,Random Forest,44,oversample_in_training_folds,0.9102851430976432
+UCI Cleveland,XGBoost,44,oversample_in_training_folds,0.8948590568382235
+UCI Cleveland,Logistic Regression,45,oversample_in_training_folds,0.9094980893592004
+UCI Cleveland,Random Forest,45,oversample_in_training_folds,0.9050487514029181
+UCI Cleveland,XGBoost,45,oversample_in_training_folds,0.8892479273555662
+UCI Cleveland,Logistic Regression,46,oversample_in_training_folds,0.9071695793918017
+UCI Cleveland,Random Forest,46,oversample_in_training_folds,0.8987681043236598
+UCI Cleveland,XGBoost,46,oversample_in_training_folds,0.8839918697557587
+UCI Cleveland,Logistic Regression,47,oversample_in_training_folds,0.9145635421677089
+UCI Cleveland,Random Forest,47,oversample_in_training_folds,0.9057214840200951
+UCI Cleveland,XGBoost,47,oversample_in_training_folds,0.8835896164021164
+UCI Cleveland,Logistic Regression,48,oversample_in_training_folds,0.9177993559938004
+UCI Cleveland,Random Forest,48,oversample_in_training_folds,0.9065382662604885
+UCI Cleveland,XGBoost,48,oversample_in_training_folds,0.8895992831756719
+UCI Cleveland,Logistic Regression,49,oversample_in_training_folds,0.9140118112340334
+UCI Cleveland,Random Forest,49,oversample_in_training_folds,0.9127634646731869
+UCI Cleveland,XGBoost,49,oversample_in_training_folds,0.9000648849607185
+UCI Cleveland,Logistic Regression,50,oversample_in_training_folds,0.908535169819892
+UCI Cleveland,Random Forest,50,oversample_in_training_folds,0.902581035219924
+UCI Cleveland,XGBoost,50,oversample_in_training_folds,0.8899471734541179
+UCI Cleveland,Logistic Regression,51,oversample_in_training_folds,0.9092441444871999
+UCI Cleveland,Random Forest,51,oversample_in_training_folds,0.9043310920047031
+UCI Cleveland,XGBoost,51,oversample_in_training_folds,0.8856084405563572
+UCI Hungarian,Logistic Regression,42,oversample_in_training_folds,0.9090053142684724
+UCI Hungarian,Random Forest,42,oversample_in_training_folds,0.8972981183507497
+UCI Hungarian,XGBoost,42,oversample_in_training_folds,0.8874822190611664
+UCI Hungarian,Logistic Regression,43,oversample_in_training_folds,0.8952977242450927
+UCI Hungarian,Random Forest,43,oversample_in_training_folds,0.891475207264681
+UCI Hungarian,XGBoost,43,oversample_in_training_folds,0.881811818653924
+UCI Hungarian,Logistic Regression,44,oversample_in_training_folds,0.9041570962623595
+UCI Hungarian,Random Forest,44,oversample_in_training_folds,0.8925884531147688
+UCI Hungarian,XGBoost,44,oversample_in_training_folds,0.8853119695224958
+UCI Hungarian,Logistic Regression,45,oversample_in_training_folds,0.9060646086961877
+UCI Hungarian,Random Forest,45,oversample_in_training_folds,0.8964968728126622
+UCI Hungarian,XGBoost,45,oversample_in_training_folds,0.8902650771071823
+UCI Hungarian,Logistic Regression,46,oversample_in_training_folds,0.896341180551707
+UCI Hungarian,Random Forest,46,oversample_in_training_folds,0.8953970717128612
+UCI Hungarian,XGBoost,46,oversample_in_training_folds,0.8783449204501835
+UCI Hungarian,Logistic Regression,47,oversample_in_training_folds,0.8991787412840044
+UCI Hungarian,Random Forest,47,oversample_in_training_folds,0.8930863194021088
+UCI Hungarian,XGBoost,47,oversample_in_training_folds,0.8796132427711375
+UCI Hungarian,Logistic Regression,48,oversample_in_training_folds,0.8959692433376644
+UCI Hungarian,Random Forest,48,oversample_in_training_folds,0.8894298604824921
+UCI Hungarian,XGBoost,48,oversample_in_training_folds,0.8778278620383885
+UCI Hungarian,Logistic Regression,49,oversample_in_training_folds,0.9049373023057233
+UCI Hungarian,Random Forest,49,oversample_in_training_folds,0.8964326253799938
+UCI Hungarian,XGBoost,49,oversample_in_training_folds,0.89527545317019
+UCI Hungarian,Logistic Regression,50,oversample_in_training_folds,0.8990380332485597
+UCI Hungarian,Random Forest,50,oversample_in_training_folds,0.8901293980241348
+UCI Hungarian,XGBoost,50,oversample_in_training_folds,0.8760479207847627
+UCI Hungarian,Logistic Regression,51,oversample_in_training_folds,0.8993891362312417
+UCI Hungarian,Random Forest,51,oversample_in_training_folds,0.8983278220120324
+UCI Hungarian,XGBoost,51,oversample_in_training_folds,0.8886994308046939
+UCI VA Long Beach,Logistic Regression,42,oversample_in_training_folds,0.6792232671543016
+UCI VA Long Beach,Random Forest,42,oversample_in_training_folds,0.6830414489724834
+UCI VA Long Beach,XGBoost,42,oversample_in_training_folds,0.6487262277951932
+UCI VA Long Beach,Logistic Regression,43,oversample_in_training_folds,0.6979115290839429
+UCI VA Long Beach,Random Forest,43,oversample_in_training_folds,0.6852584465343086
+UCI VA Long Beach,XGBoost,43,oversample_in_training_folds,0.6412375478927204
+UCI VA Long Beach,Logistic Regression,44,oversample_in_training_folds,0.6801361894810171
+UCI VA Long Beach,Random Forest,44,oversample_in_training_folds,0.669942180424939
+UCI VA Long Beach,XGBoost,44,oversample_in_training_folds,0.6271866945315222
+UCI VA Long Beach,Logistic Regression,45,oversample_in_training_folds,0.7084622082897944
+UCI VA Long Beach,Random Forest,45,oversample_in_training_folds,0.6852385928247997
+UCI VA Long Beach,XGBoost,45,oversample_in_training_folds,0.6433458725182863
+UCI VA Long Beach,Logistic Regression,46,oversample_in_training_folds,0.6894085684430513
+UCI VA Long Beach,Random Forest,46,oversample_in_training_folds,0.6782486938349007
+UCI VA Long Beach,XGBoost,46,oversample_in_training_folds,0.6197965865552073
+UCI VA Long Beach,Logistic Regression,47,oversample_in_training_folds,0.6583751306165099
+UCI VA Long Beach,Random Forest,47,oversample_in_training_folds,0.6665680947405086
+UCI VA Long Beach,XGBoost,47,oversample_in_training_folds,0.6116631835597353
+UCI VA Long Beach,Logistic Regression,48,oversample_in_training_folds,0.666317311041449
+UCI VA Long Beach,Random Forest,48,oversample_in_training_folds,0.6770811563915012
+UCI VA Long Beach,XGBoost,48,oversample_in_training_folds,0.6375600835945664
+UCI VA Long Beach,Logistic Regression,49,oversample_in_training_folds,0.6793615464994774
+UCI VA Long Beach,Random Forest,49,oversample_in_training_folds,0.672415534656914
+UCI VA Long Beach,XGBoost,49,oversample_in_training_folds,0.6237405085336121
+UCI VA Long Beach,Logistic Regression,50,oversample_in_training_folds,0.68095228143504
+UCI VA Long Beach,Random Forest,50,oversample_in_training_folds,0.6541776384535006
+UCI VA Long Beach,XGBoost,50,oversample_in_training_folds,0.5814879832810868
+UCI VA Long Beach,Logistic Regression,51,oversample_in_training_folds,0.6729895506792059
+UCI VA Long Beach,Random Forest,51,oversample_in_training_folds,0.6750839428770463
+UCI VA Long Beach,XGBoost,51,oversample_in_training_folds,0.6436603970741902
